@@ -339,13 +339,13 @@
       "quasarplay"
     ],
     "links": [
-      "5588e0e7",
       "4fb3ff72",
+      "5588e0e7",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : urialia",
       "제작자 : 정보없음",
+      "제작자 : urialia",
       "유저 한글 패치 - urialia"
     ],
     "patch_sources": [
@@ -1732,13 +1732,13 @@
       "quasarplay"
     ],
     "links": [
-      "3ba698cb",
       "120cbf96",
+      "3ba698cb",
       "exist"
     ],
     "patch_descriptions": [
-      "백업용 - 위 링크가 열리지 않을 시 사용",
       "주관: 래커 번역: 루아, 래커 검수: 래커 인터페이스 UI: 개나소랑 Thanks to- SaejangSoksae",
+      "백업용 - 위 링크가 열리지 않을 시 사용",
       "유저 한국어 패치 - 한필드"
     ],
     "patch_sources": [
@@ -4235,13 +4235,13 @@
       "quasarplay"
     ],
     "links": [
-      "9a3fbc2c",
       "4d210ef5",
+      "9a3fbc2c",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 정보없음",
       "제작: 루넨스님 폰트 변경 및 가독성 패치 v3",
+      "제작자 : 정보없음",
       "유저 한국어 패치 - 루넨스, 코지 님"
     ],
     "patch_sources": [
@@ -7522,8 +7522,8 @@
       "quasarplay"
     ],
     "links": [
-      "157d7fd6",
       "fc9e6d27",
+      "157d7fd6",
       "exist"
     ],
     "patch_descriptions": [
@@ -14994,6 +14994,24 @@
       "quasarplay": "https://store.steampowered.com/app/332610/?curator_clanid=42788178"
     }
   },
+  "333300": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "2da3f49e"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jppxom/adom-ancient-domains-of-mystery"
+    }
+  },
   "333600": {
     "type": "user",
     "sources": [
@@ -16927,13 +16945,13 @@
       "quasarplay"
     ],
     "links": [
-      "4211c717",
       "b53c4724",
+      "4211c717",
       "exist"
     ],
     "patch_descriptions": [
-      "제작: △○□× 한글화: 시율 스팀 버전은 링크 댓글 설명 참고",
       "윈도우 10 한국어화 패치 적용 방법",
+      "제작: △○□× 한글화: 시율 스팀 버전은 링크 댓글 설명 참고",
       "유저 한국어 패치 - 시율 님"
     ],
     "patch_sources": [
@@ -17089,13 +17107,13 @@
       "quasarplay"
     ],
     "links": [
-      "e2449218",
       "7d2d25ff",
+      "e2449218",
       "exist"
     ],
     "patch_descriptions": [
-      "2024.5.14 기준 최신 업데이트 대응 및 개선판",
       "팀 왈도 제작 기존 한글패치",
+      "2024.5.14 기준 최신 업데이트 대응 및 개선판",
       "유저 한글 패치 - 팀 왈도,\n \n폴아웃 런던 한글 패치 - 폴갤러"
     ],
     "patch_sources": [
@@ -18835,13 +18853,13 @@
       "quasarplay"
     ],
     "links": [
-      "52c56887",
       "44d2abe0",
+      "52c56887",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 기다리는 종이",
       "백업용",
+      "제작자 : 기다리는 종이",
       "유저 한국어 패치 - 기다리는_종이 님"
     ],
     "patch_sources": [
@@ -20059,13 +20077,13 @@
       "quasarplay"
     ],
     "links": [
-      "b8b6ba6e",
       "520e84ef",
+      "b8b6ba6e",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 시니탈프",
       "제작자 : 로브르",
+      "제작자 : 시니탈프",
       "유저 한글 패치 - Rovre\n유저 한글 패치 - Sepheille"
     ],
     "patch_sources": [
@@ -21775,15 +21793,15 @@
       "quasarplay"
     ],
     "links": [
-      "c61436ed",
       "71046d3b",
       "d7359562",
+      "c61436ed",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 위쳐",
       "백업용",
       "백업요 - 위 백업용 패치를 받기 전 필수 패치",
+      "제작자 : 위쳐",
       "유저 한국어 패치 - 시크한 위쳐 님"
     ],
     "patch_sources": [
@@ -23095,13 +23113,13 @@
       "quasarplay"
     ],
     "links": [
-      "4fefb548",
       "fb055e82",
+      "4fefb548",
       "exist"
     ],
     "patch_descriptions": [
-      "오역 수정 패치",
       "백업용",
+      "오역 수정 패치",
       "유저 한글 패치 - flatsun"
     ],
     "patch_sources": [
@@ -23620,6 +23638,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lx8wwn/archaica-the-path-of-light",
       "quasarplay": "https://store.steampowered.com/app/550590/?curator_clanid=42788178"
+    }
+  },
+  "551620": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "f740b6e6"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4onkrk/approaching-infinity"
     }
   },
   "551860": {
@@ -27504,6 +27540,24 @@
       "quasarplay": "https://store.steampowered.com/app/686720/?curator_clanid=30894603"
     }
   },
+  "688060": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "2d46f6d0"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jdnemw/odd-realm"
+    }
+  },
   "691150": {
     "type": "user",
     "sources": [
@@ -28143,18 +28197,23 @@
   "722730": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "dc35dd0d",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : AOS",
       "한글 패치 - AOS"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4g85m9/cogmind",
       "quasarplay": "https://store.steampowered.com/app/722730/?curator_clanid=30894603"
     }
   },
@@ -30167,15 +30226,15 @@
       "quasarplay"
     ],
     "links": [
-      "862e03d5",
       "5579a2f3",
       "34ea7271",
+      "862e03d5",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 정보없음",
+      "제작자 : 정보없음",
       "제작자 : salgu1",
-      "제작자 : 정보없음",
-      "제작자 : 정보없음",
       "유저 한글 패치 - salgu\n유저 한글 패치 - booksky1991"
     ],
     "patch_sources": [
@@ -30375,13 +30434,13 @@
       "quasarplay"
     ],
     "links": [
-      "a88ca286",
       "1bb75f0b",
+      "a88ca286",
       "exist"
     ],
     "patch_descriptions": [
-      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
       "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 기존 한글패치",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
       "유저 한국어 패치 - 소요객잔 카페"
     ],
     "patch_sources": [
@@ -31971,18 +32030,23 @@
   "919360": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "5a18cc91",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : AOS",
       "한글 패치 - AOS\n한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jv8995/alaloth-champions-of-the-four-kingdoms",
       "quasarplay": "https://store.steampowered.com/app/919360/?curator_clanid=30894603"
     }
   },
@@ -32999,13 +33063,13 @@
       "quasarplay"
     ],
     "links": [
-      "63056cd4",
       "61339d5c",
+      "63056cd4",
       "exist"
     ],
     "patch_descriptions": [
-      "백업용",
       "총괄 : 임미농 번역 : 이제나",
+      "백업용",
       "유저 한글 패치 - 임미농, 이제나"
     ],
     "patch_sources": [
@@ -33343,17 +33407,17 @@
       "quasarplay"
     ],
     "links": [
-      "1f0f385e",
       "33e4c412",
-      "a657ec67",
       "82c0c7f8",
+      "a657ec67",
+      "1f0f385e",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : ㅇㅇ",
       "제작자 : eaubita 역물음표님, 광천김가루님과 함께 번역했습니다.",
-      "제작자 : Rikan 챕터 1 까지 번역",
       "제작자 : daivernon",
+      "제작자 : Rikan 챕터 1 까지 번역",
+      "제작자 : ㅇㅇ",
       "유저 한글 패치 - 팀 Eaubita\n유저 한글 패치 - daivernon\n유저 한글 패치"
     ],
     "patch_sources": [
@@ -36942,15 +37006,15 @@
       "quasarplay"
     ],
     "links": [
-      "73fc1de6",
       "ae936bd0",
       "de0069b1",
+      "73fc1de6",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : wagwagwa",
       "제작자 : 라이어게임",
       "제작자 : 한잡스",
+      "제작자 : wagwagwa",
       "유저 한글 패치 - 라이어게임\n유저 한글 패치 - wagwagwa"
     ],
     "patch_sources": [
@@ -37184,6 +37248,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jn66gn/nimby-rails",
       "quasarplay": "https://store.steampowered.com/app/1134710/?curator_clanid=42788178"
+    }
+  },
+  "1135810": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9d6cb4f3"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lxy0n7/vault-of-the-void"
     }
   },
   "1136370": {
@@ -38457,6 +38539,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j5y107/%E6%B8%AF%E8%A9%AD%E5%AF%A6%E9%8C%84paranormalhk"
+    }
+  },
+  "1178790": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9a2f5959"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4qv2zz/shiren-the-wanderer-the-tower-of-fortune-and-the-dice-of-fate"
     }
   },
   "1178880": {
@@ -39784,13 +39884,13 @@
       "quasarplay"
     ],
     "links": [
-      "d15aa210",
       "3f5a96ae",
+      "d15aa210",
       "exist"
     ],
     "patch_descriptions": [
-      "기존 한글패치",
       "이 한국어 팩을 만든 사람들 (가나다순으로 정렬) 김쌍자 / 넵 / 루카 / 이오 / GoodGood / 버찌 / taamro",
+      "기존 한글패치",
       "유저 한글 패치 - taamro 님"
     ],
     "patch_sources": [
@@ -40704,18 +40804,23 @@
   "1281220": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "d762325c",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : AOS",
       "한글 패치 - AOS"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/46n169/task-force-admiral-vol1-american-carrier-battles",
       "quasarplay": "https://store.steampowered.com/app/1281220/?curator_clanid=30894603"
     }
   },
@@ -41713,13 +41818,16 @@
     ],
     "links": [
       "1162ab45",
+      "0b08b5db",
       "exist"
     ],
     "patch_descriptions": [
       "제작자 : 정보없음",
+      "제작자 : 서랍장",
       "한글 패치 - B0614\n한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -42734,18 +42842,23 @@
   "1374930": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "b687c586",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : AOS",
       "한글 패치 - AOS"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4ekx5y/black-geyser-couriers-of-darkness",
       "quasarplay": "https://store.steampowered.com/app/1374930/?curator_clanid=30894603"
     }
   },
@@ -43764,12 +43877,12 @@
       "steamapp"
     ],
     "links": [
-      "4f772054",
-      "128d3459"
+      "128d3459",
+      "4f772054"
     ],
     "patch_descriptions": [
-      "스팀에서 한글판 바로 실행법 1. thcrap 를 게임 폴더에 압축 해제 2. thcrap 실행 3. Find games in a specific folder 클릭 4. in the games' folder 클릭 5. 게임 실행파일 이름변경 -> (예 : th095 -> th095_1) 6. thcrap_loader -> th095 으로 변경 7. config 폴더 -> games.js 연 후 th095 실행 파일 경로 파일명 수정 (th095.exe->th095_1.exe) 8. 스팀 속성 -> 시작 옵션에 \"ko.js\" th095 추가",
-      "백업용"
+      "백업용",
+      "스팀에서 한글판 바로 실행법 1. thcrap 를 게임 폴더에 압축 해제 2. thcrap 실행 3. Find games in a specific folder 클릭 4. in the games' folder 클릭 5. 게임 실행파일 이름변경 -> (예 : th095 -> th095_1) 6. thcrap_loader -> th095 으로 변경 7. config 폴더 -> games.js 연 후 th095 실행 파일 경로 파일명 수정 (th095.exe->th095_1.exe) 8. 스팀 속성 -> 시작 옵션에 \"ko.js\" th095 추가"
     ],
     "patch_sources": [
       "steamapp",
@@ -50548,13 +50661,13 @@
       "quasarplay"
     ],
     "links": [
-      "ec48b7f2",
       "00c7fe78",
+      "ec48b7f2",
       "exist"
     ],
     "patch_descriptions": [
-      "곡 목록 & 가사 한글 패치",
       "추가 한글화 패치 - 그래픽 한글화",
+      "곡 목록 & 가사 한글 패치",
       "그래픽 한국어화 MOD(곡 목록 & 가사 한국어) 패치 - 책벌레공상가 님"
     ],
     "patch_sources": [
@@ -50898,11 +51011,11 @@
       "quasarplay"
     ],
     "links": [
-      "fd69b04c",
+      "1f477c4a",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 저무",
+      "원작자 : 저무 님 수정자 : 카이리",
       "유저 한글 패치 - 저무"
     ],
     "patch_sources": [
@@ -51182,13 +51295,13 @@
       "quasarplay"
     ],
     "links": [
-      "27d8f7ab",
       "884cf0f4",
+      "27d8f7ab",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 거대토깽",
       "백업용",
+      "제작자 : 거대토깽",
       "유저 한글 패치 - 거대토깽 님"
     ],
     "patch_sources": [
@@ -51751,14 +51864,14 @@
       "quasarplay"
     ],
     "links": [
-      "a8257b20",
       "3077e8fa",
+      "a8257b20",
       "exist",
       "exist"
     ],
     "patch_descriptions": [
-      "번역기를 이용한 한글화 제작팀 : 팀 AI",
       "제작자 : 한무테",
+      "번역기를 이용한 한글화 제작팀 : 팀 AI",
       "유저 한글 패치 - 한무테",
       "유저 한글 패치 - 팀 AI\n유저 한글 패치 - gusrud6151 님"
     ],
@@ -57070,6 +57183,24 @@
       "quasarplay": "https://store.steampowered.com/app/2125090/?curator_clanid=30894603"
     }
   },
+  "2125420": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "a22bbb22"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4ekrrk/zorbus"
+    }
+  },
   "2128270": {
     "type": "user",
     "sources": [
@@ -57358,6 +57489,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lxm92p/elin",
       "quasarplay": "https://store.steampowered.com/app/2135150/?curator_clanid=42788178"
+    }
+  },
+  "2135870": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "d744d442"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4r0w97/warpvector"
     }
   },
   "2137760": {
@@ -60280,12 +60429,12 @@
       "steamapp"
     ],
     "links": [
-      "9181ff30",
-      "6c20726e"
+      "6c20726e",
+      "9181ff30"
     ],
     "patch_descriptions": [
-      "제작자 : 천지회",
-      "제작자 : 우육친구"
+      "제작자 : 우육친구",
+      "제작자 : 천지회"
     ],
     "patch_sources": [
       "steamapp",
@@ -61022,13 +61171,16 @@
     ],
     "links": [
       "9a073890",
+      "a8103950",
       "exist"
     ],
     "patch_descriptions": [
       "제작자 : 로갤러",
+      "제작자 : AOS",
       "유저 한글 패치 - 로갤러 님"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -64611,6 +64763,24 @@
       "quasarplay": "https://store.steampowered.com/app/2569280/?curator_clanid=30894603"
     }
   },
+  "2572060": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5799cbe3"
+    ],
+    "patch_descriptions": [
+      "공식 한글 개선 패치 제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lx79mp/pixel-washer"
+    }
+  },
   "2574840": {
     "type": "official",
     "sources": [
@@ -65002,15 +65172,15 @@
       "quasarplay"
     ],
     "links": [
-      "a3030729",
       "5ac03609",
       "10b151a1",
+      "a3030729",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 막셋",
       "제작자 : 수나이스",
       "백업용",
+      "제작자 : 막셋",
       "유저 한글 패치 - 수나이스 님,\n유저 한글 패치 - 막셋 님"
     ],
     "patch_sources": [
@@ -67642,13 +67812,16 @@
     ],
     "links": [
       "f16f67b7",
+      "4c818b1a",
       "exist"
     ],
     "patch_descriptions": [
       "제작자 : 정보없음",
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -68781,15 +68954,15 @@
       "quasarplay"
     ],
     "links": [
-      "3c667726",
       "16446c51",
       "bbca844c",
+      "3c667726",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 으잌",
       "데모판 한글 패치 제작자 : 수나이스",
       "제작자 : 수나이스",
+      "제작자 : 으잌",
       "한글 패치 - 으잌\n한글 패치 - 수나이스\n한글 패치 - 한무테"
     ],
     "patch_sources": [
@@ -69850,12 +70023,15 @@
       "steamapp"
     ],
     "links": [
-      "c1ab3c7a"
+      "c1ab3c7a",
+      "f53a09ec"
     ],
     "patch_descriptions": [
-      "제작자 : 막셋 데모판 한글화"
+      "제작자 : 막셋 데모판 한글화",
+      "제작자 : 서랍장"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp"
     ],
     "source_site_urls": {
@@ -69929,18 +70105,23 @@
   "2904040": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "0f823604",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614\n한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jmeqxn/cheap-car-repair",
       "quasarplay": "https://store.steampowered.com/app/2904040/?curator_clanid=30894603"
     }
   },
@@ -71489,13 +71670,13 @@
       "quasarplay"
     ],
     "links": [
-      "a7c97bf0",
       "7930f9de",
+      "a7c97bf0",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 막셋",
       "제작자 : 빵또환",
+      "제작자 : 막셋",
       "유저 한글 패치 - 막셋 님"
     ],
     "patch_sources": [
@@ -73851,6 +74032,24 @@
       "quasarplay": "https://store.steampowered.com/app/3126330/?curator_clanid=42788178"
     }
   },
+  "3126530": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "8a4de5d5"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4ge9qg/jupiter-hell-classic"
+    }
+  },
   "3127230": {
     "type": "user",
     "sources": [
@@ -74211,18 +74410,23 @@
   "3160640": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "11c9e02c",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - 으잌\n한글 패치 - 김까까\n한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lx5dwp/dont-drop-the-cake",
       "quasarplay": "https://store.steampowered.com/app/3160640/?curator_clanid=30894603"
     }
   },
@@ -74652,18 +74856,23 @@
   "3195440": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "ad8bf6e2",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - yoodong724\n한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lk1ovq/welcome-to-elderfield",
       "quasarplay": "https://store.steampowered.com/app/3195440/?curator_clanid=30894603"
     }
   },
@@ -74760,18 +74969,23 @@
   "3198890": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "9f024cfc",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4r7er7/scale-the-depths",
       "quasarplay": "https://store.steampowered.com/app/3198890/?curator_clanid=30894603"
     }
   },
@@ -75386,18 +75600,23 @@
   "3232860": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "81f4db9b",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jw7qq0/%E5%A5%A5%E3%83%B6%E6%B7%B5%E5%95%86%E5%BA%97%E8%A1%97",
       "quasarplay": "https://store.steampowered.com/app/3232860/?curator_clanid=30894603"
     }
   },
@@ -76247,13 +76466,13 @@
       "quasarplay"
     ],
     "links": [
-      "60ab21fb",
       "b9873ff5",
+      "60ab21fb",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 수나이스",
       "백업용",
+      "제작자 : 수나이스",
       "유저 한글 패치 - 수나이스 님"
     ],
     "patch_sources": [
@@ -77247,7 +77466,7 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 한글패치 스튜디오",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 한글패치 스튜디오",
       "한글 패치 - SummerSpring\n한글 패치 - 한무테"
     ],
     "patch_sources": [
@@ -77335,6 +77554,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4rvzkg/tales-beyond-the-tomb-the-farms-secret",
       "quasarplay": "https://store.steampowered.com/app/3374720/?curator_clanid=30894603"
+    }
+  },
+  "3375110": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "bd9162f4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jwqq1k/tiny-eden"
     }
   },
   "3376520": {
@@ -78177,6 +78414,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jw18ze/shards-of-order",
       "quasarplay": "https://store.steampowered.com/app/3432480/?curator_clanid=42788178"
+    }
+  },
+  "3432650": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "db0e888e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2eede/%E8%BF%BD%E6%9B%99"
     }
   },
   "3432750": {
@@ -79346,18 +79601,23 @@
   "3547270": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "2027ac6c",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614\n한글 패치 - 으잌"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4y7nre/worming-from-home",
       "quasarplay": "https://store.steampowered.com/app/3547270/?curator_clanid=30894603"
     }
   },
@@ -79613,13 +79873,16 @@
     ],
     "links": [
       "556d4306",
+      "8f8f3757",
       "exist"
     ],
     "patch_descriptions": [
       "제작자 : killterm",
+      "제작자 : 서랍장",
       "한글 패치 - killterm\n한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -79666,7 +79929,7 @@
       "quasarplay"
     ],
     "source_site_urls": {
-      "steamapp": "https://hanpe.net/app/4od7xx/magical-princess",
+      "steamapp": "https://hanpe.net/app/4od7xx/%EB%A7%A4%EC%A7%80%EC%BB%AC-%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4",
       "quasarplay": "https://store.steampowered.com/app/3562120/?curator_clanid=30894603"
     }
   },
@@ -81397,6 +81660,24 @@
       "quasarplay": "https://store.steampowered.com/app/3776410/?curator_clanid=30894603"
     }
   },
+  "3777850": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "f5c623fd"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jmwgg5/the-walking-dead-streets-of-survival"
+    }
+  },
   "3782920": {
     "type": "user",
     "sources": [
@@ -81804,13 +82085,13 @@
       "quasarplay"
     ],
     "links": [
-      "16f7152d",
       "2361892a",
+      "16f7152d",
       "exist"
     ],
     "patch_descriptions": [
-      "공식 한글 개선 패치 제작자 : 희망의가위",
       "공식 한글 개선 패치 제작자 : 바나나우유",
+      "공식 한글 개선 패치 제작자 : 희망의가위",
       "한글 개선 패치 - 바나나우유\n한글 개선 패치 - 희망의가위"
     ],
     "patch_sources": [
@@ -83139,6 +83420,24 @@
       "quasarplay": "https://store.steampowered.com/app/3971950/?curator_clanid=30894603"
     }
   },
+  "3975830": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "cf111753"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4qzd59/rolla"
+    }
+  },
   "3981100": {
     "type": "user",
     "sources": [
@@ -83214,6 +83513,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/l32od0/%E9%A2%A8%E9%9B%A8%E6%9D%A5%E8%A8%985"
+    }
+  },
+  "3992580": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9be80449"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lzmrw9/7-nights-with-vroombi"
     }
   },
   "3997370": {
@@ -83624,15 +83941,18 @@
       "b838607d",
       "0a55ec76",
       "a18a9062",
+      "62cc02d1",
       "exist"
     ],
     "patch_descriptions": [
       "제작자 : B0614",
       "제작자 : no40son",
       "제작자 : showneykim",
+      "제작자 : no40son",
       "한글 패치 - B0614\n한글 패치\n한글 패치 - no40son"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "steamapp",
       "steamapp",
@@ -83646,18 +83966,23 @@
   "4075620": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "7d089567",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/462pdx/combolands-roguelike-citybuilder",
       "quasarplay": "https://store.steampowered.com/app/4075620/?curator_clanid=30894603"
     }
   },
@@ -84217,18 +84542,23 @@
   "4146760": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "17914200",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jn27nn/apocalypter",
       "quasarplay": "https://store.steampowered.com/app/4146760/?curator_clanid=30894603"
     }
   },
@@ -84281,18 +84611,23 @@
   "4164790": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "47f84736",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614\n한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnk2kr/survival-log",
       "quasarplay": "https://store.steampowered.com/app/4164790/?curator_clanid=30894603"
     }
   },
@@ -84948,6 +85283,24 @@
       "steamapp": "https://hanpe.net/app/j5kxk3/i-hear-them"
     }
   },
+  "4274730": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "0607b65b"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4gee89/roguefort"
+    }
+  },
   "4286410": {
     "type": "user",
     "sources": [
@@ -85299,18 +85652,23 @@
   "4369130": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "264e38f0",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5z6q8/chop-chop-inc",
       "quasarplay": "https://store.steampowered.com/app/4369130/?curator_clanid=30894603"
     }
   },
@@ -85410,6 +85768,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4g0my9/yellowcreek-stories-the-cabin-watcher"
+    }
+  },
+  "4415740": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "63d8377d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j01y7x/the-pale-mimic"
     }
   },
   "4415750": {
@@ -85820,13 +86196,16 @@
     ],
     "links": [
       "be4e9ec2",
+      "cc5032f4",
       "exist"
     ],
     "patch_descriptions": [
       "제작자 : 으잌",
+      "제작자 : 서랍장",
       "한글 패치 - 으잌\n한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -86056,6 +86435,24 @@
       "steamapp": "https://hanpe.net/app/j8pz58/yokai-crossing"
     }
   },
+  "4618590": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "b8e3a8fd"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j07gk7/the-silver-crow"
+    }
+  },
   "4625290": {
     "type": "user",
     "sources": [
@@ -86118,18 +86515,23 @@
   "4634490": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "4e3d8651",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 서랍장",
       "한글 패치 - B0614"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jd8e3m/master-healer-kale-with-useless-party",
       "quasarplay": "https://store.steampowered.com/app/4634490/?curator_clanid=30894603"
     }
   },
@@ -86431,6 +86833,24 @@
       "quasarplay": "https://store.steampowered.com/app/4740420/?curator_clanid=30894603"
     }
   },
+  "4813190": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "60208132"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/46736x/camp-whittlewood"
+    }
+  },
   "4820610": {
     "type": "user",
     "sources": [
@@ -86577,6 +86997,24 @@
       "quasarplay": "https://store.steampowered.com/app/4867650/?curator_clanid=30894603"
     }
   },
+  "4870430": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "0a777cf9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j51yvm/tidy-up-history"
+    }
+  },
   "4870960": {
     "type": "user",
     "sources": [
@@ -86611,6 +87049,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4owg6n/wolfworld"
+    }
+  },
+  "4906910": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "e3849c53"
+    ],
+    "patch_descriptions": [
+      "제작자 : 서랍장"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jdmgrz/ashioto-ky%C5%8Dfu-footsteps-terror"
     }
   },
   "4920100": {
@@ -86709,6 +87165,24 @@
       "steamapp": "https://hanpe.net/app/jvwzz7/%EB%8D%B0%EC%8A%A4%EA%B2%8C%EC%9E%84-%EB%B3%B4%EA%B3%A0%EC%84%9C"
     }
   },
+  "5094490": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "01f68b5d"
+    ],
+    "patch_descriptions": [
+      "제작자 : AOS"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j0w722/olympus-2249"
+    }
+  },
   "5123270": {
     "type": "user",
     "sources": [
@@ -86728,7 +87202,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-11-30T02:24:32.384Z",
-    "total": 4059
+    "generated_at": "2026-12-03T20:51:03.651Z",
+    "total": 4080
   }
 }

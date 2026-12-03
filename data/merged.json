@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T02:24:32.384Z",
-    "total_with_steam_link": 4059,
+    "generated_at": "2026-12-03T20:51:03.651Z",
+    "total_with_steam_link": 4080,
     "total_without_steam_link": 15,
     "sources": [
       "steamapp",
@@ -76,27 +76,6 @@
       ]
     },
     {
-      "app_id": "1281220",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/1281220/Task_Force_Admiral_Vol1_American_Carrier_Battles/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - AOS"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/1281220/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "532840",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/532840/CAYNE/",
@@ -112,27 +91,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/532840/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "1374930",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/1374930/Black_Geyser_Couriers_of_Darkness/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - AOS"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/1374930/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -1084,27 +1042,6 @@
       ]
     },
     {
-      "app_id": "4146760",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/4146760/Apocalypter/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/4146760/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "3916440",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/3916440/771/",
@@ -1945,48 +1882,6 @@
       ]
     },
     {
-      "app_id": "722730",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/722730/Cogmind/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - AOS"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/722730/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "3547270",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/3547270/Worming_from_Home/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614\n한글 패치 - 으잌"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/3547270/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "2492660",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/2492660/METAL_GEAR_SOLID_Peace_Walker_Master_Collection_Version/",
@@ -2191,27 +2086,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/627270/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "3195440",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/3195440/Welcome_to_Elderfield/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - yoodong724\n한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/3195440/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -2569,48 +2443,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/3418690/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "3232860",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/3232860/OKUGAFUCHI_Shopping_Arcade/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/3232860/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "4075620",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/4075620/Combolands_Roguelike_Citybuilder/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/4075620/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -3226,27 +3058,6 @@
       ]
     },
     {
-      "app_id": "3160640",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/3160640/Dont_Drop_The_Cake/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - 으잌\n한글 패치 - 김까까\n한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/3160640/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "302130",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/302130/Brink_of_Consciousness_Dorian_Gray_Syndrome_Collectors_Edition/",
@@ -3451,27 +3262,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/1610440/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "4164790",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/4164790/Survival_Log/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614\n한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/4164790/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -4066,27 +3856,6 @@
       ]
     },
     {
-      "app_id": "4369130",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/4369130/Chop_Chop_Inc/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/4369130/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "2392500",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/2392500/Ever_17_The_Out_of_Infinity/",
@@ -4396,27 +4165,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/2695260/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "4634490",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/4634490/Master_Healer_Kale_with_useless_party/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/4634490/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -4864,27 +4612,6 @@
       ]
     },
     {
-      "app_id": "3198890",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/3198890/Scale_the_Depths/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/3198890/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "3939100",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/3939100/Insomnia_Chapter_One/",
@@ -5173,27 +4900,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/3726370/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "2904040",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/2904040/Cheap_Car_Repair/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - B0614\n한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/2904040/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -7609,27 +7315,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/3265070/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "919360",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/919360/Alaloth_Champions_of_The_Four_Kingdoms/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - AOS\n한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/919360/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -20789,6 +20474,27 @@
       ]
     },
     {
+      "app_id": "3992580",
+      "game_title": "7 Nights with Vroombi",
+      "steam_link": "https://store.steampowered.com/app/3992580",
+      "patch_type": "user",
+      "patch_links": [
+        "9be80449"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lzmrw9/7-nights-with-vroombi"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "381780",
       "game_title": "80 Days",
       "steam_link": "https://store.steampowered.com/app/381780",
@@ -21578,6 +21284,27 @@
       ]
     },
     {
+      "app_id": "333300",
+      "game_title": "ADOM (Ancient Domains Of Mystery)",
+      "steam_link": "https://store.steampowered.com/app/333300",
+      "patch_type": "user",
+      "patch_links": [
+        "2da3f49e"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jppxom/adom-ancient-domains-of-mystery"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "211440",
       "game_title": "Adventures of Shuggy",
       "steam_link": "https://store.steampowered.com/app/211440",
@@ -22214,6 +21941,32 @@
       ]
     },
     {
+      "app_id": "919360",
+      "game_title": "Alaloth: Champions of The Four Kingdoms",
+      "steam_link": "https://store.steampowered.com/app/919360",
+      "patch_type": "user",
+      "patch_links": [
+        "5a18cc91",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS",
+        "한글 패치 - AOS\n한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jv8995/alaloth-champions-of-the-four-kingdoms",
+        "quasarplay": "https://store.steampowered.com/app/919360/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "202750",
       "game_title": "Alan Wake's American Nightmare",
       "steam_link": "https://store.steampowered.com/app/202750",
@@ -22672,15 +22425,15 @@
       "steam_link": "https://store.steampowered.com/app/2826800",
       "patch_type": "user",
       "patch_links": [
-        "3c667726",
         "16446c51",
         "bbca844c",
+        "3c667726",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 으잌",
         "데모판 한글 패치 제작자 : 수나이스",
         "제작자 : 수나이스",
+        "제작자 : 으잌",
         "한글 패치 - 으잌\n한글 패치 - 수나이스\n한글 패치 - 한무테"
       ],
       "patch_sources": [
@@ -22860,13 +22613,13 @@
       "steam_link": "https://store.steampowered.com/app/3292260",
       "patch_type": "user",
       "patch_links": [
-        "60ab21fb",
         "b9873ff5",
+        "60ab21fb",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 수나이스",
         "백업용",
+        "제작자 : 수나이스",
         "유저 한글 패치 - 수나이스 님"
       ],
       "patch_sources": [
@@ -23181,15 +22934,15 @@
       "steam_link": "https://store.steampowered.com/app/1125240",
       "patch_type": "user",
       "patch_links": [
-        "73fc1de6",
         "ae936bd0",
         "de0069b1",
+        "73fc1de6",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : wagwagwa",
         "제작자 : 라이어게임",
         "제작자 : 한잡스",
+        "제작자 : wagwagwa",
         "유저 한글 패치 - 라이어게임\n유저 한글 패치 - wagwagwa"
       ],
       "patch_sources": [
@@ -23637,6 +23390,53 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "4146760",
+      "game_title": "Apocalypter",
+      "steam_link": "https://store.steampowered.com/app/4146760",
+      "patch_type": "user",
+      "patch_links": [
+        "17914200",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jn27nn/apocalypter",
+        "quasarplay": "https://store.steampowered.com/app/4146760/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
+      "app_id": "551620",
+      "game_title": "Approaching Infinity",
+      "steam_link": "https://store.steampowered.com/app/551620",
+      "patch_type": "user",
+      "patch_links": [
+        "f740b6e6"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4onkrk/approaching-infinity"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -24158,12 +23958,12 @@
       "steam_link": "https://store.steampowered.com/app/2328480",
       "patch_type": "user",
       "patch_links": [
-        "9181ff30",
-        "6c20726e"
+        "6c20726e",
+        "9181ff30"
       ],
       "patch_descriptions": [
-        "제작자 : 천지회",
-        "제작자 : 우육친구"
+        "제작자 : 우육친구",
+        "제작자 : 천지회"
       ],
       "patch_sources": [
         "steamapp",
@@ -24200,6 +24000,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "4906910",
+      "game_title": "Ashioto Kyōfu | Footsteps Terror",
+      "steam_link": "https://store.steampowered.com/app/4906910",
+      "patch_type": "user",
+      "patch_links": [
+        "e3849c53"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jdmgrz/ashioto-ky%C5%8Dfu-footsteps-terror"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -24509,13 +24330,13 @@
       "steam_link": "https://store.steampowered.com/app/964350",
       "patch_type": "user",
       "patch_links": [
-        "63056cd4",
         "61339d5c",
+        "63056cd4",
         "exist"
       ],
       "patch_descriptions": [
-        "백업용",
         "총괄 : 임미농 번역 : 이제나",
+        "백업용",
         "유저 한글 패치 - 임미농, 이제나"
       ],
       "patch_sources": [
@@ -24920,13 +24741,13 @@
       "steam_link": "https://store.steampowered.com/app/12900",
       "patch_type": "user",
       "patch_links": [
-        "3ba698cb",
         "120cbf96",
+        "3ba698cb",
         "exist"
       ],
       "patch_descriptions": [
-        "백업용 - 위 링크가 열리지 않을 시 사용",
         "주관: 래커 번역: 루아, 래커 검수: 래커 인터페이스 UI: 개나소랑 Thanks to- SaejangSoksae",
+        "백업용 - 위 링크가 열리지 않을 시 사용",
         "유저 한국어 패치 - 한필드"
       ],
       "patch_sources": [
@@ -26595,12 +26416,15 @@
       "steam_link": "https://store.steampowered.com/app/2895680",
       "patch_type": "user",
       "patch_links": [
-        "c1ab3c7a"
+        "c1ab3c7a",
+        "f53a09ec"
       ],
       "patch_descriptions": [
-        "제작자 : 막셋 데모판 한글화"
+        "제작자 : 막셋 데모판 한글화",
+        "제작자 : 서랍장"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp"
       ],
       "source_site_urls": {
@@ -27078,8 +26902,8 @@
       "steam_link": "https://store.steampowered.com/app/221040",
       "patch_type": "user",
       "patch_links": [
-        "157d7fd6",
         "fc9e6d27",
+        "157d7fd6",
         "exist"
       ],
       "patch_descriptions": [
@@ -27363,6 +27187,32 @@
       },
       "sources": [
         "steamapp"
+      ]
+    },
+    {
+      "app_id": "1374930",
+      "game_title": "Black Geyser: Couriers of Darkness",
+      "steam_link": "https://store.steampowered.com/app/1374930",
+      "patch_type": "user",
+      "patch_links": [
+        "b687c586",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS",
+        "한글 패치 - AOS"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4ekx5y/black-geyser-couriers-of-darkness",
+        "quasarplay": "https://store.steampowered.com/app/1374930/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
       ]
     },
     {
@@ -28213,13 +28063,13 @@
       "steam_link": "https://store.steampowered.com/app/439490",
       "patch_type": "user",
       "patch_links": [
-        "b8b6ba6e",
         "520e84ef",
+        "b8b6ba6e",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 시니탈프",
         "제작자 : 로브르",
+        "제작자 : 시니탈프",
         "유저 한글 패치 - Rovre\n유저 한글 패치 - Sepheille"
       ],
       "patch_sources": [
@@ -29375,13 +29225,13 @@
       "steam_link": "https://store.steampowered.com/app/2630",
       "patch_type": "user",
       "patch_links": [
-        "5588e0e7",
         "4fb3ff72",
+        "5588e0e7",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : urialia",
         "제작자 : 정보없음",
+        "제작자 : urialia",
         "유저 한글 패치 - urialia"
       ],
       "patch_sources": [
@@ -29736,6 +29586,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "4813190",
+      "game_title": "Camp Whittlewood",
+      "steam_link": "https://store.steampowered.com/app/4813190",
+      "patch_type": "user",
+      "patch_links": [
+        "60208132"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/46736x/camp-whittlewood"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -30561,6 +30432,32 @@
       ]
     },
     {
+      "app_id": "2904040",
+      "game_title": "Cheap Car Repair",
+      "steam_link": "https://store.steampowered.com/app/2904040",
+      "patch_type": "user",
+      "patch_links": [
+        "0f823604",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614\n한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jmeqxn/cheap-car-repair",
+        "quasarplay": "https://store.steampowered.com/app/2904040/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "1796790",
       "game_title": "Chef RPG",
       "steam_link": "https://store.steampowered.com/app/1796790",
@@ -30762,6 +30659,32 @@
       },
       "sources": [
         "steamapp"
+      ]
+    },
+    {
+      "app_id": "4369130",
+      "game_title": "Chop Chop Inc.",
+      "steam_link": "https://store.steampowered.com/app/4369130",
+      "patch_type": "user",
+      "patch_links": [
+        "264e38f0",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j5z6q8/chop-chop-inc",
+        "quasarplay": "https://store.steampowered.com/app/4369130/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
       ]
     },
     {
@@ -31125,15 +31048,15 @@
       "steam_link": "https://store.steampowered.com/app/493490",
       "patch_type": "user",
       "patch_links": [
-        "c61436ed",
         "71046d3b",
         "d7359562",
+        "c61436ed",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 위쳐",
         "백업용",
         "백업요 - 위 백업용 패치를 받기 전 필수 패치",
+        "제작자 : 위쳐",
         "유저 한국어 패치 - 시크한 위쳐 님"
       ],
       "patch_sources": [
@@ -31426,6 +31349,32 @@
       ]
     },
     {
+      "app_id": "722730",
+      "game_title": "Cogmind",
+      "steam_link": "https://store.steampowered.com/app/722730",
+      "patch_type": "user",
+      "patch_links": [
+        "dc35dd0d",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS",
+        "한글 패치 - AOS"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4g85m9/cogmind",
+        "quasarplay": "https://store.steampowered.com/app/722730/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "541210",
       "game_title": "Cold Waters",
       "steam_link": "https://store.steampowered.com/app/541210",
@@ -31526,6 +31475,32 @@
       },
       "sources": [
         "steamapp"
+      ]
+    },
+    {
+      "app_id": "4075620",
+      "game_title": "Combolands: Roguelike Citybuilder",
+      "steam_link": "https://store.steampowered.com/app/4075620",
+      "patch_type": "user",
+      "patch_links": [
+        "7d089567",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/462pdx/combolands-roguelike-citybuilder",
+        "quasarplay": "https://store.steampowered.com/app/4075620/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
       ]
     },
     {
@@ -33834,13 +33809,13 @@
       "steam_link": "https://store.steampowered.com/app/47780",
       "patch_type": "user",
       "patch_links": [
-        "9a3fbc2c",
         "4d210ef5",
+        "9a3fbc2c",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 정보없음",
         "제작: 루넨스님 폰트 변경 및 가독성 패치 v3",
+        "제작자 : 정보없음",
         "유저 한국어 패치 - 루넨스, 코지 님"
       ],
       "patch_sources": [
@@ -36186,6 +36161,32 @@
       ]
     },
     {
+      "app_id": "3160640",
+      "game_title": "Don't Drop The Cake",
+      "steam_link": "https://store.steampowered.com/app/3160640",
+      "patch_type": "user",
+      "patch_links": [
+        "11c9e02c",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - 으잌\n한글 패치 - 김까까\n한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lx5dwp/dont-drop-the-cake",
+        "quasarplay": "https://store.steampowered.com/app/3160640/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "611760",
       "game_title": "Don't Escape: 4 Days to Survive",
       "steam_link": "https://store.steampowered.com/app/611760",
@@ -36509,13 +36510,13 @@
       "steam_link": "https://store.steampowered.com/app/409160",
       "patch_type": "user",
       "patch_links": [
-        "52c56887",
         "44d2abe0",
+        "52c56887",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 기다리는 종이",
         "백업용",
+        "제작자 : 기다리는 종이",
         "유저 한국어 패치 - 기다리는_종이 님"
       ],
       "patch_sources": [
@@ -38056,17 +38057,17 @@
       "steam_link": "https://store.steampowered.com/app/977880",
       "patch_type": "user",
       "patch_links": [
-        "1f0f385e",
         "33e4c412",
-        "a657ec67",
         "82c0c7f8",
+        "a657ec67",
+        "1f0f385e",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : ㅇㅇ",
         "제작자 : eaubita 역물음표님, 광천김가루님과 함께 번역했습니다.",
-        "제작자 : Rikan 챕터 1 까지 번역",
         "제작자 : daivernon",
+        "제작자 : Rikan 챕터 1 까지 번역",
+        "제작자 : ㅇㅇ",
         "유저 한글 패치 - 팀 Eaubita\n유저 한글 패치 - daivernon\n유저 한글 패치"
       ],
       "patch_sources": [
@@ -40028,13 +40029,13 @@
       "steam_link": "https://store.steampowered.com/app/377160",
       "patch_type": "user",
       "patch_links": [
-        "e2449218",
         "7d2d25ff",
+        "e2449218",
         "exist"
       ],
       "patch_descriptions": [
-        "2024.5.14 기준 최신 업데이트 대응 및 개선판",
         "팀 왈도 제작 기존 한글패치",
+        "2024.5.14 기준 최신 업데이트 대응 및 개선판",
         "유저 한글 패치 - 팀 왈도,\n \n폴아웃 런던 한글 패치 - 폴갤러"
       ],
       "patch_sources": [
@@ -40573,13 +40574,13 @@
       "steam_link": "https://store.steampowered.com/app/1800790",
       "patch_type": "user",
       "patch_links": [
-        "27d8f7ab",
         "884cf0f4",
+        "27d8f7ab",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 거대토깽",
         "백업용",
+        "제작자 : 거대토깽",
         "유저 한글 패치 - 거대토깽 님"
       ],
       "patch_sources": [
@@ -41344,15 +41345,15 @@
       "steam_link": "https://store.steampowered.com/app/2597970",
       "patch_type": "user",
       "patch_links": [
-        "a3030729",
         "5ac03609",
         "10b151a1",
+        "a3030729",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 막셋",
         "제작자 : 수나이스",
         "백업용",
+        "제작자 : 막셋",
         "유저 한글 패치 - 수나이스 님,\n유저 한글 패치 - 막셋 님"
       ],
       "patch_sources": [
@@ -41642,13 +41643,13 @@
       "steam_link": "https://store.steampowered.com/app/527230",
       "patch_type": "official",
       "patch_links": [
-        "4fefb548",
         "fb055e82",
+        "4fefb548",
         "exist"
       ],
       "patch_descriptions": [
-        "오역 수정 패치",
         "백업용",
+        "오역 수정 패치",
         "유저 한글 패치 - flatsun"
       ],
       "patch_sources": [
@@ -47395,15 +47396,15 @@
       "steam_link": "https://store.steampowered.com/app/821880",
       "patch_type": "user",
       "patch_links": [
-        "862e03d5",
         "5579a2f3",
         "34ea7271",
+        "862e03d5",
         "exist"
       ],
       "patch_descriptions": [
+        "제작자 : 정보없음",
+        "제작자 : 정보없음",
         "제작자 : salgu1",
-        "제작자 : 정보없음",
-        "제작자 : 정보없음",
         "유저 한글 패치 - salgu\n유저 한글 패치 - booksky1991"
       ],
       "patch_sources": [
@@ -48182,13 +48183,13 @@
       "steam_link": "https://store.steampowered.com/app/2986600",
       "patch_type": "user",
       "patch_links": [
-        "a7c97bf0",
         "7930f9de",
+        "a7c97bf0",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 막셋",
         "제작자 : 빵또환",
+        "제작자 : 막셋",
         "유저 한글 패치 - 막셋 님"
       ],
       "patch_sources": [
@@ -49202,6 +49203,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "3126530",
+      "game_title": "Jupiter Hell Classic",
+      "steam_link": "https://store.steampowered.com/app/3126530",
+      "patch_type": "user",
+      "patch_links": [
+        "8a4de5d5"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4ge9qg/jupiter-hell-classic"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -51097,14 +51119,14 @@
       "steam_link": "https://store.steampowered.com/app/1823950",
       "patch_type": "user",
       "patch_links": [
-        "a8257b20",
         "3077e8fa",
+        "a8257b20",
         "exist",
         "exist"
       ],
       "patch_descriptions": [
-        "번역기를 이용한 한글화 제작팀 : 팀 AI",
         "제작자 : 한무테",
+        "번역기를 이용한 한글화 제작팀 : 팀 AI",
         "유저 한글 패치 - 한무테",
         "유저 한글 패치 - 팀 AI\n유저 한글 패치 - gusrud6151 님"
       ],
@@ -51156,13 +51178,16 @@
       "patch_type": "user",
       "patch_links": [
         "556d4306",
+        "8f8f3757",
         "exist"
       ],
       "patch_descriptions": [
         "제작자 : killterm",
+        "제작자 : 서랍장",
         "한글 패치 - killterm\n한글 패치 - 한무테"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "quasarplay"
       ],
@@ -51556,13 +51581,13 @@
       "steam_link": "https://store.steampowered.com/app/373770",
       "patch_type": "user",
       "patch_links": [
-        "4211c717",
         "b53c4724",
+        "4211c717",
         "exist"
       ],
       "patch_descriptions": [
-        "제작: △○□× 한글화: 시율 스팀 버전은 링크 댓글 설명 참고",
         "윈도우 10 한국어화 패치 적용 방법",
+        "제작: △○□× 한글화: 시율 스팀 버전은 링크 댓글 설명 참고",
         "유저 한국어 패치 - 시율 님"
       ],
       "patch_sources": [
@@ -53385,35 +53410,6 @@
       ]
     },
     {
-      "app_id": "3562120",
-      "game_title": "Magical Princess",
-      "steam_link": "https://store.steampowered.com/app/3562120",
-      "patch_type": "user",
-      "patch_links": [
-        "87db060f",
-        "d8d00c6d",
-        "exist"
-      ],
-      "patch_descriptions": [
-        "제작자 : 유하님",
-        "제작자 : 정보없음",
-        "유저 한글 패치 - 유하님\n유저 한글 패치 - B0614\n유저 한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "steamapp",
-        "steamapp",
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "steamapp": "https://hanpe.net/app/4od7xx/magical-princess",
-        "quasarplay": "https://store.steampowered.com/app/3562120/?curator_clanid=30894603"
-      },
-      "sources": [
-        "steamapp",
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "1271740",
       "game_title": "Magical Swordmaiden",
       "steam_link": "https://store.steampowered.com/app/1271740",
@@ -54023,6 +54019,32 @@
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/j8rg32/massacre-at-the-mirage",
         "quasarplay": "https://store.steampowered.com/app/2794610/?curator_clanid=42788178"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
+      "app_id": "4634490",
+      "game_title": "Master Healer Kale with useless party",
+      "steam_link": "https://store.steampowered.com/app/4634490",
+      "patch_type": "user",
+      "patch_links": [
+        "4e3d8651",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jd8e3m/master-healer-kale-with-useless-party",
+        "quasarplay": "https://store.steampowered.com/app/4634490/?curator_clanid=30894603"
       },
       "sources": [
         "steamapp",
@@ -55677,13 +55699,16 @@
       "patch_type": "user",
       "patch_links": [
         "be4e9ec2",
+        "cc5032f4",
         "exist"
       ],
       "patch_descriptions": [
         "제작자 : 으잌",
+        "제작자 : 서랍장",
         "한글 패치 - 으잌\n한글 패치 - B0614"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "quasarplay"
       ],
@@ -55705,15 +55730,18 @@
         "b838607d",
         "0a55ec76",
         "a18a9062",
+        "62cc02d1",
         "exist"
       ],
       "patch_descriptions": [
         "제작자 : B0614",
         "제작자 : no40son",
         "제작자 : showneykim",
+        "제작자 : no40son",
         "한글 패치 - B0614\n한글 패치\n한글 패치 - no40son"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "steamapp",
         "steamapp",
@@ -56045,13 +56073,16 @@
       "patch_type": "user",
       "patch_links": [
         "9a073890",
+        "a8103950",
         "exist"
       ],
       "patch_descriptions": [
         "제작자 : 로갤러",
+        "제작자 : AOS",
         "유저 한글 패치 - 로갤러 님"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "quasarplay"
       ],
@@ -58834,6 +58865,27 @@
       ]
     },
     {
+      "app_id": "688060",
+      "game_title": "Odd Realm",
+      "steam_link": "https://store.steampowered.com/app/688060",
+      "patch_type": "user",
+      "patch_links": [
+        "2d46f6d0"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jdnemw/odd-realm"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1817800",
       "game_title": "Oddsparks: 자동화 모험",
       "steam_link": "https://store.steampowered.com/app/1817800",
@@ -59000,6 +59052,27 @@
       ],
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/jwq2e7/old-school-musical"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "5094490",
+      "game_title": "Olympus 2249",
+      "steam_link": "https://store.steampowered.com/app/5094490",
+      "patch_type": "user",
+      "patch_links": [
+        "01f68b5d"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j0w722/olympus-2249"
       },
       "sources": [
         "steamapp"
@@ -61479,6 +61552,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "2572060",
+      "game_title": "Pixel Washer",
+      "steam_link": "https://store.steampowered.com/app/2572060",
+      "patch_type": "user",
+      "patch_links": [
+        "5799cbe3"
+      ],
+      "patch_descriptions": [
+        "공식 한글 개선 패치 제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lx79mp/pixel-washer"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -65132,6 +65226,48 @@
       ]
     },
     {
+      "app_id": "4274730",
+      "game_title": "Roguefort",
+      "steam_link": "https://store.steampowered.com/app/4274730",
+      "patch_type": "user",
+      "patch_links": [
+        "0607b65b"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4gee89/roguefort"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "3975830",
+      "game_title": "ROLLA",
+      "steam_link": "https://store.steampowered.com/app/3975830",
+      "patch_type": "user",
+      "patch_links": [
+        "cf111753"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4qzd59/rolla"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "285330",
       "game_title": "RollerCoaster Tycoon® 2: Triple Thrill Pack",
       "steam_link": "https://store.steampowered.com/app/285330",
@@ -66741,6 +66877,32 @@
       ]
     },
     {
+      "app_id": "3198890",
+      "game_title": "Scale the Depths",
+      "steam_link": "https://store.steampowered.com/app/3198890",
+      "patch_type": "user",
+      "patch_links": [
+        "9f024cfc",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4r7er7/scale-the-depths",
+        "quasarplay": "https://store.steampowered.com/app/3198890/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "2866430",
       "game_title": "Scarlet Defiance: The Wall Between Us",
       "steam_link": "https://store.steampowered.com/app/2866430",
@@ -66828,7 +66990,7 @@
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 한글패치 스튜디오",
+        "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 한글패치 스튜디오",
         "한글 패치 - SummerSpring\n한글 패치 - 한무테"
       ],
       "patch_sources": [
@@ -68287,6 +68449,27 @@
       ],
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/lzx852/shikhondo%E9%A3%9F%E9%AD%82%E5%BE%92-soul-eater"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "1178790",
+      "game_title": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate",
+      "steam_link": "https://store.steampowered.com/app/1178790",
+      "patch_type": "user",
+      "patch_links": [
+        "9a2f5959"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4qv2zz/shiren-the-wanderer-the-tower-of-fortune-and-the-dice-of-fate"
       },
       "sources": [
         "steamapp"
@@ -70458,13 +70641,16 @@
       "patch_type": "user",
       "patch_links": [
         "1162ab45",
+        "0b08b5db",
         "exist"
       ],
       "patch_descriptions": [
         "제작자 : 정보없음",
+        "제작자 : 서랍장",
         "한글 패치 - B0614\n한글 패치 - 한무테"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "quasarplay"
       ],
@@ -73396,6 +73582,32 @@
       ]
     },
     {
+      "app_id": "4164790",
+      "game_title": "Survival Log",
+      "steam_link": "https://store.steampowered.com/app/4164790",
+      "patch_type": "user",
+      "patch_links": [
+        "47f84736",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614\n한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jnk2kr/survival-log",
+        "quasarplay": "https://store.steampowered.com/app/4164790/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "1207650",
       "game_title": "Suzerain",
       "steam_link": "https://store.steampowered.com/app/1207650",
@@ -74283,6 +74495,32 @@
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/j08wz6/tangledeep",
         "quasarplay": "https://store.steampowered.com/app/628770/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
+      "app_id": "1281220",
+      "game_title": "Task Force Admiral - Vol.1: American Carrier Battles",
+      "steam_link": "https://store.steampowered.com/app/1281220",
+      "patch_type": "user",
+      "patch_links": [
+        "d762325c",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS",
+        "한글 패치 - AOS"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/46n169/task-force-admiral-vol1-american-carrier-battles",
+        "quasarplay": "https://store.steampowered.com/app/1281220/?curator_clanid=30894603"
       },
       "sources": [
         "steamapp",
@@ -77773,11 +78011,11 @@
       "steam_link": "https://store.steampowered.com/app/1783560",
       "patch_type": "user",
       "patch_links": [
-        "fd69b04c",
+        "1f477c4a",
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 저무",
+        "원작자 : 저무 님 수정자 : 카이리",
         "유저 한글 패치 - 저무"
       ],
       "patch_sources": [
@@ -78619,6 +78857,27 @@
       ]
     },
     {
+      "app_id": "4415740",
+      "game_title": "The Pale Mimic",
+      "steam_link": "https://store.steampowered.com/app/4415740",
+      "patch_type": "user",
+      "patch_links": [
+        "63d8377d"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j01y7x/the-pale-mimic"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "3409620",
       "game_title": "The Path Home",
       "steam_link": "https://store.steampowered.com/app/3409620",
@@ -79140,6 +79399,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "4618590",
+      "game_title": "The Silver Crow",
+      "steam_link": "https://store.steampowered.com/app/4618590",
+      "patch_type": "user",
+      "patch_links": [
+        "b8e3a8fd"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j07gk7/the-silver-crow"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -80004,6 +80284,27 @@
       ]
     },
     {
+      "app_id": "3777850",
+      "game_title": "The Walking Dead: Streets of Survival",
+      "steam_link": "https://store.steampowered.com/app/3777850",
+      "patch_type": "user",
+      "patch_links": [
+        "f5c623fd"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jmwgg5/the-walking-dead-streets-of-survival"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "866800",
       "game_title": "The Walking Dead: The Final Season",
       "steam_link": "https://store.steampowered.com/app/866800",
@@ -80726,6 +81027,27 @@
       ]
     },
     {
+      "app_id": "4870430",
+      "game_title": "Tidy Up History",
+      "steam_link": "https://store.steampowered.com/app/4870430",
+      "patch_type": "user",
+      "patch_links": [
+        "0a777cf9"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j51yvm/tidy-up-history"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "3895310",
       "game_title": "Till Checkout Do Us Part",
       "steam_link": "https://store.steampowered.com/app/3895310",
@@ -80844,6 +81166,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "3375110",
+      "game_title": "Tiny Eden",
+      "steam_link": "https://store.steampowered.com/app/3375110",
+      "patch_type": "user",
+      "patch_links": [
+        "bd9162f4"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jwqq1k/tiny-eden"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -83666,6 +84009,27 @@
       ]
     },
     {
+      "app_id": "1135810",
+      "game_title": "Vault of the Void",
+      "steam_link": "https://store.steampowered.com/app/1135810",
+      "patch_type": "user",
+      "patch_links": [
+        "9d6cb4f3"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lxy0n7/vault-of-the-void"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1857950",
       "game_title": "VEIN",
       "steam_link": "https://store.steampowered.com/app/1857950",
@@ -84999,6 +85363,27 @@
       ]
     },
     {
+      "app_id": "2135870",
+      "game_title": "WarpVector",
+      "steam_link": "https://store.steampowered.com/app/2135870",
+      "patch_type": "user",
+      "patch_links": [
+        "d744d442"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4r0w97/warpvector"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1267470",
       "game_title": "Warriors of the Nile",
       "steam_link": "https://store.steampowered.com/app/1267470",
@@ -85398,6 +85783,32 @@
       ]
     },
     {
+      "app_id": "3195440",
+      "game_title": "Welcome to Elderfield",
+      "steam_link": "https://store.steampowered.com/app/3195440",
+      "patch_type": "user",
+      "patch_links": [
+        "ad8bf6e2",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - yoodong724\n한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lk1ovq/welcome-to-elderfield",
+        "quasarplay": "https://store.steampowered.com/app/3195440/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "2515240",
       "game_title": "Welcome to Kowloon",
       "steam_link": "https://store.steampowered.com/app/2515240",
@@ -85639,13 +86050,16 @@
       "patch_type": "user",
       "patch_links": [
         "f16f67b7",
+        "4c818b1a",
         "exist"
       ],
       "patch_descriptions": [
         "제작자 : 정보없음",
+        "제작자 : 서랍장",
         "한글 패치 - B0614"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "quasarplay"
       ],
@@ -86245,6 +86659,32 @@
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/41r30p/world-of-horror",
         "quasarplay": "https://store.steampowered.com/app/913740/?curator_clanid=42788178"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
+      "app_id": "3547270",
+      "game_title": "Worming from Home",
+      "steam_link": "https://store.steampowered.com/app/3547270",
+      "patch_type": "user",
+      "patch_links": [
+        "2027ac6c",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614\n한글 패치 - 으잌"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4y7nre/worming-from-home",
+        "quasarplay": "https://store.steampowered.com/app/3547270/?curator_clanid=30894603"
       },
       "sources": [
         "steamapp",
@@ -87536,6 +87976,27 @@
       ]
     },
     {
+      "app_id": "2125420",
+      "game_title": "Zorbus",
+      "steam_link": "https://store.steampowered.com/app/2125420",
+      "patch_type": "user",
+      "patch_links": [
+        "a22bbb22"
+      ],
+      "patch_descriptions": [
+        "제작자 : AOS"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4ekrrk/zorbus"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "427680",
       "game_title": "Zwei: The Arges Adventure",
       "steam_link": "https://store.steampowered.com/app/427680",
@@ -88390,13 +88851,13 @@
       "steam_link": "https://store.steampowered.com/app/1238040",
       "patch_type": "user",
       "patch_links": [
-        "d15aa210",
         "3f5a96ae",
+        "d15aa210",
         "exist"
       ],
       "patch_descriptions": [
-        "기존 한글패치",
         "이 한국어 팩을 만든 사람들 (가나다순으로 정렬) 김쌍자 / 넵 / 루카 / 이오 / GoodGood / 버찌 / taamro",
+        "기존 한글패치",
         "유저 한글 패치 - taamro 님"
       ],
       "patch_sources": [
@@ -89003,6 +89464,35 @@
       },
       "sources": [
         "steamapp"
+      ]
+    },
+    {
+      "app_id": "3562120",
+      "game_title": "매지컬 프린세스",
+      "steam_link": "https://store.steampowered.com/app/3562120",
+      "patch_type": "user",
+      "patch_links": [
+        "87db060f",
+        "d8d00c6d",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 유하님",
+        "제작자 : 정보없음",
+        "유저 한글 패치 - 유하님\n유저 한글 패치 - B0614\n유저 한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4od7xx/%EB%A7%A4%EC%A7%80%EC%BB%AC-%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4",
+        "quasarplay": "https://store.steampowered.com/app/3562120/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
       ]
     },
     {
@@ -92184,13 +92674,13 @@
       "steam_link": "https://store.steampowered.com/app/838350",
       "patch_type": "user",
       "patch_links": [
-        "a88ca286",
         "1bb75f0b",
+        "a88ca286",
         "exist"
       ],
       "patch_descriptions": [
-        "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
         "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 기존 한글패치",
+        "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
         "유저 한국어 패치 - 소요객잔 카페"
       ],
       "patch_sources": [
@@ -93194,13 +93684,13 @@
       "steam_link": "https://store.steampowered.com/app/1761390",
       "patch_type": "user",
       "patch_links": [
-        "ec48b7f2",
         "00c7fe78",
+        "ec48b7f2",
         "exist"
       ],
       "patch_descriptions": [
-        "곡 목록 & 가사 한글 패치",
         "추가 한글화 패치 - 그래픽 한글화",
+        "곡 목록 & 가사 한글 패치",
         "그래픽 한국어화 MOD(곡 목록 & 가사 한국어) 패치 - 책벌레공상가 님"
       ],
       "patch_sources": [
@@ -95702,6 +96192,32 @@
       ]
     },
     {
+      "app_id": "3232860",
+      "game_title": "奥ヶ淵商店街",
+      "steam_link": "https://store.steampowered.com/app/3232860",
+      "patch_type": "user",
+      "patch_links": [
+        "81f4db9b",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장",
+        "한글 패치 - B0614"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jw7qq0/%E5%A5%A5%E3%83%B6%E6%B7%B5%E5%95%86%E5%BA%97%E8%A1%97",
+        "quasarplay": "https://store.steampowered.com/app/3232860/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "1100180",
       "game_title": "妖精大戦争 〜 東方三月精",
       "steam_link": "https://store.steampowered.com/app/1100180",
@@ -96920,12 +97436,12 @@
       "steam_link": "https://store.steampowered.com/app/1420650",
       "patch_type": "user",
       "patch_links": [
-        "4f772054",
-        "128d3459"
+        "128d3459",
+        "4f772054"
       ],
       "patch_descriptions": [
-        "스팀에서 한글판 바로 실행법 1. thcrap 를 게임 폴더에 압축 해제 2. thcrap 실행 3. Find games in a specific folder 클릭 4. in the games' folder 클릭 5. 게임 실행파일 이름변경 -> (예 : th095 -> th095_1) 6. thcrap_loader -> th095 으로 변경 7. config 폴더 -> games.js 연 후 th095 실행 파일 경로 파일명 수정 (th095.exe->th095_1.exe) 8. 스팀 속성 -> 시작 옵션에 \"ko.js\" th095 추가",
-        "백업용"
+        "백업용",
+        "스팀에서 한글판 바로 실행법 1. thcrap 를 게임 폴더에 압축 해제 2. thcrap 실행 3. Find games in a specific folder 클릭 4. in the games' folder 클릭 5. 게임 실행파일 이름변경 -> (예 : th095 -> th095_1) 6. thcrap_loader -> th095 으로 변경 7. config 폴더 -> games.js 연 후 th095 실행 파일 경로 파일명 수정 (th095.exe->th095_1.exe) 8. 스팀 속성 -> 시작 옵션에 \"ko.js\" th095 추가"
       ],
       "patch_sources": [
         "steamapp",
@@ -97367,13 +97883,13 @@
       "steam_link": "https://store.steampowered.com/app/3831120",
       "patch_type": "official",
       "patch_links": [
-        "16f7152d",
         "2361892a",
+        "16f7152d",
         "exist"
       ],
       "patch_descriptions": [
-        "공식 한글 개선 패치 제작자 : 희망의가위",
         "공식 한글 개선 패치 제작자 : 바나나우유",
+        "공식 한글 개선 패치 제작자 : 희망의가위",
         "한글 개선 패치 - 바나나우유\n한글 개선 패치 - 희망의가위"
       ],
       "patch_sources": [
@@ -98418,6 +98934,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "3432650",
+      "game_title": "追曙",
+      "steam_link": "https://store.steampowered.com/app/3432650",
+      "patch_type": "user",
+      "patch_links": [
+        "db0e888e"
+      ],
+      "patch_descriptions": [
+        "제작자 : 서랍장"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/l2eede/%E8%BF%BD%E6%9B%99"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {

@@ -2940,6 +2940,21 @@
     "stove_url": "https://store.onstove.com/ko/games/1037"
   },
   {
+    "app_id": "1399670",
+    "stove_game_no": "2264",
+    "stove_product_no": "1034",
+    "game_title": "인스턴트 파머 (Instant Farmer)",
+    "steam_link": "https://store.steampowered.com/app/1399670",
+    "patch_type": "official",
+    "patch_links": [
+      "exist"
+    ],
+    "patch_descriptions": [
+      ""
+    ],
+    "stove_url": "https://store.onstove.com/ko/games/1034"
+  },
+  {
     "app_id": "1399660",
     "stove_game_no": "2284",
     "stove_product_no": "1053",
@@ -2983,21 +2998,6 @@
       ""
     ],
     "stove_url": "https://store.onstove.com/ko/games/1035"
-  },
-  {
-    "app_id": "1399670",
-    "stove_game_no": "2264",
-    "stove_product_no": "1034",
-    "game_title": "인스턴트 파머 (Instant Farmer)",
-    "steam_link": "https://store.steampowered.com/app/1399670",
-    "patch_type": "official",
-    "patch_links": [
-      "exist"
-    ],
-    "patch_descriptions": [
-      ""
-    ],
-    "stove_url": "https://store.onstove.com/ko/games/1034"
   },
   {
     "app_id": "1233540",
