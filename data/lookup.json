@@ -1542,6 +1542,24 @@
       "quasarplay": "https://store.steampowered.com/app/10680/?curator_clanid=42788178"
     }
   },
+  "11480": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5a64f010"
+    ],
+    "patch_descriptions": [
+      "제작자 : akansas."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jn3wmk/soldiers-heroes-of-world-war-ii-enhanced-edition"
+    }
+  },
   "12130": {
     "type": "user",
     "sources": [
@@ -3702,6 +3720,24 @@
       "quasarplay": "https://store.steampowered.com/app/39500/?curator_clanid=42788178"
     }
   },
+  "39550": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "d118bf3f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2ywq2/spellforce-2-anniversary-edition"
+    }
+  },
   "39650": {
     "type": "user",
     "sources": [
@@ -5430,6 +5466,24 @@
       "quasarplay": "https://store.steampowered.com/app/111800/?curator_clanid=42788178"
     }
   },
+  "112100": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9660a458"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jvkpv9/avadon-the-black-fortress"
+    }
+  },
   "115110": {
     "type": "user",
     "sources": [
@@ -5621,6 +5675,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4o6wen/cave-story",
       "quasarplay": "https://store.steampowered.com/app/200900/?curator_clanid=42788178"
+    }
+  },
+  "200960": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "37f185dd"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5r307/geneforge-1"
     }
   },
   "201271": {
@@ -8666,6 +8738,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jp5o03/murdered-soul-suspect",
       "quasarplay": "https://store.steampowered.com/app/233290/?curator_clanid=42788178"
+    }
+  },
+  "233310": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "624e0e1e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/46g35x/avadon-2-the-corruption"
     }
   },
   "233450": {
@@ -20799,6 +20889,24 @@
       "steamapp": "https://hanpe.net/app/jpodqn/megadimension-neptunia-vii"
     }
   },
+  "460780": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "e1e6170d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lkgm8r/avadon-3-the-warborn"
+    }
+  },
   "460790": {
     "type": "user",
     "sources": [
@@ -28081,6 +28189,24 @@
       "steamapp": "https://hanpe.net/app/lz6rgp/%E6%9D%B1%E6%96%B9%E6%86%91%E4%BE%9D%E8%8F%AF-antinomy-of-common-flowers"
     }
   },
+  "717610": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "163ab00b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lxz6kp/a-case-of-distrust"
+    }
+  },
   "718650": {
     "type": "official",
     "sources": [
@@ -34241,6 +34367,24 @@
       "quasarplay": "https://store.steampowered.com/app/1023690/?curator_clanid=42788178"
     }
   },
+  "1023700": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "caea13f3"
+    ],
+    "patch_descriptions": [
+      "제작자 : yuuyuu (패치 제작), T1JAC(석하) (한국어 검수·배포)"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpx1y3/palais-de-reine"
+    }
+  },
   "1023790": {
     "type": "official",
     "sources": [
@@ -37339,13 +37483,13 @@
       "quasarplay"
     ],
     "links": [
-      "f5f85933",
       "bc8d5027",
+      "f5f85933",
       "exist"
     ],
     "patch_descriptions": [
-      "한국어 개선 모드 제작자 : St.DoctorCowbell",
       "음차 번역 모드 제작자 : Redeemer",
+      "한국어 개선 모드 제작자 : St.DoctorCowbell",
       "번역 개선 패치 - St.DoctorCowbell\n번역 개선 패치 - Redeemer"
     ],
     "patch_sources": [
@@ -48531,23 +48675,18 @@
   "1646850": {
     "type": "user",
     "sources": [
-      "steamapp",
       "quasarplay"
     ],
     "links": [
-      "180dffb8",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 한무테",
       "한글 패치 - SP복숭아\n한글 패치 - 한무테"
     ],
     "patch_sources": [
-      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
-      "steamapp": "https://hanpe.net/app/lx5zv7/spacebourne-2",
       "quasarplay": "https://store.steampowered.com/app/1646850/?curator_clanid=42788178"
     }
   },
@@ -49882,15 +50021,15 @@
       "quasarplay"
     ],
     "links": [
-      "906b73be",
       "96a732ed",
       "82124e48",
+      "906b73be",
       "exist"
     ],
     "patch_descriptions": [
-      "Free Lanes 업데이트, Terran Armada DLC 번역",
       "통합 한글화",
       "Starfield: Shattered Space DLC 한글패치 번역기를 이용한 한글화",
+      "Free Lanes 업데이트, Terran Armada DLC 번역",
       "유저 한글 패치 - 팀왈도"
     ],
     "patch_sources": [
@@ -59733,23 +59872,18 @@
   "2287150": {
     "type": "user",
     "sources": [
-      "steamapp",
       "quasarplay"
     ],
     "links": [
-      "5c001cda",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 한무테",
       "유저 한글 패치 - 한무테 님"
     ],
     "patch_sources": [
-      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
-      "steamapp": "https://hanpe.net/app/jpq5oo/revenge-of-the-mage",
       "quasarplay": "https://store.steampowered.com/app/2287150/?curator_clanid=42788178"
     }
   },
@@ -63046,6 +63180,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/2472770/?curator_clanid=30894603"
+    }
+  },
+  "2473890": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "4cad2877"
+    ],
+    "patch_descriptions": [
+      "제작자 : 김도"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j005m2/ddinosaur-with-double-ds"
     }
   },
   "2474030": {
@@ -70151,23 +70303,18 @@
   "2909110": {
     "type": "user",
     "sources": [
-      "steamapp",
       "quasarplay"
     ],
     "links": [
-      "23fb076a",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 한무테",
       "유저 한글 패치 - gusrud6151 님"
     ],
     "patch_sources": [
-      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
-      "steamapp": "https://hanpe.net/app/jwmd5e/nuclear-nightmare",
       "quasarplay": "https://store.steampowered.com/app/2909110/?curator_clanid=42788178"
     }
   },
@@ -71320,18 +71467,23 @@
   "2967950": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "2f4d0f66",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 으잌㉪",
       "한글 패치 - 으잌"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lz8gno/the-witchs-bakery",
       "quasarplay": "https://store.steampowered.com/app/2967950/?curator_clanid=30894603"
     }
   },
@@ -77933,8 +78085,8 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 막셋",
-      "제작자 : 으잌",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 막셋",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 으잌",
       "유저 한글 패치 - 막셋\n유저 한글 패치 - 으잌㉪"
     ],
     "patch_sources": [
@@ -78404,7 +78556,7 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : SAM7599",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : SAM7599",
       "한글 패치 - SAM7599"
     ],
     "patch_sources": [
@@ -78931,6 +79083,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/3470560/?curator_clanid=30894603"
+    }
+  },
+  "3473210": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "8ba621a6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 수나이스"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4g83k9/family-manners"
     }
   },
   "3474310": {
@@ -80244,6 +80414,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lz6k5p/the-dark-queen-of-mortholme",
       "quasarplay": "https://store.steampowered.com/app/3587610/?curator_clanid=30894603"
+    }
+  },
+  "3588960": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "e6802ffe"
+    ],
+    "patch_descriptions": [
+      "제작자 : adios1579-lgtm"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jdd9mm/%E6%81%8B%E6%84%9B0%E3%82%AD%E3%83%AD%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB"
     }
   },
   "3590290": {
@@ -81564,7 +81752,7 @@
       "d25fecec"
     ],
     "patch_descriptions": [
-      "제작자 : 도도"
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 도도"
     ],
     "patch_sources": [
       "steamapp"
@@ -82436,7 +82624,7 @@
       "cd25dc04"
     ],
     "patch_descriptions": [
-      "제작자 : 도도 VPN 필요 -"
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 도도 VPN 필요 -"
     ],
     "patch_sources": [
       "steamapp"
@@ -83961,6 +84149,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lx7397/mole",
       "quasarplay": "https://store.steampowered.com/app/4064510/?curator_clanid=30894603"
+    }
+  },
+  "4074770": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "87b5e79d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 수나이스"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4exkvz/the-empty-eyes"
     }
   },
   "4075620": {
@@ -86453,6 +86659,24 @@
       "steamapp": "https://hanpe.net/app/j07gk7/the-silver-crow"
     }
   },
+  "4624140": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "fcb19c68"
+    ],
+    "patch_descriptions": [
+      "제작자 : 수나이스 특이사항 : 패치 적용 후 게임 언어에서 English를 선택해야 합니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l30820/murder-castle"
+    }
+  },
   "4625290": {
     "type": "user",
     "sources": [
@@ -86785,7 +87009,7 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : Pixel4a",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : Pixel4a",
       "한글 패치 - Pixel4a"
     ],
     "patch_sources": [
@@ -87152,9 +87376,9 @@
       "5acf81c3"
     ],
     "patch_descriptions": [
-      "제작자 : 사에",
-      "제작자 : 시라네",
-      "제작자 : 코드치기싫음"
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 사에",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 시라네",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 코드치기싫음"
     ],
     "patch_sources": [
       "steamapp",
@@ -87183,6 +87407,24 @@
       "steamapp": "https://hanpe.net/app/j0w722/olympus-2249"
     }
   },
+  "5119790": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "457bc45e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 김도"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lxo1nz/death-momotaro"
+    }
+  },
   "5123270": {
     "type": "user",
     "sources": [
@@ -87202,7 +87444,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-07T02:13:32.273Z",
-    "total": 4080
+    "generated_at": "2026-12-10T09:11:05.894Z",
+    "total": 4094
   }
 }
