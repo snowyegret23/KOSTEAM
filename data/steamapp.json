@@ -641,9 +641,9 @@
   },
   {
     "app_id": "7670",
-    "game_title": "BioShock™",
+    "game_title": "BioShock™ (2007)",
     "steam_link": "https://store.steampowered.com/app/7670",
-    "source_site_url": "https://hanpe.net/app/jpo0k3/bioshocktm",
+    "source_site_url": "https://hanpe.net/app/jpo0k3/bioshocktm-2007",
     "patch_type": "user",
     "patch_links": [
       "0c0ca081",
@@ -725,9 +725,9 @@
   },
   {
     "app_id": "8870",
-    "game_title": "바이오쇼크 인피니트: 컴플리트 에디션",
+    "game_title": "바이오쇼크 인피니트: 레거시 에디션",
     "steam_link": "https://store.steampowered.com/app/8870",
-    "source_site_url": "https://hanpe.net/app/j56z37/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%87%BC%ED%81%AC-%EC%9D%B8%ED%94%BC%EB%8B%88%ED%8A%B8-%EC%BB%B4%ED%94%8C%EB%A6%AC%ED%8A%B8-%EC%97%90%EB%94%94%EC%85%98",
+    "source_site_url": "https://hanpe.net/app/j56z37/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%87%BC%ED%81%AC-%EC%9D%B8%ED%94%BC%EB%8B%88%ED%8A%B8-%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%97%90%EB%94%94%EC%85%98",
     "patch_type": "official",
     "patch_links": [
       "9786a69d"
@@ -10558,9 +10558,9 @@
   },
   {
     "app_id": "409710",
-    "game_title": "바이오쇼크 리마스터",
+    "game_title": "바이오쇼크: 레거시 에디션",
     "steam_link": "https://store.steampowered.com/app/409710",
-    "source_site_url": "https://hanpe.net/app/jnnyvk/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%87%BC%ED%81%AC-%EB%A6%AC%EB%A7%88%EC%8A%A4%ED%84%B0",
+    "source_site_url": "https://hanpe.net/app/jnnyvk/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%87%BC%ED%81%AC-%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%97%90%EB%94%94%EC%85%98",
     "patch_type": "user",
     "patch_links": [
       "93fd1593",
@@ -10573,9 +10573,9 @@
   },
   {
     "app_id": "409720",
-    "game_title": "바이오쇼크 2 리마스터",
+    "game_title": "바이오쇼크 2: 레거시 에디션",
     "steam_link": "https://store.steampowered.com/app/409720",
-    "source_site_url": "https://hanpe.net/app/j99xg3/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%87%BC%ED%81%AC-2-%EB%A6%AC%EB%A7%88%EC%8A%A4%ED%84%B0",
+    "source_site_url": "https://hanpe.net/app/j99xg3/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%87%BC%ED%81%AC-2-%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%97%90%EB%94%94%EC%85%98",
     "patch_type": "user",
     "patch_links": [
       "8e4df5fd"
@@ -25704,6 +25704,19 @@
     ],
     "patch_descriptions": [
       "원작자 : 저무 님 수정자 : 카이리"
+    ]
+  },
+  {
+    "app_id": "1786790",
+    "game_title": "Magical Girl Celesphonia",
+    "steam_link": "https://store.steampowered.com/app/1786790",
+    "source_site_url": "https://hanpe.net/app/4gk8z3/magical-girl-celesphonia",
+    "patch_type": "user",
+    "patch_links": [
+      "11928798"
+    ],
+    "patch_descriptions": [
+      "제작자 : 금진"
     ]
   },
   {
