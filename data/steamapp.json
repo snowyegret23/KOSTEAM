@@ -158,6 +158,19 @@
     ]
   },
   {
+    "app_id": "2210",
+    "game_title": "Quake 4",
+    "steam_link": "https://store.steampowered.com/app/2210",
+    "source_site_url": "https://hanpe.net/app/4od3gk/quake-4",
+    "patch_type": "user",
+    "patch_links": [
+      "3e55785c"
+    ],
+    "patch_descriptions": [
+      "제작자 : 로제카"
+    ]
+  },
+  {
     "app_id": "2310",
     "game_title": "Quake",
     "steam_link": "https://store.steampowered.com/app/2310",
@@ -3282,6 +3295,45 @@
     ]
   },
   {
+    "app_id": "200980",
+    "game_title": "Geneforge 2",
+    "steam_link": "https://store.steampowered.com/app/200980",
+    "source_site_url": "https://hanpe.net/app/4ewkgk/geneforge-2",
+    "patch_type": "user",
+    "patch_links": [
+      "7562eb3a"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
+    "app_id": "200990",
+    "game_title": "Geneforge 3",
+    "steam_link": "https://store.steampowered.com/app/200990",
+    "source_site_url": "https://hanpe.net/app/l7dx3z/geneforge-3",
+    "patch_type": "user",
+    "patch_links": [
+      "6bc5f451"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
+    "app_id": "201000",
+    "game_title": "Geneforge 4: Rebellion",
+    "steam_link": "https://store.steampowered.com/app/201000",
+    "source_site_url": "https://hanpe.net/app/j8r072/geneforge-4-rebellion",
+    "patch_type": "user",
+    "patch_links": [
+      "c2b14456"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "201271",
     "game_title": "A Total War Saga: FALL OF THE SAMURAI",
     "steam_link": "https://store.steampowered.com/app/201271",
@@ -5216,6 +5268,19 @@
     "patch_descriptions": [
       "rlarlgmdwkd 님 제작 0.1버전",
       "제작자 : 스타비즈"
+    ]
+  },
+  {
+    "app_id": "237850",
+    "game_title": "Dreamfall Chapters",
+    "steam_link": "https://store.steampowered.com/app/237850",
+    "source_site_url": "https://hanpe.net/app/j5qrg3/dreamfall-chapters",
+    "patch_type": "user",
+    "patch_links": [
+      "75ba3f5e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
     ]
   },
   {
@@ -16995,6 +17060,19 @@
     ]
   },
   {
+    "app_id": "868520",
+    "game_title": "killer7",
+    "steam_link": "https://store.steampowered.com/app/868520",
+    "source_site_url": "https://hanpe.net/app/j9566r/killer7",
+    "patch_type": "user",
+    "patch_links": [
+      "b542ee01"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
     "app_id": "869300",
     "game_title": "The Darkest Woods",
     "steam_link": "https://store.steampowered.com/app/869300",
@@ -22056,6 +22134,19 @@
     ]
   },
   {
+    "app_id": "1320140",
+    "game_title": "Small Saga",
+    "steam_link": "https://store.steampowered.com/app/1320140",
+    "source_site_url": "https://hanpe.net/app/jpnk2w/small-saga",
+    "patch_type": "user",
+    "patch_links": [
+      "a4c4ab53"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
+    ]
+  },
+  {
     "app_id": "1322290",
     "game_title": "The Case Book of Arne",
     "steam_link": "https://store.steampowered.com/app/1322290",
@@ -23066,6 +23157,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "1440440",
+    "game_title": "Sam & Max Save the World",
+    "steam_link": "https://store.steampowered.com/app/1440440",
+    "source_site_url": "https://hanpe.net/app/jpv1xw/sam-max-save-the-world",
+    "patch_type": "user",
+    "patch_links": [
+      "7b649130"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
     ]
   },
   {
@@ -25488,6 +25592,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "1747050",
+    "game_title": "Sam & Max: Beyond Time and Space",
+    "steam_link": "https://store.steampowered.com/app/1747050",
+    "source_site_url": "https://hanpe.net/app/lxz0xp/sam-max-beyond-time-and-space",
+    "patch_type": "user",
+    "patch_links": [
+      "1f5e159a"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
     ]
   },
   {
@@ -34921,6 +35038,19 @@
     ]
   },
   {
+    "app_id": "3187010",
+    "game_title": "Dinocop",
+    "steam_link": "https://store.steampowered.com/app/3187010",
+    "source_site_url": "https://hanpe.net/app/jwvg67/dinocop",
+    "patch_type": "user",
+    "patch_links": [
+      "3e2392ef"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
+    ]
+  },
+  {
     "app_id": "3187290",
     "game_title": "Winning Post 10 2025",
     "steam_link": "https://store.steampowered.com/app/3187290",
@@ -35990,6 +36120,19 @@
     ]
   },
   {
+    "app_id": "3370490",
+    "game_title": "Giggleland",
+    "steam_link": "https://store.steampowered.com/app/3370490",
+    "source_site_url": "https://hanpe.net/app/l25212/giggleland",
+    "patch_type": "user",
+    "patch_links": [
+      "c072fe23"
+    ],
+    "patch_descriptions": [
+      "제작자 : 김까까"
+    ]
+  },
+  {
     "app_id": "3370870",
     "game_title": "Berry Bury Berry",
     "steam_link": "https://store.steampowered.com/app/3370870",
@@ -36995,12 +37138,12 @@
     "source_site_url": "https://hanpe.net/app/l79xqp/burial",
     "patch_type": "user",
     "patch_links": [
-      "30c4cffc",
-      "c89713c0"
+      "c89713c0",
+      "30c4cffc"
     ],
     "patch_descriptions": [
-      "제작자 : 막셋",
-      "제작자 : 한무테"
+      "제작자 : 한무테",
+      "제작자 : 막셋"
     ]
   },
   {
@@ -37652,6 +37795,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 막셋"
+    ]
+  },
+  {
+    "app_id": "3717070",
+    "game_title": "WWE 2K26",
+    "steam_link": "https://store.steampowered.com/app/3717070",
+    "source_site_url": "https://hanpe.net/app/jn5g98/wwe-2k26",
+    "patch_type": "user",
+    "patch_links": [
+      "7801b0c1"
+    ],
+    "patch_descriptions": [
+      "제작자 : ㎙☆"
     ]
   },
   {
@@ -39385,6 +39541,19 @@
     ],
     "patch_descriptions": [
       "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : 듀콩"
+    ]
+  },
+  {
+    "app_id": "4264260",
+    "game_title": "Utawarerumono: Past and Present Rediscovered",
+    "steam_link": "https://store.steampowered.com/app/4264260",
+    "source_site_url": "https://hanpe.net/app/jdv9ww/utawarerumono-past-and-present-rediscovered",
+    "patch_type": "user",
+    "patch_links": [
+      "1604744b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 레트로겜보이"
     ]
   },
   {

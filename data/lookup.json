@@ -268,6 +268,24 @@
       "quasarplay": "https://store.steampowered.com/app/2100/?curator_clanid=42788178"
     }
   },
+  "2210": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "3e55785c"
+    ],
+    "patch_descriptions": [
+      "제작자 : 로제카"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4od3gk/quake-4"
+    }
+  },
   "2310": {
     "type": "user",
     "sources": [
@@ -5695,6 +5713,60 @@
       "steamapp": "https://hanpe.net/app/j5r307/geneforge-1"
     }
   },
+  "200980": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "7562eb3a"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4ewkgk/geneforge-2"
+    }
+  },
+  "200990": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "6bc5f451"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l7dx3z/geneforge-3"
+    }
+  },
+  "201000": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "c2b14456"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j8r072/geneforge-4-rebellion"
+    }
+  },
   "201271": {
     "type": "user",
     "sources": [
@@ -9078,6 +9150,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lkv18r/expeditions-conquistador",
       "quasarplay": "https://store.steampowered.com/app/237430/?curator_clanid=42788178"
+    }
+  },
+  "237850": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "75ba3f5e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5qrg3/dreamfall-chapters"
     }
   },
   "237930": {
@@ -31343,6 +31433,24 @@
       "stove": "https://store.onstove.com/ko/games/443"
     }
   },
+  "868520": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "b542ee01"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j9566r/killer7"
+    }
+  },
   "869300": {
     "type": "user",
     "sources": [
@@ -42098,18 +42206,23 @@
   "1320140": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "a4c4ab53",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 늑발",
       "한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpnk2w/small-saga",
       "quasarplay": "https://store.steampowered.com/app/1320140/?curator_clanid=30894603"
     }
   },
@@ -44660,6 +44773,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4r76kr/%E4%B8%89%E5%9B%BD%E7%BE%A4%E8%8B%B1%E4%BC%A07"
+    }
+  },
+  "1440440": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "7b649130"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpv1xw/sam-max-save-the-world"
     }
   },
   "1440500": {
@@ -50655,6 +50786,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/1746930/?curator_clanid=30894603"
+    }
+  },
+  "1747050": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "1f5e159a"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lxz0xp/sam-max-beyond-time-and-space"
     }
   },
   "1747830": {
@@ -74890,6 +75039,24 @@
       "quasarplay": "https://store.steampowered.com/app/3185890/?curator_clanid=30894603"
     }
   },
+  "3187010": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "3e2392ef"
+    ],
+    "patch_descriptions": [
+      "제작자 : 늑발"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jwvg67/dinocop"
+    }
+  },
   "3187290": {
     "type": "user",
     "sources": [
@@ -77502,6 +77669,24 @@
       "steamapp": "https://hanpe.net/app/lkod5r/%E6%88%91%E7%9A%84%E5%90%8C%E4%BA%8B%E4%B8%8D%E5%AF%B9%E5%8A%B2"
     }
   },
+  "3370490": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "c072fe23"
+    ],
+    "patch_descriptions": [
+      "제작자 : 김까까"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l25212/giggleland"
+    }
+  },
   "3370870": {
     "type": "user",
     "sources": [
@@ -80016,13 +80201,13 @@
       "quasarplay"
     ],
     "links": [
-      "30c4cffc",
       "c89713c0",
+      "30c4cffc",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 막셋",
       "제작자 : 한무테",
+      "제작자 : 막셋",
       "유저 한글 패치 - 막셋\n유저 한글 패치 - 한무테"
     ],
     "patch_sources": [
@@ -81482,6 +81667,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/l79n1o/dead-tapes-fading-father",
       "quasarplay": "https://store.steampowered.com/app/3716850/?curator_clanid=30894603"
+    }
+  },
+  "3717070": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "7801b0c1"
+    ],
+    "patch_descriptions": [
+      "제작자 : ㎙☆"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jn5g98/wwe-2k26"
     }
   },
   "3720950": {
@@ -85456,18 +85659,23 @@
   "4264260": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "1604744b",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 레트로겜보이",
       "한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jdv9ww/utawarerumono-past-and-present-rediscovered",
       "quasarplay": "https://store.steampowered.com/app/4264260/?curator_clanid=30894603"
     }
   },
@@ -87462,7 +87670,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-12T10:52:35.270Z",
-    "total": 4095
+    "generated_at": "2026-12-14T09:19:01.254Z",
+    "total": 4106
   }
 }

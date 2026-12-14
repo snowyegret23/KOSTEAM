@@ -3120,21 +3120,6 @@
     "stove_url": "https://store.onstove.com/ko/games/849"
   },
   {
-    "app_id": "552620",
-    "stove_game_no": "497",
-    "stove_product_no": "134",
-    "game_title": "ATOM RPG",
-    "steam_link": "https://store.steampowered.com/app/552620",
-    "patch_type": "official",
-    "patch_links": [
-      "exist"
-    ],
-    "patch_descriptions": [
-      ""
-    ],
-    "stove_url": "https://store.onstove.com/ko/games/134"
-  },
-  {
     "app_id": "1398740",
     "stove_game_no": "1986",
     "stove_product_no": "936",
@@ -3148,6 +3133,21 @@
       ""
     ],
     "stove_url": "https://store.onstove.com/ko/games/936"
+  },
+  {
+    "app_id": "552620",
+    "stove_game_no": "497",
+    "stove_product_no": "134",
+    "game_title": "ATOM RPG",
+    "steam_link": "https://store.steampowered.com/app/552620",
+    "patch_type": "official",
+    "patch_links": [
+      "exist"
+    ],
+    "patch_descriptions": [
+      ""
+    ],
+    "stove_url": "https://store.onstove.com/ko/games/134"
   },
   {
     "app_id": "1110050",
