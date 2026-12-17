@@ -2,18 +2,9 @@
   "curator_id": 42788178,
   "curator_name": "Curator #42788178",
   "curator_url": "https://store.steampowered.com/curator/42788178/",
-  "total_games": 1828,
-  "exported_at": "2026-12-14T09:18:47.074482",
+  "total_games": 1827,
+  "exported_at": "2026-12-17T01:41:21.985484",
   "games": [
-    {
-      "appid": "284050",
-      "url": "https://store.steampowered.com/app/284050/Sanitarium/",
-      "curator_url": "https://store.steampowered.com/app/284050/?curator_clanid=42788178",
-      "review": "한글 패치 - Rudigars",
-      "review_has_url": true,
-      "review_url_count": 1,
-      "type": "recommended"
-    },
     {
       "appid": "730830",
       "url": "https://store.steampowered.com/app/730830/Escape_from_Monkey_Island/",

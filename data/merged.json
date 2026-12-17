@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T09:19:01.254Z",
+    "generated_at": "2026-12-17T01:41:36.312Z",
     "total_with_steam_link": 4106,
     "total_without_steam_link": 16,
     "sources": [
@@ -67193,24 +67193,19 @@
       "steam_link": "https://store.steampowered.com/app/284050",
       "patch_type": "user",
       "patch_links": [
-        "9ac424a9",
-        "exist"
+        "9ac424a9"
       ],
       "patch_descriptions": [
-        "제작자 : Rudigars",
-        "한글 패치 - Rudigars"
+        "제작자 : Rudigars"
       ],
       "patch_sources": [
-        "steamapp",
-        "quasarplay"
+        "steamapp"
       ],
       "source_site_urls": {
-        "steamapp": "https://hanpe.net/app/4q7p1x/sanitarium",
-        "quasarplay": "https://store.steampowered.com/app/284050/?curator_clanid=42788178"
+        "steamapp": "https://hanpe.net/app/4q7p1x/sanitarium"
       },
       "sources": [
-        "steamapp",
-        "quasarplay"
+        "steamapp"
       ]
     },
     {
