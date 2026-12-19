@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T01:41:36.312Z",
-  "total": 4106,
-  "alias_updated_at": "2026-12-17T01:40:31.761Z",
-  "hanpe_last_modified": "20261213204750",
-  "lookup_sha256": "8561713576bbb736ef55f8f1fac5b2bfb3e74065a3251af487e46429be06e771",
-  "lookup_size": 2014472,
+  "generated_at": "2026-12-19T00:08:58.735Z",
+  "total": 4115,
+  "alias_updated_at": "2026-12-19T00:07:52.126Z",
+  "hanpe_last_modified": "20261218180141",
+  "lookup_sha256": "f6509ab8d27b85f03540ba4e7c971179aec543fd64b2beff8712cd77a1e804ce",
+  "lookup_size": 2018370,
   "alias_sha256": "c5d1ccf55ca866c13aa294e5a2c19d55702b22a17209635f36a73a01e5ff1205",
   "alias_size": 85
 }

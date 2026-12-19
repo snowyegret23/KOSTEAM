@@ -1,6 +1,21 @@
 [
   {
     "app_id": null,
+    "stove_game_no": "17824",
+    "stove_product_no": "107393",
+    "game_title": "파랑(破浪): 충무공의 반격",
+    "steam_link": "",
+    "patch_type": "official",
+    "patch_links": [
+      "exist"
+    ],
+    "patch_descriptions": [
+      ""
+    ],
+    "stove_url": "https://store.onstove.com/ko/games/107393"
+  },
+  {
+    "app_id": null,
     "stove_game_no": "16637",
     "stove_product_no": "106268",
     "game_title": "MazeParty",

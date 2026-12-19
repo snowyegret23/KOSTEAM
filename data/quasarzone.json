@@ -2,8 +2,8 @@
   "curator_id": 30894603,
   "curator_name": "Curator #30894603",
   "curator_url": "https://store.steampowered.com/curator/30894603/",
-  "total_games": 1385,
-  "exported_at": "2026-12-17T01:41:21.994741",
+  "total_games": 1387,
+  "exported_at": "2026-12-19T00:08:44.607318",
   "games": [
     {
       "appid": "384630",
@@ -1329,6 +1329,15 @@
       "type": "recommended"
     },
     {
+      "appid": "5044770",
+      "url": "https://store.steampowered.com/app/5044770/The_Death_Game_Report/",
+      "curator_url": "https://store.steampowered.com/app/5044770/?curator_clanid=30894603",
+      "review": "한글 패치 - 사에\n한글 패치 - 시라네\n한글 패치 - 코드치기싫어졌음",
+      "review_has_url": true,
+      "review_url_count": 3,
+      "type": "recommended"
+    },
+    {
       "appid": "3547270",
       "url": "https://store.steampowered.com/app/3547270/Worming_from_Home/",
       "curator_url": "https://store.steampowered.com/app/3547270/?curator_clanid=30894603",
@@ -1693,6 +1702,15 @@
       "url": "https://store.steampowered.com/app/221680/Rocksmith_2014_Edition_REMASTERED_LEARN_PLAY/",
       "curator_url": "https://store.steampowered.com/app/221680/?curator_clanid=30894603",
       "review": "한글 패치 - ㅁㅁㅇ",
+      "review_has_url": true,
+      "review_url_count": 1,
+      "type": "recommended"
+    },
+    {
+      "appid": "4423590",
+      "url": "https://store.steampowered.com/app/4423590/U_TSU_TSU_TSU/",
+      "curator_url": "https://store.steampowered.com/app/4423590/?curator_clanid=30894603",
+      "review": "한글 패치 - 델망",
       "review_has_url": true,
       "review_url_count": 1,
       "type": "recommended"

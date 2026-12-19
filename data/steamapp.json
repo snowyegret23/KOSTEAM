@@ -3699,6 +3699,19 @@
     ]
   },
   {
+    "app_id": "207170",
+    "game_title": "Legend of Grimrock",
+    "steam_link": "https://store.steampowered.com/app/207170",
+    "source_site_url": "https://hanpe.net/app/jpg8rw/legend-of-grimrock",
+    "patch_type": "user",
+    "patch_links": [
+      "1425f7b1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
     "app_id": "207320",
     "game_title": "Ys: The Oath in Felghana",
     "steam_link": "https://store.steampowered.com/app/207320",
@@ -6086,6 +6099,19 @@
     ]
   },
   {
+    "app_id": "251730",
+    "game_title": "Legend of Grimrock 2",
+    "steam_link": "https://store.steampowered.com/app/251730",
+    "source_site_url": "https://hanpe.net/app/4rzowg/legend-of-grimrock-2",
+    "patch_type": "user",
+    "patch_links": [
+      "fb90483e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
     "app_id": "251830",
     "game_title": "Stick it to The Man!",
     "steam_link": "https://store.steampowered.com/app/251830",
@@ -6131,12 +6157,12 @@
     "source_site_url": "https://hanpe.net/app/46gy0e/slender-the-arrival",
     "patch_type": "user",
     "patch_links": [
-      "dd43ffa9",
-      "a1800a72"
+      "a1800a72",
+      "dd43ffa9"
     ],
     "patch_descriptions": [
-      "제작자 : 거대토깽",
-      "백업용"
+      "백업용",
+      "제작자 : 거대토깽"
     ]
   },
   {
@@ -7933,6 +7959,19 @@
     ],
     "patch_descriptions": [
       "suny4629 님 제작 개인 검수판"
+    ]
+  },
+  {
+    "app_id": "312200",
+    "game_title": "Chasm",
+    "steam_link": "https://store.steampowered.com/app/312200",
+    "source_site_url": "https://hanpe.net/app/j02qm1/chasm",
+    "patch_type": "user",
+    "patch_links": [
+      "ed05ebb1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
     ]
   },
   {
@@ -15953,6 +15992,19 @@
     ]
   },
   {
+    "app_id": "751820",
+    "game_title": "Black Future '88",
+    "steam_link": "https://store.steampowered.com/app/751820",
+    "source_site_url": "https://hanpe.net/app/41p1r5/black-future-88",
+    "patch_type": "user",
+    "patch_links": [
+      "b7f664a6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
+    ]
+  },
+  {
     "app_id": "753640",
     "game_title": "Outer Wilds",
     "steam_link": "https://store.steampowered.com/app/753640",
@@ -20927,11 +20979,15 @@
     "patch_type": "official",
     "patch_links": [
       "7cae5f18",
-      "faf8a1f1"
+      "faf8a1f1",
+      "9342fff1",
+      "20b0010b"
     ],
     "patch_descriptions": [
       "공식 한글 개선 패치",
-      "공식 한글 개선 패치"
+      "공식 한글 개선 패치",
+      "제작자 : 한글패치 저장소",
+      "제작자 : 대한글화시대"
     ]
   },
   {
@@ -22870,6 +22926,32 @@
     ]
   },
   {
+    "app_id": "1420290",
+    "game_title": "No More Heroes",
+    "steam_link": "https://store.steampowered.com/app/1420290",
+    "source_site_url": "https://hanpe.net/app/jm2r5d/no-more-heroes",
+    "patch_type": "user",
+    "patch_links": [
+      "905b45e6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
+    "app_id": "1420300",
+    "game_title": "No More Heroes 2: Desperate Struggle",
+    "steam_link": "https://store.steampowered.com/app/1420300",
+    "source_site_url": "https://hanpe.net/app/417o3q/no-more-heroes-2-desperate-struggle",
+    "patch_type": "user",
+    "patch_links": [
+      "8d763899"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
     "app_id": "1420650",
     "game_title": "東方文花帖 ～ Shoot the Bullet.",
     "steam_link": "https://store.steampowered.com/app/1420650",
@@ -24745,6 +24827,19 @@
     ],
     "patch_descriptions": [
       "제작자 : Rovre (로브르)"
+    ]
+  },
+  {
+    "app_id": "1635980",
+    "game_title": "Kubinashi Recollection",
+    "steam_link": "https://store.steampowered.com/app/1635980",
+    "source_site_url": "https://hanpe.net/app/jdexdv/kubinashi-recollection",
+    "patch_type": "user",
+    "patch_links": [
+      "ff1b0c69"
+    ],
+    "patch_descriptions": [
+      "스팀용 한글패치"
     ]
   },
   {
@@ -26861,6 +26956,19 @@
     "patch_descriptions": [
       "제작자 : 천지회 기술지원 : 으잌",
       "한 글 팀 : 플스대마왕"
+    ]
+  },
+  {
+    "app_id": "1932680",
+    "game_title": "LunarLux",
+    "steam_link": "https://store.steampowered.com/app/1932680",
+    "source_site_url": "https://hanpe.net/app/4q9wgo/lunarlux",
+    "patch_type": "user",
+    "patch_links": [
+      "96cc65cc"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
     ]
   },
   {
@@ -32844,9 +32952,9 @@
   },
   {
     "app_id": "2835780",
-    "game_title": "Gem Miner TD",
+    "game_title": "보석 광부 TD",
     "steam_link": "https://store.steampowered.com/app/2835780",
-    "source_site_url": "https://hanpe.net/app/l38krz/gem-miner-td",
+    "source_site_url": "https://hanpe.net/app/l38krz/%EB%B3%B4%EC%84%9D-%EA%B4%91%EB%B6%80-td",
     "patch_type": "user",
     "patch_links": [
       "dd1857d5"
@@ -34951,12 +35059,12 @@
     "source_site_url": "https://hanpe.net/app/419dwv/investigation",
     "patch_type": "user",
     "patch_links": [
-      "f0ce684b",
-      "c85101b8"
+      "c85101b8",
+      "f0ce684b"
     ],
     "patch_descriptions": [
-      "제작자 : 수나이스",
-      "백업용"
+      "백업용",
+      "제작자 : 수나이스"
     ]
   },
   {
@@ -38907,9 +39015,9 @@
   },
   {
     "app_id": "4075620",
-    "game_title": "Combolands: Roguelike Citybuilder",
+    "game_title": "Combolands: 도시 건설 로그라이크",
     "steam_link": "https://store.steampowered.com/app/4075620",
-    "source_site_url": "https://hanpe.net/app/462pdx/combolands-roguelike-citybuilder",
+    "source_site_url": "https://hanpe.net/app/462pdx/combolands-%EB%8F%84%EC%8B%9C-%EA%B1%B4%EC%84%A4-%EB%A1%9C%EA%B7%B8%EB%9D%BC%EC%9D%B4%ED%81%AC",
     "patch_type": "user",
     "patch_links": [
       "7d089567"
@@ -40118,6 +40226,19 @@
     ]
   },
   {
+    "app_id": "4580450",
+    "game_title": "おかゆにゅ～～む！R ~Okayunyumu！R~",
+    "steam_link": "https://store.steampowered.com/app/4580450",
+    "source_site_url": "https://hanpe.net/app/4qvzpd/%E3%81%8A%E3%81%8B%E3%82%86%E3%81%AB%E3%82%85%E3%82%80r-okayunyumur",
+    "patch_type": "user",
+    "patch_links": [
+      "9932c65b"
+    ],
+    "patch_descriptions": [
+      "제작자 : Zephyros 설치마법사 프로그램 실행으로 패치"
+    ]
+  },
+  {
     "app_id": "4602120",
     "game_title": "500 FINGER FILLET",
     "steam_link": "https://store.steampowered.com/app/4602120",
@@ -40403,9 +40524,9 @@
   },
   {
     "app_id": "4870430",
-    "game_title": "Tidy Up History",
+    "game_title": "역사 정리꾼 Tidy Up History",
     "steam_link": "https://store.steampowered.com/app/4870430",
-    "source_site_url": "https://hanpe.net/app/j51yvm/tidy-up-history",
+    "source_site_url": "https://hanpe.net/app/j51yvm/%EC%97%AD%EC%82%AC-%EC%A0%95%EB%A6%AC%EA%BE%BC-tidy-up-history",
     "patch_type": "user",
     "patch_links": [
       "0a777cf9"
