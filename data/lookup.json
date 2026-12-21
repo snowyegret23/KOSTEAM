@@ -1828,6 +1828,24 @@
       "quasarplay": "https://store.steampowered.com/app/13520/?curator_clanid=42788178"
     }
   },
+  "13530": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "f704fe8c"
+    ],
+    "patch_descriptions": [
+      "제작자 : Rudigars"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lx3qnl/prince-of-persia-the-two-thronestm"
+    }
+  },
   "13540": {
     "type": "user",
     "sources": [
@@ -23208,7 +23226,7 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 정보없음",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
       "유저 한국어 패치 - 팀 임시"
     ],
     "patch_sources": [
@@ -29738,18 +29756,23 @@
   "787850": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "7b8b0bab",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 정보없음",
       "한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j8q97k/heroine-anthem-zero-2-scalescars-oath",
       "quasarplay": "https://store.steampowered.com/app/787850/?curator_clanid=30894603"
     }
   },
@@ -33602,14 +33625,17 @@
     "links": [
       "d4ce29ec",
       "6b622b13",
+      "0f666727",
       "exist"
     ],
     "patch_descriptions": [
       "1. 릴리즈 페이지로 이동 2. 가장 위에 있는 버전의 Assets 클릭하면 받을 수 있는 파일들이 나옴 3. 설명서에 적힌 파일을 다운",
       "제작자 : Partholon",
+      "제작자 : 매코미",
       "한글 패치 - refracta, Viz\n한글 패치 - Partholon"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "steamapp",
       "quasarplay"
@@ -38728,6 +38754,24 @@
       "quasarplay": "https://store.steampowered.com/app/1171370/?curator_clanid=42788178"
     }
   },
+  "1172980": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "a111cf5f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jn2pd8/%E7%BB%AE%E7%BD%97%E5%9B%9B%E6%97%B6%E8%B0%AD"
+    }
+  },
   "1174400": {
     "type": "user",
     "sources": [
@@ -40578,6 +40622,60 @@
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/1261520/?curator_clanid=42788178",
       "stove": "https://store.onstove.com/ko/games/813"
+    }
+  },
+  "1262540": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "7e7e3997"
+    ],
+    "patch_descriptions": [
+      "제작자 : 스탁_P"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnevo6/need-for-speedtm"
+    }
+  },
+  "1262560": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "27d448d4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 노말리토"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j52mme/need-for-speedtm-most-wanted"
+    }
+  },
+  "1262580": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "27be87c5"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jme5e5/need-for-speedtm-payback"
     }
   },
   "1262600": {
@@ -57433,7 +57531,7 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : s10th",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : s10th",
       "한글 패치 - s10th24b\n한글 패치 - 한무테"
     ],
     "patch_sources": [
@@ -76221,7 +76319,7 @@
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : whiteline7",
+      "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : whiteline7",
       "유저 한글 패치 - whiteline7"
     ],
     "patch_sources": [
@@ -77380,6 +77478,24 @@
       "quasarplay": "https://store.steampowered.com/app/3339880/?curator_clanid=30894603"
     }
   },
+  "3339970": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "cec896d5"
+    ],
+    "patch_descriptions": [
+      "제작자 : 프리파머"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jp6e7n/wendyquest-legend-of-the-four-corner-stones"
+    }
+  },
   "3341000": {
     "type": "user",
     "sources": [
@@ -78226,6 +78342,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jdn8zm/battlegroupvr2"
+    }
+  },
+  "3386350": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "77005566"
+    ],
+    "patch_descriptions": [
+      "제작자 : endure1100"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jn3y96/shinjuku-anomaly"
     }
   },
   "3387330": {
@@ -82297,12 +82431,15 @@
       "steamapp"
     ],
     "links": [
-      "47a07133"
+      "47a07133",
+      "2c0b6705"
     ],
     "patch_descriptions": [
-      "데모판 한글화 제작자 : 마히히"
+      "데모판 한글화 제작자 : 마히히",
+      "제작자 : etashi04"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp"
     ],
     "source_site_urls": {
@@ -85947,7 +86084,7 @@
       "steamapp"
     ],
     "source_site_urls": {
-      "steamapp": "https://hanpe.net/app/jp7dok/xenofeels"
+      "steamapp": "https://hanpe.net/app/jp7dok/%EC%A0%9C%EB%85%B8%ED%95%84%EC%A6%88-xenofeels"
     }
   },
   "4294370": {
@@ -86113,6 +86250,30 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j03gdo/%E7%99%BE%E5%B0%BA%E6%A7%98"
+    }
+  },
+  "4348910": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5580ac89",
+      "82f5ab3e",
+      "514ead70"
+    ],
+    "patch_descriptions": [
+      "제작자 : SummerSpring",
+      "제작자 : jjpatch12",
+      "제작자 : Gangmin"
+    ],
+    "patch_sources": [
+      "steamapp",
+      "steamapp",
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lzwgk9/probably-stolen-cyberpunk-shopkeeper-sim"
     }
   },
   "4354460": {
@@ -86456,6 +86617,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4rm75r/deductopia"
+    }
+  },
+  "4437140": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "6fce8c60"
+    ],
+    "patch_descriptions": [
+      "제작자 : Endure1100"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j860qz/if-you-stay"
     }
   },
   "4450800": {
@@ -87597,6 +87776,24 @@
       "quasarplay": "https://store.steampowered.com/app/4840880/?curator_clanid=30894603"
     }
   },
+  "4861430": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "ff990da3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 쿨탐중"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4qw38x/llm-tycoon"
+    }
+  },
   "4867650": {
     "type": "user",
     "sources": [
@@ -87759,6 +87956,24 @@
       "quasarplay": "https://store.steampowered.com/app/4969200/?curator_clanid=30894603"
     }
   },
+  "4986750": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "a4c0b030"
+    ],
+    "patch_descriptions": [
+      "제작자 : o-tantk"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jvwgro/sabado"
+    }
+  },
   "5044770": {
     "type": "user",
     "sources": [
@@ -87842,8 +88057,26 @@
       "steamapp": "https://hanpe.net/app/4yov2w/%E6%92%A9%E5%A6%B9%E6%A8%A1%E6%8B%9F%E5%99%A8%E5%A4%87%E8%83%8E%E7%9A%84%E8%A7%89%E9%86%92"
     }
   },
+  "5204830": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "45882a5f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 940"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5wkk8/deleted-wiki-clean-up-the-lost-files"
+    }
+  },
   "_meta": {
-    "generated_at": "2026-12-19T00:08:58.735Z",
-    "total": 4115
+    "generated_at": "2026-12-21T00:07:01.405Z",
+    "total": 4127
   }
 }

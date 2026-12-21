@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T00:08:58.735Z",
-    "total_with_steam_link": 4115,
+    "generated_at": "2026-12-21T00:07:01.405Z",
+    "total_with_steam_link": 4127,
     "total_without_steam_link": 17,
     "sources": [
       "steamapp",
@@ -3430,27 +3430,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/2085000/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "787850",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/787850/Heroine_Anthem_Zero_2_Scalescars_Oath/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/787850/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -34752,6 +34731,27 @@
       ]
     },
     {
+      "app_id": "5204830",
+      "game_title": "Deleted Wiki: Clean Up the Lost Files",
+      "steam_link": "https://store.steampowered.com/app/5204830",
+      "patch_type": "user",
+      "patch_links": [
+        "45882a5f"
+      ],
+      "patch_descriptions": [
+        "제작자 : 940"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j5wkk8/deleted-wiki-clean-up-the-lost-files"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1305720",
       "game_title": "Delores: A Thimbleweed Park Mini-Adventure",
       "steam_link": "https://store.steampowered.com/app/1305720",
@@ -38094,14 +38094,17 @@
       "patch_links": [
         "d4ce29ec",
         "6b622b13",
+        "0f666727",
         "exist"
       ],
       "patch_descriptions": [
         "1. 릴리즈 페이지로 이동 2. 가장 위에 있는 버전의 Assets 클릭하면 받을 수 있는 파일들이 나옴 3. 설명서에 적힌 파일을 다운",
         "제작자 : Partholon",
+        "제작자 : 매코미",
         "한글 패치 - refracta, Viz\n한글 패치 - Partholon"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "steamapp",
         "quasarplay"
@@ -45716,6 +45719,32 @@
       ]
     },
     {
+      "app_id": "787850",
+      "game_title": "Heroine Anthem Zero 2 : Scalescars Oath",
+      "steam_link": "https://store.steampowered.com/app/787850",
+      "patch_type": "user",
+      "patch_links": [
+        "7b8b0bab",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 정보없음",
+        "한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j8q97k/heroine-anthem-zero-2-scalescars-oath",
+        "quasarplay": "https://store.steampowered.com/app/787850/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "1093370",
       "game_title": "Hexelectric",
       "steam_link": "https://store.steampowered.com/app/1093370",
@@ -47820,6 +47849,27 @@
       ]
     },
     {
+      "app_id": "4437140",
+      "game_title": "if you stay",
+      "steam_link": "https://store.steampowered.com/app/4437140",
+      "patch_type": "user",
+      "patch_links": [
+        "6fce8c60"
+      ],
+      "patch_descriptions": [
+        "제작자 : Endure1100"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j860qz/if-you-stay"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "694060",
       "game_title": "Ignis Universia: Eternal Sisters Saga DX",
       "steam_link": "https://store.steampowered.com/app/694060",
@@ -48286,7 +48336,7 @@
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : s10th",
+        "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : s10th",
         "한글 패치 - s10th24b\n한글 패치 - 한무테"
       ],
       "patch_sources": [
@@ -52704,6 +52754,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "4861430",
+      "game_title": "LLM Tycoon",
+      "steam_link": "https://store.steampowered.com/app/4861430",
+      "patch_type": "user",
+      "patch_links": [
+        "ff990da3"
+      ],
+      "patch_descriptions": [
+        "제작자 : 쿨탐중"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4qw38x/llm-tycoon"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -57870,6 +57941,69 @@
       ]
     },
     {
+      "app_id": "1262540",
+      "game_title": "Need for Speed™",
+      "steam_link": "https://store.steampowered.com/app/1262540",
+      "patch_type": "user",
+      "patch_links": [
+        "7e7e3997"
+      ],
+      "patch_descriptions": [
+        "제작자 : 스탁_P"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jnevo6/need-for-speedtm"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "1262560",
+      "game_title": "Need for Speed™ Most Wanted",
+      "steam_link": "https://store.steampowered.com/app/1262560",
+      "patch_type": "user",
+      "patch_links": [
+        "27d448d4"
+      ],
+      "patch_descriptions": [
+        "제작자 : 노말리토"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j52mme/need-for-speedtm-most-wanted"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "1262580",
+      "game_title": "Need for Speed™ Payback",
+      "steam_link": "https://store.steampowered.com/app/1262580",
+      "patch_type": "user",
+      "patch_links": [
+        "27be87c5"
+      ],
+      "patch_descriptions": [
+        "제작자 : 정보없음"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jme5e5/need-for-speedtm-payback"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1262600",
       "game_title": "Need for Speed™ Rivals",
       "steam_link": "https://store.steampowered.com/app/1262600",
@@ -58470,7 +58604,7 @@
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : 정보없음",
+        "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
         "유저 한국어 패치 - 팀 임시"
       ],
       "patch_sources": [
@@ -62639,6 +62773,27 @@
       ]
     },
     {
+      "app_id": "13530",
+      "game_title": "Prince of Persia: The Two Thrones™",
+      "steam_link": "https://store.steampowered.com/app/13530",
+      "patch_type": "user",
+      "patch_links": [
+        "f704fe8c"
+      ],
+      "patch_descriptions": [
+        "제작자 : Rudigars"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lx3qnl/prince-of-persia-the-two-thronestm"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "13500",
       "game_title": "Prince of Persia: Warrior Within™",
       "steam_link": "https://store.steampowered.com/app/13500",
@@ -62884,6 +63039,33 @@
       ],
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/jmqgo4/prison-princess-trapped-allure"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "4348910",
+      "game_title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "steam_link": "https://store.steampowered.com/app/4348910",
+      "patch_type": "user",
+      "patch_links": [
+        "5580ac89",
+        "82f5ab3e",
+        "514ead70"
+      ],
+      "patch_descriptions": [
+        "제작자 : SummerSpring",
+        "제작자 : jjpatch12",
+        "제작자 : Gangmin"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "steamapp",
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lzwgk9/probably-stolen-cyberpunk-shopkeeper-sim"
       },
       "sources": [
         "steamapp"
@@ -63726,7 +63908,7 @@
         "exist"
       ],
       "patch_descriptions": [
-        "제작자 : whiteline7",
+        "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다) 제작자 : whiteline7",
         "유저 한글 패치 - whiteline7"
       ],
       "patch_sources": [
@@ -66648,6 +66830,27 @@
       ]
     },
     {
+      "app_id": "4986750",
+      "game_title": "Sabado",
+      "steam_link": "https://store.steampowered.com/app/4986750",
+      "patch_type": "user",
+      "patch_links": [
+        "a4c0b030"
+      ],
+      "patch_descriptions": [
+        "제작자 : o-tantk"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jvwgro/sabado"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "225640",
       "game_title": "Sacred 2 Gold",
       "steam_link": "https://store.steampowered.com/app/225640",
@@ -68987,6 +69190,27 @@
       ]
     },
     {
+      "app_id": "3386350",
+      "game_title": "Shinjuku Anomaly",
+      "steam_link": "https://store.steampowered.com/app/3386350",
+      "patch_type": "user",
+      "patch_links": [
+        "77005566"
+      ],
+      "patch_descriptions": [
+        "제작자 : endure1100"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jn3y96/shinjuku-anomaly"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1178790",
       "game_title": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate",
       "steam_link": "https://store.steampowered.com/app/1178790",
@@ -69359,12 +69583,15 @@
       "steam_link": "https://store.steampowered.com/app/3788590",
       "patch_type": "user",
       "patch_links": [
-        "47a07133"
+        "47a07133",
+        "2c0b6705"
       ],
       "patch_descriptions": [
-        "데모판 한글화 제작자 : 마히히"
+        "데모판 한글화 제작자 : 마히히",
+        "제작자 : etashi04"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp"
       ],
       "source_site_urls": {
@@ -86461,6 +86688,27 @@
       ]
     },
     {
+      "app_id": "3339970",
+      "game_title": "WendyQuest: Legend of the Four Corner Stones",
+      "steam_link": "https://store.steampowered.com/app/3339970",
+      "patch_type": "user",
+      "patch_links": [
+        "cec896d5"
+      ],
+      "patch_descriptions": [
+        "제작자 : 프리파머"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jp6e7n/wendyquest-legend-of-the-four-corner-stones"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "597220",
       "game_title": "West of Loathing",
       "steam_link": "https://store.steampowered.com/app/597220",
@@ -87490,27 +87738,6 @@
       "sources": [
         "steamapp",
         "quasarplay"
-      ]
-    },
-    {
-      "app_id": "4293910",
-      "game_title": "XenoFeels",
-      "steam_link": "https://store.steampowered.com/app/4293910",
-      "patch_type": "user",
-      "patch_links": [
-        "f9b9081d"
-      ],
-      "patch_descriptions": [
-        "데모판 한글화 제작자 : Pixel4a"
-      ],
-      "patch_sources": [
-        "steamapp"
-      ],
-      "source_site_urls": {
-        "steamapp": "https://hanpe.net/app/jp7dok/xenofeels"
-      },
-      "sources": [
-        "steamapp"
       ]
     },
     {
@@ -92737,6 +92964,27 @@
       },
       "sources": [
         "stove"
+      ]
+    },
+    {
+      "app_id": "4293910",
+      "game_title": "제노필즈 XenoFeels",
+      "steam_link": "https://store.steampowered.com/app/4293910",
+      "patch_type": "user",
+      "patch_links": [
+        "f9b9081d"
+      ],
+      "patch_descriptions": [
+        "데모판 한글화 제작자 : Pixel4a"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jp7dok/%EC%A0%9C%EB%85%B8%ED%95%84%EC%A6%88-xenofeels"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -99308,6 +99556,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "1172980",
+      "game_title": "绮罗四时谭",
+      "steam_link": "https://store.steampowered.com/app/1172980",
+      "patch_type": "user",
+      "patch_links": [
+        "a111cf5f"
+      ],
+      "patch_descriptions": [
+        "제작자 : 정보없음"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jn2pd8/%E7%BB%AE%E7%BD%97%E5%9B%9B%E6%97%B6%E8%B0%AD"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
