@@ -1959,6 +1959,24 @@
       "steamapp": "https://hanpe.net/app/j8oew8/heroes-of-might-magic-v"
     }
   },
+  "15190": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "b13b1c53"
+    ],
+    "patch_descriptions": [
+      "제작자 : 공식 패키지 추출 스팀판에 파일을 덮어 씌우면 작동 됩니다"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2ymzm/brothers-in-arms-road-to-hill-30tm"
+    }
+  },
   "15390": {
     "type": "user",
     "sources": [
@@ -9982,18 +10000,23 @@
   "245450": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "d8d2943c",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : munument1",
       "한글 패치 - munument1"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5z1y3/wizardry-8",
       "quasarplay": "https://store.steampowered.com/app/245450/?curator_clanid=30894603"
     }
   },
@@ -17296,6 +17319,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jpx71o/the-isle"
+    }
+  },
+  "376680": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "10b0a0cb"
+    ],
+    "patch_descriptions": [
+      "제작자 : 잠룡"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jdx7no/splendor"
     }
   },
   "376730": {
@@ -26718,6 +26759,24 @@
       "steamapp": "https://hanpe.net/app/l7y8k0/beyond-eden"
     }
   },
+  "632950": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "bf964825"
+    ],
+    "patch_descriptions": [
+      "제작자 : urialia"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4y60ne/sin-reloaded"
+    }
+  },
   "634340": {
     "type": "user",
     "sources": [
@@ -32744,14 +32803,17 @@
       "quasarplay"
     ],
     "links": [
+      "50e34846",
       "968cd35c",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 노말리토 보너스 에피소드 웨이브랭스 번역 (본편 한글 패치 미포함)",
       "제작자 번역: 흑끼, 레베럽홀릭스슬축네버랜드연합팬덤 감사한 분들: GRX(테스터), 익명을 요청하신 은인(기술 지원)",
       "유저 한글 패치 - 흑끼, 레베럽홀릭스슬축네버랜드연합팬덤"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -40086,6 +40148,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/1232220/?curator_clanid=30894603"
+    }
+  },
+  "1232810": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5eb14b70"
+    ],
+    "patch_descriptions": [
+      "제작자 : 잠룡"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jp3rwn/savage-halloween"
     }
   },
   "1233270": {
@@ -84720,7 +84800,7 @@
       "quasarplay"
     ],
     "links": [
-      "c7251734",
+      "665f66af",
       "7070b09c",
       "a2d6b849",
       "exist"
@@ -88076,7 +88156,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-21T00:07:01.405Z",
-    "total": 4127
+    "generated_at": "2026-12-24T01:05:52.224Z",
+    "total": 4131
   }
 }

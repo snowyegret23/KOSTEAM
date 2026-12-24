@@ -1141,6 +1141,19 @@
     ]
   },
   {
+    "app_id": "15190",
+    "game_title": "Brothers in Arms: Road to Hill 30™",
+    "steam_link": "https://store.steampowered.com/app/15190",
+    "source_site_url": "https://hanpe.net/app/l2ymzm/brothers-in-arms-road-to-hill-30tm",
+    "patch_type": "user",
+    "patch_links": [
+      "b13b1c53"
+    ],
+    "patch_descriptions": [
+      "제작자 : 공식 패키지 추출 스팀판에 파일을 덮어 씌우면 작동 됩니다"
+    ]
+  },
+  {
     "app_id": "15390",
     "game_title": "Brothers in Arms: Hell's Highway™",
     "steam_link": "https://store.steampowered.com/app/15390",
@@ -5766,6 +5779,19 @@
     ]
   },
   {
+    "app_id": "245450",
+    "game_title": "Wizardry 8",
+    "steam_link": "https://store.steampowered.com/app/245450",
+    "source_site_url": "https://hanpe.net/app/j5z1y3/wizardry-8",
+    "patch_type": "user",
+    "patch_links": [
+      "d8d2943c"
+    ],
+    "patch_descriptions": [
+      "제작자 : munument1"
+    ]
+  },
+  {
     "app_id": "245470",
     "game_title": "Democracy 3",
     "steam_link": "https://store.steampowered.com/app/245470",
@@ -9783,6 +9809,19 @@
     ],
     "patch_descriptions": [
       "실제로는 한글 지원 - 부분 한글화"
+    ]
+  },
+  {
+    "app_id": "376680",
+    "game_title": "Splendor",
+    "steam_link": "https://store.steampowered.com/app/376680",
+    "source_site_url": "https://hanpe.net/app/jdx7no/splendor",
+    "patch_type": "user",
+    "patch_links": [
+      "10b0a0cb"
+    ],
+    "patch_descriptions": [
+      "제작자 : 잠룡"
     ]
   },
   {
@@ -14702,6 +14741,19 @@
     ]
   },
   {
+    "app_id": "632950",
+    "game_title": "SiN Reloaded",
+    "steam_link": "https://store.steampowered.com/app/632950",
+    "source_site_url": "https://hanpe.net/app/4y60ne/sin-reloaded",
+    "patch_type": "user",
+    "patch_links": [
+      "bf964825"
+    ],
+    "patch_descriptions": [
+      "제작자 : urialia"
+    ]
+  },
+  {
     "app_id": "634340",
     "game_title": "Legend of Himari",
     "steam_link": "https://store.steampowered.com/app/634340",
@@ -17793,9 +17845,11 @@
     "source_site_url": "https://hanpe.net/app/l736vo/life-is-strange-true-colors",
     "patch_type": "user",
     "patch_links": [
+      "50e34846",
       "968cd35c"
     ],
     "patch_descriptions": [
+      "제작자 : 노말리토 보너스 에피소드 웨이브랭스 번역 (본편 한글 패치 미포함)",
       "제작자 번역: 흑끼, 레베럽홀릭스슬축네버랜드연합팬덤 감사한 분들: GRX(테스터), 익명을 요청하신 은인(기술 지원)"
     ]
   },
@@ -21269,6 +21323,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "1232810",
+    "game_title": "Savage Halloween",
+    "steam_link": "https://store.steampowered.com/app/1232810",
+    "source_site_url": "https://hanpe.net/app/jp3rwn/savage-halloween",
+    "patch_type": "user",
+    "patch_links": [
+      "5eb14b70"
+    ],
+    "patch_descriptions": [
+      "제작자 : 잠룡"
     ]
   },
   {
@@ -39141,7 +39208,7 @@
     "source_site_url": "https://hanpe.net/app/l2p2e5/the-message-from-deep-space",
     "patch_type": "user",
     "patch_links": [
-      "c7251734",
+      "665f66af",
       "7070b09c",
       "a2d6b849"
     ],
