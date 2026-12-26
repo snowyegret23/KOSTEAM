@@ -73275,24 +73275,6 @@
       "quasarplay": "https://store.steampowered.com/app/3055950/?curator_clanid=30894603"
     }
   },
-  "3057670": {
-    "type": "official",
-    "sources": [
-      "directg"
-    ],
-    "links": [
-      "exist"
-    ],
-    "patch_descriptions": [
-      ""
-    ],
-    "patch_sources": [
-      "directg"
-    ],
-    "source_site_urls": {
-      "directg": "https://www.directg.net/game/game_view.html?product_id=32596753-9c88-451b-8787-9e66bd443373&sku=b2597ff1-ef26-41fb-9734-a34ec2240762&platform=1"
-    }
-  },
   "3058630": {
     "type": "user",
     "sources": [
@@ -88156,7 +88138,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-24T01:05:52.224Z",
-    "total": 4131
+    "generated_at": "2026-12-26T00:50:36.098Z",
+    "total": 4130
   }
 }
