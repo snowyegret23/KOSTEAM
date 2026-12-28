@@ -309,6 +309,27 @@
       "quasarplay": "https://store.steampowered.com/app/2310/?curator_clanid=30894603"
     }
   },
+  "2320": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "a164a3dd",
+      "60db5045"
+    ],
+    "patch_descriptions": [
+      "(카페 링크 내용 동일 / 대체 참고)",
+      "제작자 : Elvid v1.01, 번역자: Elvid(번역 전반), 알파리우스, 에리카누나, Snowyegret(이식)"
+    ],
+    "patch_sources": [
+      "steamapp",
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l3yxdz/quake-ii"
+    }
+  },
   "2600": {
     "type": "user",
     "sources": [
@@ -3755,16 +3776,19 @@
       "quasarplay"
     ],
     "links": [
+      "566cc412",
       "2beecc55",
       "05f4a831",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam판용 AI 번역 한글패치입니다. Community Patch → Update Pack → Parallel Universe Patch 순으로 설치한 뒤 한글패치를 적용해 주세요.",
       "제작자 : 정보없음",
       "베타겜님 제작 (※삭제된 포스트 2019.02.28 확인) 하단 링크를 참고해주시기 바랍니다.",
       "유저 한국어 패치 -"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "steamapp",
       "quasarplay"
@@ -3774,18 +3798,57 @@
       "quasarplay": "https://store.steampowered.com/app/39500/?curator_clanid=42788178"
     }
   },
+  "39510": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "22057d4d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam workshop 버전용입니다. 배포 글의 필수 모드를 먼저 설치해 주세요."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jd11eo/gothic-ii-gold-edition"
+    }
+  },
+  "39540": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "50b09d83"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 본편과 확장팩 포함."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnz8zn/spellforce-platinum-edition"
+    }
+  },
   "39550": {
     "type": "user",
     "sources": [
       "steamapp"
     ],
     "links": [
+      "3352565c",
       "d118bf3f"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 골드 에디션(쉐도우 워즈 및 드래곤 스톰)용. 기존 블로그 4번 글에서 안내한 새 배포처입니다.",
       "제작자 : 무ㅛ좨ㅡ"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp"
     ],
     "source_site_urls": {
@@ -3912,14 +3975,17 @@
       "quasarplay"
     ],
     "links": [
+      "e7fa30b4",
       "8fd73a83",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 64비트 빌드 10392721 기준입니다.",
       "나는배씨님 제작 미완성판",
       "유저 한국어 패치 - 나는배씨 님"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -4639,13 +4705,13 @@
       "quasarplay"
     ],
     "links": [
-      "12e70679",
       "cf902998",
+      "12e70679",
       "exist"
     ],
     "patch_descriptions": [
-      "소속: 한필드 주관: 랄프 한글 패치 테스트: PEEL, 기륜, 다스 루저",
       "백업용 - 위 링크가 열리지 않을 시 사용",
+      "소속: 한필드 주관: 랄프 한글 패치 테스트: PEEL, 기륜, 다스 루저",
       "유저 한국어 패치 - HanField, 다스 루저, 기륜, PEEL, 랄프 님"
     ],
     "patch_sources": [
@@ -4861,6 +4927,63 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/l3g9z7/kaptain-brawe-a-brawe-new-world"
+    }
+  },
+  "65530": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5da793e0"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 영문판 기준입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4o3k6d/spellforce-2-faith-in-destiny"
+    }
+  },
+  "65540": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "f66e2dab",
+      "11e0b55d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Union 및 커뮤니티 패치 적용판용입니다.",
+      "제작자 : 무ㅛ좨ㅡ 기본판용입니다."
+    ],
+    "patch_sources": [
+      "steamapp",
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4g99p3/gothic-1-classic"
+    }
+  },
+  "65600": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "25cd014f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam Enhanced Edition 2.01.08 영문판용 AI 번역 한글패치입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4op6r5/gothic-3-forsaken-gods-enhanced-edition"
     }
   },
   "65610": {
@@ -5803,6 +5926,24 @@
       "steamapp": "https://hanpe.net/app/j8r072/geneforge-4-rebellion"
     }
   },
+  "201010": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "2cbf35d5"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lkz77q/geneforge-5-overthrow"
+    }
+  },
   "201271": {
     "type": "user",
     "sources": [
@@ -6346,6 +6487,60 @@
       "quasarplay": "https://store.steampowered.com/app/205730/?curator_clanid=42788178"
     }
   },
+  "206020": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "25a77b81"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 구판용입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4e0dpx/avernum-4"
+    }
+  },
+  "206040": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "4d5b7d3c"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jw29q0/avernum-5"
+    }
+  },
+  "206060": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5637e728"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jv6vw7/avernum-6"
+    }
+  },
   "206190": {
     "type": "user",
     "sources": [
@@ -6585,6 +6780,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lxy67y/endless-spacetm-definitive-edition",
       "quasarplay": "https://store.steampowered.com/app/208140/?curator_clanid=42788178"
+    }
+  },
+  "208400": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "6acdeec3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jvrg11/avernum-escape-from-the-pit"
     }
   },
   "208580": {
@@ -7294,6 +7507,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lz97v1/karateka",
       "quasarplay": "https://store.steampowered.com/app/217270/?curator_clanid=42788178"
+    }
+  },
+  "218020": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "53b6352e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4ggm7g/nethergate-resurrection"
     }
   },
   "218230": {
@@ -9187,16 +9418,19 @@
       "quasarplay"
     ],
     "links": [
+      "425c7a67",
       "c742638b",
       "a5e60b89",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ",
       "rlarlgmdwkd 님 제작 0.1버전",
       "제작자 : 스타비즈",
       "유저 한글 패치 - 스타비즈\n유저 한글 패치 - rlarlgmdwkd"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "steamapp",
       "quasarplay"
@@ -9948,6 +10182,24 @@
       "quasarplay": "https://store.steampowered.com/app/244850/?curator_clanid=42788178"
     }
   },
+  "245050": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "1eeff65e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 영어판 2.68.5408용입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/468x62/spellforce-2-demons-of-the-past"
+    }
+  },
   "245280": {
     "type": "user",
     "sources": [
@@ -10082,6 +10334,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j9yg5q/the-typing-of-the-dead-overkill",
       "quasarplay": "https://store.steampowered.com/app/246580/?curator_clanid=42788178"
+    }
+  },
+  "246760": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "c18ea0d2"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 본편과 DLC 〈철의 숲으로 가는 길〉 번역 포함."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4qkrrd/legends-of-eisenwald"
     }
   },
   "246900": {
@@ -10787,6 +11057,24 @@
       "quasarplay": "https://store.steampowered.com/app/253110/?curator_clanid=42788178"
     }
   },
+  "253150": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "ed04a4b6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jwyk5k/halfway"
+    }
+  },
   "253230": {
     "type": "official",
     "sources": [
@@ -10970,6 +11258,24 @@
       "quasarplay": "https://store.steampowered.com/app/254840/?curator_clanid=42788178"
     }
   },
+  "254960": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "ee175092"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnn0g6/silent-storm-gold-edition"
+    }
+  },
   "255070": {
     "type": "user",
     "sources": [
@@ -11131,8 +11437,8 @@
     ],
     "patch_descriptions": [
       "제작자 : KMI The Talos Principle: Road To Gehenna DLC 한글화",
-      "공식 한글 개선 패치 - 한국어 음성 버전",
-      "공식 한글 개선 패치 - 영문 음성 버전"
+      "공식 한글 개선 패치 - 영문 음성 버전",
+      "공식 한글 개선 패치 - 한국어 음성 버전"
     ],
     "patch_sources": [
       "steamapp",
@@ -11779,6 +12085,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4gen7g/bardbarian",
       "quasarplay": "https://store.steampowered.com/app/269490/?curator_clanid=42788178"
+    }
+  },
+  "269650": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "75a3d56f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2o07q/dex"
     }
   },
   "269770": {
@@ -12847,14 +13171,14 @@
       "steamapp"
     ],
     "links": [
-      "6848ec69",
       "09ccad50",
-      "cdce21fe"
+      "cdce21fe",
+      "6848ec69"
     ],
     "patch_descriptions": [
-      "(공식 한글 개선 패치) 제작자 : 우경용",
       "(공식 한글 개선 모드) 제작자 : Bluehill",
-      "(공식 한글 개선 모드) 제작자 : Lucill"
+      "(공식 한글 개선 모드) 제작자 : Lucill",
+      "(공식 한글 개선 패치) 제작자 : 우경용"
     ],
     "patch_sources": [
       "steamapp",
@@ -13217,6 +13541,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/293760/?curator_clanid=42788178"
+    }
+  },
+  "293780": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "6437b48b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j56d88/crawl"
     }
   },
   "294860": {
@@ -14042,6 +14384,24 @@
       "steamapp": "https://hanpe.net/app/4o0090/naval-action"
     }
   },
+  "311480": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "36eda0d8"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam Windows판 1.0.4 기준입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4qz7yx/vertical-drop-heroes-hd"
+    }
+  },
   "312200": {
     "type": "user",
     "sources": [
@@ -14521,6 +14881,24 @@
       "stove": "https://store.onstove.com/ko/games/4853"
     }
   },
+  "320140": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "320e949d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jm25rd/absolute-drift"
+    }
+  },
   "320240": {
     "type": "user",
     "sources": [
@@ -14673,13 +15051,13 @@
       "quasarplay"
     ],
     "links": [
-      "ed6a1c1b",
       "a8091282",
+      "ed6a1c1b",
       "exist"
     ],
     "patch_descriptions": [
-      "시리시안님 제작",
       "백업용",
+      "시리시안님 제작",
       "유저 한국어 패치 - 시리시안 님"
     ],
     "patch_sources": [
@@ -15347,6 +15725,24 @@
       "steamapp": "https://hanpe.net/app/jv5oo8/akibas-trip-undead-undressed"
     }
   },
+  "335120": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "ad119afe"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4o7nyd/serpent-in-the-staglands"
+    }
+  },
   "335420": {
     "type": "user",
     "sources": [
@@ -15458,6 +15854,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jmx9k9/sentinels-of-the-multiverse",
       "quasarplay": "https://store.steampowered.com/app/337150/?curator_clanid=30894603"
+    }
+  },
+  "337850": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "613a4861"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lkz3d9/avernum-2-crystal-souls"
     }
   },
   "339190": {
@@ -15581,6 +15995,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/341000/?curator_clanid=42788178"
+    }
+  },
+  "341150": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "57bb14f0"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/41okz5/age-of-fear-2-the-chaos-lord-gold"
     }
   },
   "341310": {
@@ -18903,6 +19335,24 @@
       "directg": "https://www.directg.net/game/game_view.html?product_id=dc1be395-31a5-471a-94b3-a27383c401ce&sku=c2c6b594-7267-4258-adcc-62cd966161ee&platform=1"
     }
   },
+  "404200": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5a7a3e58"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jw7xp7/wartile"
+    }
+  },
   "404590": {
     "type": "official",
     "sources": [
@@ -19808,13 +20258,13 @@
       "quasarplay"
     ],
     "links": [
-      "afbe9348",
       "77e00645",
+      "afbe9348",
       "exist"
     ],
     "patch_descriptions": [
-      "팀 프리스타일 제작 팀장: AlphaCeph 부팀장: 티라미슈우웅, RIMNBERDÙIS06 주관: 바우 번역: 바우, 티라미슈우웅 QA: 바우, 살모사GP, 티라미슈우웅 기술: Ren 게임 제공: Ren",
       "제작자 : 정보없음",
+      "팀 프리스타일 제작 팀장: AlphaCeph 부팀장: 티라미슈우웅, RIMNBERDÙIS06 주관: 바우 번역: 바우, 티라미슈우웅 QA: 바우, 살모사GP, 티라미슈우웅 기술: Ren 게임 제공: Ren",
       "유저 한국어 패치 - 팀 프리스타일"
     ],
     "patch_sources": [
@@ -20530,6 +20980,24 @@
       "quasarplay": "https://store.steampowered.com/app/444430/?curator_clanid=42788178"
     }
   },
+  "445190": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "4b4ca919"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jdvp2o/expeditions-viking"
+    }
+  },
   "445220": {
     "type": "user",
     "sources": [
@@ -20649,6 +21117,24 @@
       "steamapp": "https://hanpe.net/app/jm982n/splasher",
       "quasarplay": "https://store.steampowered.com/app/446840/?curator_clanid=42788178",
       "directg": "https://www.directg.net/game/game_view.html?product_id=846e35bf-16da-4913-94e0-3faba7ae0ff5&sku=632f827e-ab2e-40a8-abbd-685eed141df5&platform=1"
+    }
+  },
+  "447120": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "041b2f61"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4yr85e/where-the-water-tastes-like-wine"
     }
   },
   "447290": {
@@ -20981,13 +21467,13 @@
       "quasarplay"
     ],
     "links": [
-      "84a8ad37",
       "d94d1812",
+      "84a8ad37",
       "exist"
     ],
     "patch_descriptions": [
-      "늘푸른 나무님 제작",
       "Crapig님 제작",
+      "늘푸른 나무님 제작",
       "① 유저 한국어 패치 - Crapig 님,\n \n② 유저 한국어 패치 - 늘푸른 나무 님"
     ],
     "patch_sources": [
@@ -21067,6 +21553,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4rqnwo/march-of-the-living",
       "quasarplay": "https://store.steampowered.com/app/458000/?curator_clanid=42788178"
+    }
+  },
+  "459090": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "dd6f6ccd"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l3qxem/masquerada-songs-and-shadows"
     }
   },
   "460120": {
@@ -21627,13 +22131,13 @@
       "quasarplay"
     ],
     "links": [
-      "da33bee3",
       "ca8c88fd",
+      "da33bee3",
       "exist"
     ],
     "patch_descriptions": [
-      "선인사망입니다 한글패치 [번역] re_k, 루밍, 무명, 빼신맨,싱 [기술 지원] Blacksmith01 [이미지 편집] 무명 [오프닝 영상 편집] 루밍 [검수] Hyomo, JAGUAR 재규어, Jungyeong ssunk, 루밍, 무명, 빼신맨, 함정역입니다",
       "9시간 9명의 9의 문 한글패치 [패치에 도움을 주신 분들] 번역: 한글화트수 기술지원: blacksmith01 검수: 루밍, 집게로니아, blacksmith01, hadong, momo11, qqqqq",
+      "선인사망입니다 한글패치 [번역] re_k, 루밍, 무명, 빼신맨,싱 [기술 지원] Blacksmith01 [이미지 편집] 무명 [오프닝 영상 편집] 루밍 [검수] Hyomo, JAGUAR 재규어, Jungyeong ssunk, 루밍, 무명, 빼신맨, 함정역입니다",
       "극한탈출: 9시간 9명 9의 문 -  \n극한탈출 ADV 선인사망 -"
     ],
     "patch_sources": [
@@ -22750,6 +23254,24 @@
       "steamapp": "https://hanpe.net/app/4q0ko9/gone-in-november"
     }
   },
+  "508740": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "e5ec3f09"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j562qe/wheels-of-aurelia"
+    }
+  },
   "510490": {
     "type": "user",
     "sources": [
@@ -23438,6 +23960,24 @@
       "quasarplay": "https://store.steampowered.com/app/527230/?curator_clanid=30894603"
     }
   },
+  "528820": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5f8dbfc3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpmdqk/eisenwald-blood-of-november"
+    }
+  },
   "529180": {
     "type": "official",
     "sources": [
@@ -23480,6 +24020,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4ye69e/wandersong",
       "quasarplay": "https://store.steampowered.com/app/530320/?curator_clanid=42788178"
+    }
+  },
+  "531930": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "09e64097"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j52063/dungeon-rats"
     }
   },
   "532210": {
@@ -23816,6 +24374,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j8yd6k/puyo-puyotmtetris",
       "quasarplay": "https://store.steampowered.com/app/546050/?curator_clanid=42788178"
+    }
+  },
+  "546430": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "282558d6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 및 Epic Games판 지원."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnkgmn/pathway"
     }
   },
   "548090": {
@@ -25832,6 +26408,24 @@
       "quasarplay": "https://store.steampowered.com/app/606500/?curator_clanid=42788178"
     }
   },
+  "606880": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "24cc4a2b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4e06qk/greedfall"
+    }
+  },
   "607080": {
     "type": "user",
     "sources": [
@@ -26074,6 +26668,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4rvv6r/sudden-strike-3",
       "quasarplay": "https://store.steampowered.com/app/612540/?curator_clanid=42788178"
+    }
+  },
+  "612570": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5e694887"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2y172/fort-triumph"
     }
   },
   "612880": {
@@ -26581,6 +27193,24 @@
       "steamapp": "https://hanpe.net/app/l2eo15/uncharted-waters-ii"
     }
   },
+  "628290": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "fa431ae5"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j50k97/all-walls-must-fall-a-tech-noir-tactics-game"
+    }
+  },
   "628770": {
     "type": "user",
     "sources": [
@@ -26875,6 +27505,24 @@
     ],
     "source_site_urls": {
       "stove": "https://store.onstove.com/ko/games/331"
+    }
+  },
+  "636320": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "43407690"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4q97re/depth-of-extinction"
     }
   },
   "636570": {
@@ -27396,6 +28044,24 @@
       "quasarplay": "https://store.steampowered.com/app/650760/?curator_clanid=42788178"
     }
   },
+  "651660": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "75f8cf33"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ LIGHTSPEED EDITION용입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j8qnqk/halcyon-6-starbase-commander-lightspeed-edition"
+    }
+  },
   "653530": {
     "type": "official",
     "sources": [
@@ -27793,6 +28459,24 @@
       "quasarplay": "https://store.steampowered.com/app/678850/?curator_clanid=42788178"
     }
   },
+  "679520": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "cb502642"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/415wgv/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%952nd"
+    }
+  },
   "683730": {
     "type": "user",
     "sources": [
@@ -27923,6 +28607,42 @@
       "quasarplay": "https://store.steampowered.com/app/691450/?curator_clanid=30894603"
     }
   },
+  "691690": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "66cc993e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4g37k6/ash-of-gods-redemption"
+    }
+  },
+  "691830": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "438ed3b4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l7o9n0/avernum-3-ruined-world"
+    }
+  },
   "692100": {
     "type": "user",
     "sources": [
@@ -28001,8 +28721,8 @@
       "steamapp"
     ],
     "links": [
-      "8d84e480",
-      "828bceab"
+      "828bceab",
+      "8d84e480"
     ],
     "patch_descriptions": [
       "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
@@ -28040,6 +28760,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4g93dg/bullet-witch",
       "quasarplay": "https://store.steampowered.com/app/696180/?curator_clanid=42788178"
+    }
+  },
+  "698640": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "14ebf945"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jwkg8k/deep-sky-derelicts"
     }
   },
   "698780": {
@@ -28867,6 +29605,24 @@
       "quasarplay": "https://store.steampowered.com/app/736850/?curator_clanid=42788178"
     }
   },
+  "738510": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "1ca9dd8c"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4e3d2x/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-innocent-fille"
+    }
+  },
   "738650": {
     "type": "user",
     "sources": [
@@ -29055,6 +29811,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lx76zz/mega-man-x-legacy-collection-2",
       "quasarplay": "https://store.steampowered.com/app/743900/?curator_clanid=42788178"
+    }
+  },
+  "743910": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "97f39ef1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2m8vm/%E6%83%B3%E3%81%84%E5%87%BA%E3%81%AB%E3%81%8B%E3%82%8F%E3%82%8B%E5%90%9B%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95"
     }
   },
   "743940": {
@@ -29286,6 +30060,24 @@
       "steamapp": "https://hanpe.net/app/jmx7nd/plutocracy"
     }
   },
+  "755470": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "6fd10046"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jvpe69/the-world-next-door"
+    }
+  },
   "756590": {
     "type": "user",
     "sources": [
@@ -29361,6 +30153,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j5ko2m/emergency-4-deluxe"
+    }
+  },
+  "757310": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "fddf8c3e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 및 Epic Games판 지원."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpnne3/sable"
     }
   },
   "758190": {
@@ -29746,6 +30556,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4ym1w2/gloomhaven",
       "quasarplay": "https://store.steampowered.com/app/780290/?curator_clanid=42788178"
+    }
+  },
+  "783170": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "e1c5f56a"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/46d1d9/insomnia-the-ark"
     }
   },
   "784080": {
@@ -30966,6 +31794,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4o96pn/%CE%B4v-rings-of-saturn"
+    }
+  },
+  "846200": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "b6b92aea"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4q03do/bastard"
     }
   },
   "846870": {
@@ -32410,6 +33256,24 @@
       "quasarplay": "https://store.steampowered.com/app/917200/?curator_clanid=42788178"
     }
   },
+  "918950": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "fc3992c9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2n682/warborn"
+    }
+  },
   "919360": {
     "type": "user",
     "sources": [
@@ -33242,6 +34106,24 @@
       "steamapp": "https://hanpe.net/app/4ek63y/%E6%B2%B3%E6%B4%9B%E7%BE%A4%E4%BF%A0%E5%82%B3-ho-tu-lo-shu-the-books-of-dragon"
     }
   },
+  "954650": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "4ac2adf1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jwvgk0/druidstone-the-secret-of-the-menhir-forest"
+    }
+  },
   "954740": {
     "type": "user",
     "sources": [
@@ -33368,6 +34250,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/959860/?curator_clanid=42788178"
+    }
+  },
+  "960730": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "50d07436"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4qq08x/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95%E3%81%9D%E3%82%8C%E3%81%8B%E3%82%89"
     }
   },
   "962510": {
@@ -33614,6 +34514,24 @@
       "steamapp": "https://hanpe.net/app/j5p06r/dynasty-warriors-7-xtreme-legends-definitive-edition"
     }
   },
+  "969700": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "fbb13d78"
+    ],
+    "patch_descriptions": [
+      "제작자 : 쿨탐중"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4opwwx/nekomiko"
+    }
+  },
   "970560": {
     "type": "user",
     "sources": [
@@ -33819,6 +34737,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j5zyqm/eastward",
       "quasarplay": "https://store.steampowered.com/app/977880/?curator_clanid=30894603"
+    }
+  },
+  "979310": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "7e2c0ed4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lz6dp2/disjunction"
     }
   },
   "980210": {
@@ -34235,6 +35171,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4ek79v/amnesia-rebirth",
       "quasarplay": "https://store.steampowered.com/app/999220/?curator_clanid=42788178"
+    }
+  },
+  "999660": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "5ed62115"
+    ],
+    "patch_descriptions": [
+      "제작자 : 하루종1"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l3qx5r/samurai-shodown-neogeo-collection"
     }
   },
   "1002300": {
@@ -35516,6 +36470,24 @@
     ],
     "source_site_urls": {
       "stove": "https://store.onstove.com/ko/games/2547"
+    }
+  },
+  "1058130": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "24279ad9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnze0k/queens-wish-the-conqueror"
     }
   },
   "1058770": {
@@ -37716,6 +38688,24 @@
       "stove": "https://store.onstove.com/ko/games/1893"
     }
   },
+  "1140290": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "724d11df"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jwynpk/murder-by-numbers"
+    }
+  },
   "1141550": {
     "type": "official",
     "sources": [
@@ -38286,6 +39276,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4r1nxo/the-great-ace-attorney-chronicles",
       "quasarplay": "https://store.steampowered.com/app/1158850/?curator_clanid=42788178"
+    }
+  },
+  "1159090": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "462bcb69"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j0q9v2/zoria-age-of-shattering"
     }
   },
   "1159420": {
@@ -39453,6 +40461,24 @@
       "quasarplay": "https://store.steampowered.com/app/1199030/?curator_clanid=30894603"
     }
   },
+  "1200110": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "fea46d28"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5ymye/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-innocent-fille-for-dearest"
+    }
+  },
   "1200770": {
     "type": "user",
     "sources": [
@@ -40234,15 +41260,15 @@
       "quasarplay"
     ],
     "links": [
-      "8ee038bc",
       "a05ad98a",
       "a99fd166",
+      "8ee038bc",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 우리집드래곤뽀삐",
       "제작자 : rkrkrr0101 DLC Spirit Island - Jagged Earth 한글화",
       "제작자 : 루_퍼 DLC 한글화",
+      "제작자 : 우리집드래곤뽀삐",
       "유저 한글 패치 - 우리집드래곤뽀삐\n유저 한글 패치 - rkrkrr0101"
     ],
     "patch_sources": [
@@ -40850,6 +41876,24 @@
       "quasarplay": "https://store.steampowered.com/app/1265930/?curator_clanid=42788178"
     }
   },
+  "1266030": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "ccab6fe4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jv1g95/the-pale-beyond"
+    }
+  },
   "1266430": {
     "type": "user",
     "sources": [
@@ -41049,6 +42093,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/j8o3k0/mind-over-magic",
       "quasarplay": "https://store.steampowered.com/app/1270580/?curator_clanid=42788178"
+    }
+  },
+  "1271400": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "279e6366"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jvmn15/adios"
     }
   },
   "1271740": {
@@ -44605,6 +45667,24 @@
       "quasarplay": "https://store.steampowered.com/app/1423600/?curator_clanid=30894603"
     }
   },
+  "1424710": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "93b01e29"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l2ez75/geneforge-1-mutagen"
+    }
+  },
   "1424980": {
     "type": "official",
     "sources": [
@@ -45851,6 +46931,24 @@
       "stove": "https://store.onstove.com/ko/games/4400"
     }
   },
+  "1492360": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "519d3686"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lk7xk8/recipe-for-disaster"
+    }
+  },
   "1494470": {
     "type": "user",
     "sources": [
@@ -46352,6 +47450,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/1520370/?curator_clanid=30894603"
+    }
+  },
+  "1520760": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "2d89ace6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4e37ry/tyrants-blessing"
     }
   },
   "1521580": {
@@ -49611,6 +50727,24 @@
       "quasarplay": "https://store.steampowered.com/app/1674780/?curator_clanid=30894603"
     }
   },
+  "1674920": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "57ebde7e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4ykp22/sovereign-syndicate"
+    }
+  },
   "1675140": {
     "type": "user",
     "sources": [
@@ -52759,13 +53893,13 @@
       "quasarplay"
     ],
     "links": [
-      "a105920d",
       "dd668a26",
+      "a105920d",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : Harbinger 또는 이 페이지에서 패치 다운로드",
       "제작자 : Harbinger",
+      "제작자 : Harbinger 또는 이 페이지에서 패치 다운로드",
       "유저 한글 패치 - HarbingerCom21 님"
     ],
     "patch_sources": [
@@ -54723,6 +55857,24 @@
       "quasarplay": "https://store.steampowered.com/app/1946610/?curator_clanid=30894603"
     }
   },
+  "1947750": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "3b35342f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpxxwk/queens-wish-2-the-tormentor"
+    }
+  },
   "1948980": {
     "type": "user",
     "sources": [
@@ -54790,6 +55942,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jm8vqn/playable-mockup",
       "quasarplay": "https://store.steampowered.com/app/1955390/?curator_clanid=42788178"
+    }
+  },
+  "1955730": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "788fced1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lkw560/my-merry-may-with-be"
     }
   },
   "1955800": {
@@ -56219,7 +57389,7 @@
       "quasarplay"
     ],
     "source_site_urls": {
-      "steamapp": "https://hanpe.net/app/j0mxw7/witch-on-the-holy-night",
+      "steamapp": "https://hanpe.net/app/j0mxw7/%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98-%EB%B0%A4",
       "quasarplay": "https://store.steampowered.com/app/2052410/?curator_clanid=42788178"
     }
   },
@@ -57245,6 +58415,24 @@
       "quasarplay": "https://store.steampowered.com/app/2096260/?curator_clanid=30894603"
     }
   },
+  "2096510": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9f64fad2"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 및 Epic Games판 지원."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j0gdr6/the-ouroboros-king"
+    }
+  },
   "2096600": {
     "type": "user",
     "sources": [
@@ -57828,6 +59016,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4ekrrk/zorbus"
+    }
+  },
+  "2126190": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "407f72d9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lke109/rue-valley"
     }
   },
   "2128270": {
@@ -58924,6 +60130,60 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jneqyy/guild-saga-vanished-worlds",
       "quasarplay": "https://store.steampowered.com/app/2184350/?curator_clanid=42788178"
+    }
+  },
+  "2184570": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "d7cc70e0"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l3z8z0/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-5-%E3%81%A8%E3%81%8E%E3%82%8C%E3%81%9F%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0"
+    }
+  },
+  "2184580": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "20c4cce3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4goqz6/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%956t-wave"
+    }
+  },
+  "2184590": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "53e23df8"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4o7ovk/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-%E3%82%86%E3%81%B3%E3%81%8D%E3%82%8A%E3%81%AE%E8%A8%98%E6%86%B6"
     }
   },
   "2184620": {
@@ -60071,6 +61331,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jnd3xn/lilith-wants-to-buy-your-soul",
       "quasarplay": "https://store.steampowered.com/app/2266820/?curator_clanid=42788178"
+    }
+  },
+  "2268470": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "4620e02e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jpxw0w/hope-left-me"
     }
   },
   "2270020": {
@@ -63377,6 +64655,24 @@
       "quasarplay": "https://store.steampowered.com/app/2453060/?curator_clanid=42788178"
     }
   },
+  "2453660": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9c9e3749"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/l7yp30/hoop-land"
+    }
+  },
   "2453920": {
     "type": "user",
     "sources": [
@@ -63788,6 +65084,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4ge2wg/pieces-of-me",
       "quasarplay": "https://store.steampowered.com/app/2479740/?curator_clanid=30894603"
+    }
+  },
+  "2480560": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "9036706b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4yyp72/geneforge-2-infestation"
     }
   },
   "2483680": {
@@ -64439,13 +65753,13 @@
       "quasarplay"
     ],
     "links": [
-      "fc3dd9ef",
       "0822295c",
+      "fc3dd9ef",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 수나이스",
       "백업용",
+      "제작자 : 수나이스",
       "유저 한글 패치 - 수나이스 님"
     ],
     "patch_sources": [
@@ -73910,13 +75224,13 @@
       "quasarplay"
     ],
     "links": [
-      "53b1e401",
       "3344f214",
+      "53b1e401",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 시한",
       "제작자 : 멍냥핫도그 데모 한패",
+      "제작자 : 시한",
       "유저 한글 패치 - 명랑핫도그\n유저 한글 패치 - 시한"
     ],
     "patch_sources": [
@@ -75098,6 +76412,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/lk9y0r/schedule-i",
       "quasarplay": "https://store.steampowered.com/app/3164500/?curator_clanid=42788178"
+    }
+  },
+  "3165590": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "06e79f9b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jvm2x9/gemblades"
     }
   },
   "3167180": {
@@ -79466,13 +80798,13 @@
       "quasarplay"
     ],
     "links": [
-      "b568cb88",
       "db3c664a",
+      "b568cb88",
       "exist"
     ],
     "patch_descriptions": [
-      "제작자 : 수나이스",
       "백업용",
+      "제작자 : 수나이스",
       "유저 한글 패치 - 수나이스"
     ],
     "patch_sources": [
@@ -83467,6 +84799,24 @@
       "quasarplay": "https://store.steampowered.com/app/3879060/?curator_clanid=30894603"
     }
   },
+  "3882020": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "70b07103"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Greed and Glory 리메이크용입니다."
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jnzvn8/avernum-4-greed-and-glory"
+    }
+  },
   "3885570": {
     "type": "user",
     "sources": [
@@ -86663,6 +88013,24 @@
       "steamapp": "https://hanpe.net/app/j9zrkq/sindikat"
     }
   },
+  "4428890": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "d6f4f1ba"
+    ],
+    "patch_descriptions": [
+      "제작자 : 프리파머"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4e293z/20-more-somehow-even-smaller-mazes"
+    }
+  },
   "4429720": {
     "type": "user",
     "sources": [
@@ -88138,7 +89506,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-26T00:50:36.098Z",
-    "total": 4130
+    "generated_at": "2026-12-28T00:32:01.101Z",
+    "total": 4205
   }
 }

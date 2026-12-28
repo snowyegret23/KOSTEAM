@@ -184,6 +184,21 @@
     ]
   },
   {
+    "app_id": "2320",
+    "game_title": "Quake II",
+    "steam_link": "https://store.steampowered.com/app/2320",
+    "source_site_url": "https://hanpe.net/app/l3yxdz/quake-ii",
+    "patch_type": "user",
+    "patch_links": [
+      "a164a3dd",
+      "60db5045"
+    ],
+    "patch_descriptions": [
+      "(카페 링크 내용 동일 / 대체 참고)",
+      "제작자 : Elvid v1.01, 번역자: Elvid(번역 전반), 알파리우스, 에리카누나, Snowyegret(이식)"
+    ]
+  },
+  {
     "app_id": "2620",
     "game_title": "Call of Duty® (2003)",
     "steam_link": "https://store.steampowered.com/app/2620",
@@ -2160,12 +2175,40 @@
     "source_site_url": "https://hanpe.net/app/4oqqdn/gothic-3-classic",
     "patch_type": "user",
     "patch_links": [
+      "566cc412",
       "2beecc55",
       "05f4a831"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam판용 AI 번역 한글패치입니다. Community Patch → Update Pack → Parallel Universe Patch 순으로 설치한 뒤 한글패치를 적용해 주세요.",
       "제작자 : 정보없음",
       "베타겜님 제작 (※삭제된 포스트 2019.02.28 확인) 하단 링크를 참고해주시기 바랍니다."
+    ]
+  },
+  {
+    "app_id": "39510",
+    "game_title": "Gothic II: Gold Edition",
+    "steam_link": "https://store.steampowered.com/app/39510",
+    "source_site_url": "https://hanpe.net/app/jd11eo/gothic-ii-gold-edition",
+    "patch_type": "user",
+    "patch_links": [
+      "22057d4d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam workshop 버전용입니다. 배포 글의 필수 모드를 먼저 설치해 주세요."
+    ]
+  },
+  {
+    "app_id": "39540",
+    "game_title": "SpellForce - Platinum Edition",
+    "steam_link": "https://store.steampowered.com/app/39540",
+    "source_site_url": "https://hanpe.net/app/jnz8zn/spellforce-platinum-edition",
+    "patch_type": "user",
+    "patch_links": [
+      "50b09d83"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 본편과 확장팩 포함."
     ]
   },
   {
@@ -2175,9 +2218,11 @@
     "source_site_url": "https://hanpe.net/app/l2ywq2/spellforce-2-anniversary-edition",
     "patch_type": "user",
     "patch_links": [
+      "3352565c",
       "d118bf3f"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 골드 에디션(쉐도우 워즈 및 드래곤 스톰)용. 기존 블로그 4번 글에서 안내한 새 배포처입니다.",
       "제작자 : 무ㅛ좨ㅡ"
     ]
   },
@@ -2255,9 +2300,11 @@
     "source_site_url": "https://hanpe.net/app/l7nxme/risen",
     "patch_type": "user",
     "patch_links": [
+      "e7fa30b4",
       "8fd73a83"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 64비트 빌드 10392721 기준입니다.",
       "나는배씨님 제작 미완성판"
     ]
   },
@@ -2672,12 +2719,12 @@
     "source_site_url": "https://hanpe.net/app/46n1x9/warhammer-40000-space-marine-anniversary-edition",
     "patch_type": "user",
     "patch_links": [
-      "12e70679",
-      "cf902998"
+      "cf902998",
+      "12e70679"
     ],
     "patch_descriptions": [
-      "소속: 한필드 주관: 랄프 한글 패치 테스트: PEEL, 기륜, 다스 루저",
-      "백업용 - 위 링크가 열리지 않을 시 사용"
+      "백업용 - 위 링크가 열리지 않을 시 사용",
+      "소속: 한필드 주관: 랄프 한글 패치 테스트: PEEL, 기륜, 다스 루저"
     ]
   },
   {
@@ -2797,6 +2844,47 @@
     ],
     "patch_descriptions": [
       "실제로는 한글 지원"
+    ]
+  },
+  {
+    "app_id": "65530",
+    "game_title": "SpellForce 2: Faith in Destiny",
+    "steam_link": "https://store.steampowered.com/app/65530",
+    "source_site_url": "https://hanpe.net/app/4o3k6d/spellforce-2-faith-in-destiny",
+    "patch_type": "user",
+    "patch_links": [
+      "5da793e0"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 영문판 기준입니다."
+    ]
+  },
+  {
+    "app_id": "65540",
+    "game_title": "Gothic 1 Classic",
+    "steam_link": "https://store.steampowered.com/app/65540",
+    "source_site_url": "https://hanpe.net/app/4g99p3/gothic-1-classic",
+    "patch_type": "user",
+    "patch_links": [
+      "f66e2dab",
+      "11e0b55d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Union 및 커뮤니티 패치 적용판용입니다.",
+      "제작자 : 무ㅛ좨ㅡ 기본판용입니다."
+    ]
+  },
+  {
+    "app_id": "65600",
+    "game_title": "Gothic 3: Forsaken Gods Enhanced Edition",
+    "steam_link": "https://store.steampowered.com/app/65600",
+    "source_site_url": "https://hanpe.net/app/4op6r5/gothic-3-forsaken-gods-enhanced-edition",
+    "patch_type": "user",
+    "patch_links": [
+      "25cd014f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam Enhanced Edition 2.01.08 영문판용 AI 번역 한글패치입니다."
     ]
   },
   {
@@ -3360,6 +3448,19 @@
     ]
   },
   {
+    "app_id": "201010",
+    "game_title": "Geneforge 5: Overthrow",
+    "steam_link": "https://store.steampowered.com/app/201010",
+    "source_site_url": "https://hanpe.net/app/lkz77q/geneforge-5-overthrow",
+    "patch_type": "user",
+    "patch_links": [
+      "2cbf35d5"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "201271",
     "game_title": "A Total War Saga: FALL OF THE SAMURAI",
     "steam_link": "https://store.steampowered.com/app/201271",
@@ -3673,6 +3774,45 @@
     ]
   },
   {
+    "app_id": "206020",
+    "game_title": "Avernum 4",
+    "steam_link": "https://store.steampowered.com/app/206020",
+    "source_site_url": "https://hanpe.net/app/4e0dpx/avernum-4",
+    "patch_type": "user",
+    "patch_links": [
+      "25a77b81"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 구판용입니다."
+    ]
+  },
+  {
+    "app_id": "206040",
+    "game_title": "Avernum 5",
+    "steam_link": "https://store.steampowered.com/app/206040",
+    "source_site_url": "https://hanpe.net/app/jw29q0/avernum-5",
+    "patch_type": "user",
+    "patch_links": [
+      "4d5b7d3c"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
+    "app_id": "206060",
+    "game_title": "Avernum 6",
+    "steam_link": "https://store.steampowered.com/app/206060",
+    "source_site_url": "https://hanpe.net/app/jv6vw7/avernum-6",
+    "patch_type": "user",
+    "patch_links": [
+      "5637e728"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "206190",
     "game_title": "Gunpoint",
     "steam_link": "https://store.steampowered.com/app/206190",
@@ -3815,6 +3955,19 @@
     "patch_descriptions": [
       "제작자 : 정보없음",
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "208400",
+    "game_title": "Avernum: Escape From the Pit",
+    "steam_link": "https://store.steampowered.com/app/208400",
+    "source_site_url": "https://hanpe.net/app/jvrg11/avernum-escape-from-the-pit",
+    "patch_type": "user",
+    "patch_links": [
+      "6acdeec3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -4218,6 +4371,19 @@
     "patch_descriptions": [
       "주관: 루넨스 번역: 루넨스 폰트: 쩌새",
       "백업용 - 위 링크가 열리지 않을 시 사용"
+    ]
+  },
+  {
+    "app_id": "218020",
+    "game_title": "Nethergate: Resurrection",
+    "steam_link": "https://store.steampowered.com/app/218020",
+    "source_site_url": "https://hanpe.net/app/4ggm7g/nethergate-resurrection",
+    "patch_type": "user",
+    "patch_links": [
+      "53b6352e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -5301,10 +5467,12 @@
     "source_site_url": "https://hanpe.net/app/lkv18r/expeditions-conquistador",
     "patch_type": "user",
     "patch_links": [
+      "425c7a67",
       "c742638b",
       "a5e60b89"
     ],
     "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ",
       "rlarlgmdwkd 님 제작 0.1버전",
       "제작자 : 스타비즈"
     ]
@@ -5751,6 +5919,19 @@
     ]
   },
   {
+    "app_id": "245050",
+    "game_title": "SpellForce 2 - Demons of the Past",
+    "steam_link": "https://store.steampowered.com/app/245050",
+    "source_site_url": "https://hanpe.net/app/468x62/spellforce-2-demons-of-the-past",
+    "patch_type": "user",
+    "patch_links": [
+      "1eeff65e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 영어판 2.68.5408용입니다."
+    ]
+  },
+  {
     "app_id": "245280",
     "game_title": "ENSLAVED™: Odyssey to the West™ Premium Edition",
     "steam_link": "https://store.steampowered.com/app/245280",
@@ -5828,6 +6009,19 @@
     ],
     "patch_descriptions": [
       "몽키해드님 제작"
+    ]
+  },
+  {
+    "app_id": "246760",
+    "game_title": "Legends of Eisenwald",
+    "steam_link": "https://store.steampowered.com/app/246760",
+    "source_site_url": "https://hanpe.net/app/4qkrrd/legends-of-eisenwald",
+    "patch_type": "user",
+    "patch_links": [
+      "c18ea0d2"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 본편과 DLC 〈철의 숲으로 가는 길〉 번역 포함."
     ]
   },
   {
@@ -6231,6 +6425,19 @@
     ]
   },
   {
+    "app_id": "253150",
+    "game_title": "Halfway",
+    "steam_link": "https://store.steampowered.com/app/253150",
+    "source_site_url": "https://hanpe.net/app/jwyk5k/halfway",
+    "patch_type": "user",
+    "patch_links": [
+      "ed04a4b6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "253230",
     "game_title": "A Hat in Time",
     "steam_link": "https://store.steampowered.com/app/253230",
@@ -6325,6 +6532,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "254960",
+    "game_title": "Silent Storm Gold Edition",
+    "steam_link": "https://store.steampowered.com/app/254960",
+    "source_site_url": "https://hanpe.net/app/jnn0g6/silent-storm-gold-edition",
+    "patch_type": "user",
+    "patch_links": [
+      "ee175092"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -6429,8 +6649,8 @@
     ],
     "patch_descriptions": [
       "제작자 : KMI The Talos Principle: Road To Gehenna DLC 한글화",
-      "공식 한글 개선 패치 - 한국어 음성 버전",
-      "공식 한글 개선 패치 - 영문 음성 버전"
+      "공식 한글 개선 패치 - 영문 음성 버전",
+      "공식 한글 개선 패치 - 한국어 음성 버전"
     ]
   },
   {
@@ -6784,6 +7004,19 @@
     ],
     "patch_descriptions": [
       "휠맨님 블로그"
+    ]
+  },
+  {
+    "app_id": "269650",
+    "game_title": "Dex",
+    "steam_link": "https://store.steampowered.com/app/269650",
+    "source_site_url": "https://hanpe.net/app/l2o07q/dex",
+    "patch_type": "user",
+    "patch_links": [
+      "75a3d56f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -7368,14 +7601,14 @@
     "source_site_url": "https://hanpe.net/app/4qgdrd/sid-meiers-civilization-vi",
     "patch_type": "official",
     "patch_links": [
-      "6848ec69",
       "09ccad50",
-      "cdce21fe"
+      "cdce21fe",
+      "6848ec69"
     ],
     "patch_descriptions": [
-      "(공식 한글 개선 패치) 제작자 : 우경용",
       "(공식 한글 개선 모드) 제작자 : Bluehill",
-      "(공식 한글 개선 모드) 제작자 : Lucill"
+      "(공식 한글 개선 모드) 제작자 : Lucill",
+      "(공식 한글 개선 패치) 제작자 : 우경용"
     ]
   },
   {
@@ -7575,6 +7808,19 @@
     ],
     "patch_descriptions": [
       "폰트/패치 제작: 프기니 번역: 백곰 푸우"
+    ]
+  },
+  {
+    "app_id": "293780",
+    "game_title": "Crawl",
+    "steam_link": "https://store.steampowered.com/app/293780",
+    "source_site_url": "https://hanpe.net/app/j56d88/crawl",
+    "patch_type": "user",
+    "patch_links": [
+      "6437b48b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -8001,6 +8247,19 @@
     ]
   },
   {
+    "app_id": "311480",
+    "game_title": "Vertical Drop Heroes HD",
+    "steam_link": "https://store.steampowered.com/app/311480",
+    "source_site_url": "https://hanpe.net/app/4qz7yx/vertical-drop-heroes-hd",
+    "patch_type": "user",
+    "patch_links": [
+      "36eda0d8"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam Windows판 1.0.4 기준입니다."
+    ]
+  },
+  {
     "app_id": "312200",
     "game_title": "Chasm",
     "steam_link": "https://store.steampowered.com/app/312200",
@@ -8271,6 +8530,19 @@
     ]
   },
   {
+    "app_id": "320140",
+    "game_title": "Absolute Drift",
+    "steam_link": "https://store.steampowered.com/app/320140",
+    "source_site_url": "https://hanpe.net/app/jm25rd/absolute-drift",
+    "patch_type": "user",
+    "patch_links": [
+      "320e949d"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ]
+  },
+  {
     "app_id": "320240",
     "game_title": "We Happy Few",
     "steam_link": "https://store.steampowered.com/app/320240",
@@ -8363,12 +8635,12 @@
     "source_site_url": "https://hanpe.net/app/4y07ow/tharsis",
     "patch_type": "user",
     "patch_links": [
-      "ed6a1c1b",
-      "a8091282"
+      "a8091282",
+      "ed6a1c1b"
     ],
     "patch_descriptions": [
-      "시리시안님 제작",
-      "백업용"
+      "백업용",
+      "시리시안님 제작"
     ]
   },
   {
@@ -8744,6 +9016,19 @@
     ]
   },
   {
+    "app_id": "335120",
+    "game_title": "Serpent in the Staglands",
+    "steam_link": "https://store.steampowered.com/app/335120",
+    "source_site_url": "https://hanpe.net/app/4o7nyd/serpent-in-the-staglands",
+    "patch_type": "user",
+    "patch_links": [
+      "ad119afe"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "335420",
     "game_title": "ルナティックドーン 前途への道標",
     "steam_link": "https://store.steampowered.com/app/335420",
@@ -8811,6 +9096,19 @@
     ]
   },
   {
+    "app_id": "337850",
+    "game_title": "Avernum 2: Crystal Souls",
+    "steam_link": "https://store.steampowered.com/app/337850",
+    "source_site_url": "https://hanpe.net/app/lkz3d9/avernum-2-crystal-souls",
+    "patch_type": "user",
+    "patch_links": [
+      "613a4861"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "339190",
     "game_title": "Dead Synchronicity: Tomorrow Comes Today",
     "steam_link": "https://store.steampowered.com/app/339190",
@@ -8873,6 +9171,19 @@
     ],
     "patch_descriptions": [
       "실제로는 한글 지원"
+    ]
+  },
+  {
+    "app_id": "341150",
+    "game_title": "Age of Fear 2: The Chaos Lord GOLD",
+    "steam_link": "https://store.steampowered.com/app/341150",
+    "source_site_url": "https://hanpe.net/app/41okz5/age-of-fear-2-the-chaos-lord-gold",
+    "patch_type": "user",
+    "patch_links": [
+      "57bb14f0"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -10579,6 +10890,19 @@
     ]
   },
   {
+    "app_id": "404200",
+    "game_title": "WARTILE",
+    "steam_link": "https://store.steampowered.com/app/404200",
+    "source_site_url": "https://hanpe.net/app/jw7xp7/wartile",
+    "patch_type": "user",
+    "patch_links": [
+      "5a7a3e58"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "404590",
     "game_title": "Vikings - Wolves of Midgard",
     "steam_link": "https://store.steampowered.com/app/404590",
@@ -11065,12 +11389,12 @@
     "source_site_url": "https://hanpe.net/app/j86w72/perception",
     "patch_type": "user",
     "patch_links": [
-      "afbe9348",
-      "77e00645"
+      "77e00645",
+      "afbe9348"
     ],
     "patch_descriptions": [
-      "팀 프리스타일 제작 팀장: AlphaCeph 부팀장: 티라미슈우웅, RIMNBERDÙIS06 주관: 바우 번역: 바우, 티라미슈우웅 QA: 바우, 살모사GP, 티라미슈우웅 기술: Ren 게임 제공: Ren",
-      "제작자 : 정보없음"
+      "제작자 : 정보없음",
+      "팀 프리스타일 제작 팀장: AlphaCeph 부팀장: 티라미슈우웅, RIMNBERDÙIS06 주관: 바우 번역: 바우, 티라미슈우웅 QA: 바우, 살모사GP, 티라미슈우웅 기술: Ren 게임 제공: Ren"
     ]
   },
   {
@@ -11443,6 +11767,19 @@
     ]
   },
   {
+    "app_id": "445190",
+    "game_title": "Expeditions: Viking",
+    "steam_link": "https://store.steampowered.com/app/445190",
+    "source_site_url": "https://hanpe.net/app/jdvp2o/expeditions-viking",
+    "patch_type": "user",
+    "patch_links": [
+      "4b4ca919"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "445220",
     "game_title": "Avorion",
     "steam_link": "https://store.steampowered.com/app/445220",
@@ -11509,6 +11846,19 @@
     ],
     "patch_descriptions": [
       "다이렉트 게임즈 독점 한국어화"
+    ]
+  },
+  {
+    "app_id": "447120",
+    "game_title": "Where the Water Tastes Like Wine",
+    "steam_link": "https://store.steampowered.com/app/447120",
+    "source_site_url": "https://hanpe.net/app/4yr85e/where-the-water-tastes-like-wine",
+    "patch_type": "user",
+    "patch_links": [
+      "041b2f61"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
     ]
   },
   {
@@ -11665,12 +12015,12 @@
     "source_site_url": "https://hanpe.net/app/46p1ne/oxygen-not-included",
     "patch_type": "official",
     "patch_links": [
-      "84a8ad37",
-      "d94d1812"
+      "d94d1812",
+      "84a8ad37"
     ],
     "patch_descriptions": [
-      "늘푸른 나무님 제작",
-      "Crapig님 제작"
+      "Crapig님 제작",
+      "늘푸른 나무님 제작"
     ]
   },
   {
@@ -11710,6 +12060,19 @@
     ],
     "patch_descriptions": [
       "Harbinger 님 제작 미완성판"
+    ]
+  },
+  {
+    "app_id": "459090",
+    "game_title": "Masquerada: Songs and Shadows",
+    "steam_link": "https://store.steampowered.com/app/459090",
+    "source_site_url": "https://hanpe.net/app/l3qxem/masquerada-songs-and-shadows",
+    "patch_type": "user",
+    "patch_links": [
+      "dd6f6ccd"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -11996,12 +12359,12 @@
     "source_site_url": "https://hanpe.net/app/46ye2e/zero-escape-the-nonary-games",
     "patch_type": "user",
     "patch_links": [
-      "da33bee3",
-      "ca8c88fd"
+      "ca8c88fd",
+      "da33bee3"
     ],
     "patch_descriptions": [
-      "선인사망입니다 한글패치 [번역] re_k, 루밍, 무명, 빼신맨,싱 [기술 지원] Blacksmith01 [이미지 편집] 무명 [오프닝 영상 편집] 루밍 [검수] Hyomo, JAGUAR 재규어, Jungyeong ssunk, 루밍, 무명, 빼신맨, 함정역입니다",
-      "9시간 9명의 9의 문 한글패치 [패치에 도움을 주신 분들] 번역: 한글화트수 기술지원: blacksmith01 검수: 루밍, 집게로니아, blacksmith01, hadong, momo11, qqqqq"
+      "9시간 9명의 9의 문 한글패치 [패치에 도움을 주신 분들] 번역: 한글화트수 기술지원: blacksmith01 검수: 루밍, 집게로니아, blacksmith01, hadong, momo11, qqqqq",
+      "선인사망입니다 한글패치 [번역] re_k, 루밍, 무명, 빼신맨,싱 [기술 지원] Blacksmith01 [이미지 편집] 무명 [오프닝 영상 편집] 루밍 [검수] Hyomo, JAGUAR 재규어, Jungyeong ssunk, 루밍, 무명, 빼신맨, 함정역입니다"
     ]
   },
   {
@@ -12612,6 +12975,19 @@
     ]
   },
   {
+    "app_id": "508740",
+    "game_title": "Wheels of Aurelia",
+    "steam_link": "https://store.steampowered.com/app/508740",
+    "source_site_url": "https://hanpe.net/app/j562qe/wheels-of-aurelia",
+    "patch_type": "user",
+    "patch_links": [
+      "e5ec3f09"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ]
+  },
+  {
     "app_id": "510490",
     "game_title": "The Fall Part 2: Unbound",
     "steam_link": "https://store.steampowered.com/app/510490",
@@ -12971,6 +13347,19 @@
     ]
   },
   {
+    "app_id": "528820",
+    "game_title": "Eisenwald: Blood of November",
+    "steam_link": "https://store.steampowered.com/app/528820",
+    "source_site_url": "https://hanpe.net/app/jpmdqk/eisenwald-blood-of-november",
+    "patch_type": "user",
+    "patch_links": [
+      "5f8dbfc3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "529180",
     "game_title": "Dark and Light",
     "steam_link": "https://store.steampowered.com/app/529180",
@@ -12996,6 +13385,19 @@
     "patch_descriptions": [
       "제자작 : ꓖemini",
       "백업용"
+    ]
+  },
+  {
+    "app_id": "531930",
+    "game_title": "Dungeon Rats",
+    "steam_link": "https://store.steampowered.com/app/531930",
+    "source_site_url": "https://hanpe.net/app/j52063/dungeon-rats",
+    "patch_type": "user",
+    "patch_links": [
+      "09e64097"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -13167,6 +13569,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "546430",
+    "game_title": "Pathway",
+    "steam_link": "https://store.steampowered.com/app/546430",
+    "source_site_url": "https://hanpe.net/app/jnkgmn/pathway",
+    "patch_type": "user",
+    "patch_links": [
+      "282558d6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 및 Epic Games판 지원."
     ]
   },
   {
@@ -14248,6 +14663,19 @@
     ]
   },
   {
+    "app_id": "606880",
+    "game_title": "GreedFall",
+    "steam_link": "https://store.steampowered.com/app/606880",
+    "source_site_url": "https://hanpe.net/app/4e06qk/greedfall",
+    "patch_type": "user",
+    "patch_links": [
+      "24cc4a2b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "607660",
     "game_title": "21 Days",
     "steam_link": "https://store.steampowered.com/app/607660",
@@ -14366,6 +14794,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "612570",
+    "game_title": "Fort Triumph",
+    "steam_link": "https://store.steampowered.com/app/612570",
+    "source_site_url": "https://hanpe.net/app/l2y172/fort-triumph",
+    "patch_type": "user",
+    "patch_links": [
+      "5e694887"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
     ]
   },
   {
@@ -14644,6 +15085,19 @@
     ]
   },
   {
+    "app_id": "628290",
+    "game_title": "All Walls Must Fall - A Tech-Noir Tactics Game",
+    "steam_link": "https://store.steampowered.com/app/628290",
+    "source_site_url": "https://hanpe.net/app/j50k97/all-walls-must-fall-a-tech-noir-tactics-game",
+    "patch_type": "user",
+    "patch_links": [
+      "fa431ae5"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "628770",
     "game_title": "Tangledeep",
     "steam_link": "https://store.steampowered.com/app/628770",
@@ -14803,6 +15257,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "636320",
+    "game_title": "Depth of Extinction",
+    "steam_link": "https://store.steampowered.com/app/636320",
+    "source_site_url": "https://hanpe.net/app/4q97re/depth-of-extinction",
+    "patch_type": "user",
+    "patch_links": [
+      "43407690"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -15072,6 +15539,19 @@
     ]
   },
   {
+    "app_id": "651660",
+    "game_title": "Halcyon 6: Starbase Commander (LIGHTSPEED EDITION)",
+    "steam_link": "https://store.steampowered.com/app/651660",
+    "source_site_url": "https://hanpe.net/app/j8qnqk/halcyon-6-starbase-commander-lightspeed-edition",
+    "patch_type": "user",
+    "patch_links": [
+      "75f8cf33"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ LIGHTSPEED EDITION용입니다."
+    ]
+  },
+  {
     "app_id": "653530",
     "game_title": "Return of the Obra Dinn",
     "steam_link": "https://store.steampowered.com/app/653530",
@@ -15308,6 +15788,19 @@
     ]
   },
   {
+    "app_id": "679520",
+    "game_title": "メモリーズオフ2nd",
+    "steam_link": "https://store.steampowered.com/app/679520",
+    "source_site_url": "https://hanpe.net/app/415wgv/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%952nd",
+    "patch_type": "user",
+    "patch_links": [
+      "cb502642"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ]
+  },
+  {
     "app_id": "683730",
     "game_title": "CrownFall",
     "steam_link": "https://store.steampowered.com/app/683730",
@@ -15381,6 +15874,32 @@
     ]
   },
   {
+    "app_id": "691690",
+    "game_title": "Ash of Gods: Redemption",
+    "steam_link": "https://store.steampowered.com/app/691690",
+    "source_site_url": "https://hanpe.net/app/4g37k6/ash-of-gods-redemption",
+    "patch_type": "user",
+    "patch_links": [
+      "66cc993e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
+    "app_id": "691830",
+    "game_title": "Avernum 3: Ruined World",
+    "steam_link": "https://store.steampowered.com/app/691830",
+    "source_site_url": "https://hanpe.net/app/l7o9n0/avernum-3-ruined-world",
+    "patch_type": "user",
+    "patch_links": [
+      "438ed3b4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "692100",
     "game_title": "Infliction",
     "steam_link": "https://store.steampowered.com/app/692100",
@@ -15428,8 +15947,8 @@
     "source_site_url": "https://hanpe.net/app/jnk1r6/season-a-letter-to-the-future",
     "patch_type": "user",
     "patch_links": [
-      "8d84e480",
-      "828bceab"
+      "828bceab",
+      "8d84e480"
     ],
     "patch_descriptions": [
       "(이제 공식 한글화 되어서 유저 패치를 안 해도 됩니다)",
@@ -15449,6 +15968,19 @@
     "patch_descriptions": [
       "NSM53 Project님 제작",
       "백업용"
+    ]
+  },
+  {
+    "app_id": "698640",
+    "game_title": "Deep Sky Derelicts",
+    "steam_link": "https://store.steampowered.com/app/698640",
+    "source_site_url": "https://hanpe.net/app/jwkg8k/deep-sky-derelicts",
+    "patch_type": "user",
+    "patch_links": [
+      "14ebf945"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -15856,6 +16388,19 @@
     ]
   },
   {
+    "app_id": "738510",
+    "game_title": "メモリーズオフ-Innocent Fille-",
+    "steam_link": "https://store.steampowered.com/app/738510",
+    "source_site_url": "https://hanpe.net/app/4e3d2x/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-innocent-fille",
+    "patch_type": "user",
+    "patch_links": [
+      "1ca9dd8c"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ]
+  },
+  {
     "app_id": "738650",
     "game_title": "Seers Isle",
     "steam_link": "https://store.steampowered.com/app/738650",
@@ -15946,6 +16491,19 @@
     "patch_descriptions": [
       "메가맨 x5 만 번역",
       "X6, X7, X8 한글화"
+    ]
+  },
+  {
+    "app_id": "743910",
+    "game_title": "想い出にかわる君～メモリーズオフ～",
+    "steam_link": "https://store.steampowered.com/app/743910",
+    "source_site_url": "https://hanpe.net/app/l2m8vm/%E6%83%B3%E3%81%84%E5%87%BA%E3%81%AB%E3%81%8B%E3%82%8F%E3%82%8B%E5%90%9B%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95",
+    "patch_type": "user",
+    "patch_links": [
+      "97f39ef1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
     ]
   },
   {
@@ -16096,6 +16654,19 @@
     ]
   },
   {
+    "app_id": "755470",
+    "game_title": "The World Next Door",
+    "steam_link": "https://store.steampowered.com/app/755470",
+    "source_site_url": "https://hanpe.net/app/jvpe69/the-world-next-door",
+    "patch_type": "user",
+    "patch_links": [
+      "6fd10046"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ]
+  },
+  {
     "app_id": "756590",
     "game_title": "Atelier Lydie & Suelle ~The Alchemists and the Mysterious Paintings~",
     "steam_link": "https://store.steampowered.com/app/756590",
@@ -16145,6 +16716,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 조로"
+    ]
+  },
+  {
+    "app_id": "757310",
+    "game_title": "Sable",
+    "steam_link": "https://store.steampowered.com/app/757310",
+    "source_site_url": "https://hanpe.net/app/jpnne3/sable",
+    "patch_type": "user",
+    "patch_links": [
+      "fddf8c3e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 및 Epic Games판 지원."
     ]
   },
   {
@@ -16344,6 +16928,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "783170",
+    "game_title": "INSOMNIA: The Ark",
+    "steam_link": "https://store.steampowered.com/app/783170",
+    "source_site_url": "https://hanpe.net/app/46d1d9/insomnia-the-ark",
+    "patch_type": "user",
+    "patch_links": [
+      "e1c5f56a"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -16954,6 +17551,19 @@
     ],
     "patch_descriptions": [
       "실제로는 한글 지원"
+    ]
+  },
+  {
+    "app_id": "846200",
+    "game_title": "Bastard",
+    "steam_link": "https://store.steampowered.com/app/846200",
+    "source_site_url": "https://hanpe.net/app/4q03do/bastard",
+    "patch_type": "user",
+    "patch_links": [
+      "b6b92aea"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -17623,6 +18233,19 @@
     ]
   },
   {
+    "app_id": "918950",
+    "game_title": "WARBORN",
+    "steam_link": "https://store.steampowered.com/app/918950",
+    "source_site_url": "https://hanpe.net/app/l2n682/warborn",
+    "patch_type": "user",
+    "patch_links": [
+      "fc3992c9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "919360",
     "game_title": "Alaloth: Champions of The Four Kingdoms",
     "steam_link": "https://store.steampowered.com/app/919360",
@@ -18107,6 +18730,19 @@
     ]
   },
   {
+    "app_id": "954650",
+    "game_title": "Druidstone: The Secret of the Menhir Forest",
+    "steam_link": "https://store.steampowered.com/app/954650",
+    "source_site_url": "https://hanpe.net/app/jwvgk0/druidstone-the-secret-of-the-menhir-forest",
+    "patch_type": "user",
+    "patch_links": [
+      "4ac2adf1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "954740",
     "game_title": "Terminator: Resistance",
     "steam_link": "https://store.steampowered.com/app/954740",
@@ -18156,6 +18792,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 아레이아드"
+    ]
+  },
+  {
+    "app_id": "960730",
+    "game_title": "メモリーズオフ～それから～",
+    "steam_link": "https://store.steampowered.com/app/960730",
+    "source_site_url": "https://hanpe.net/app/4qq08x/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95%E3%81%9D%E3%82%8C%E3%81%8B%E3%82%89",
+    "patch_type": "user",
+    "patch_links": [
+      "50d07436"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
     ]
   },
   {
@@ -18280,6 +18929,19 @@
     ]
   },
   {
+    "app_id": "969700",
+    "game_title": "NekoMiko",
+    "steam_link": "https://store.steampowered.com/app/969700",
+    "source_site_url": "https://hanpe.net/app/4opwwx/nekomiko",
+    "patch_type": "user",
+    "patch_links": [
+      "fbb13d78"
+    ],
+    "patch_descriptions": [
+      "제작자 : 쿨탐중"
+    ]
+  },
+  {
     "app_id": "970560",
     "game_title": "STEINS;GATE: My Darling's Embrace",
     "steam_link": "https://store.steampowered.com/app/970560",
@@ -18378,6 +19040,19 @@
       "제작자 : daivernon",
       "제작자 : Rikan 챕터 1 까지 번역",
       "제작자 : ㅇㅇ"
+    ]
+  },
+  {
+    "app_id": "979310",
+    "game_title": "Disjunction",
+    "steam_link": "https://store.steampowered.com/app/979310",
+    "source_site_url": "https://hanpe.net/app/lz6dp2/disjunction",
+    "patch_type": "user",
+    "patch_links": [
+      "7e2c0ed4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -18560,6 +19235,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "999660",
+    "game_title": "SAMURAI SHODOWN NEOGEO COLLECTION",
+    "steam_link": "https://store.steampowered.com/app/999660",
+    "source_site_url": "https://hanpe.net/app/l3qx5r/samurai-shodown-neogeo-collection",
+    "patch_type": "user",
+    "patch_links": [
+      "5ed62115"
+    ],
+    "patch_descriptions": [
+      "제작자 : 하루종1"
     ]
   },
   {
@@ -19150,6 +19838,19 @@
     ],
     "patch_descriptions": [
       "번역 : 이카닌 님 이미지 작업 및 기술 지원: 미뱐 작업 툴 공개해 주신 Dir-A 님 감사합니다."
+    ]
+  },
+  {
+    "app_id": "1058130",
+    "game_title": "Queen's Wish: The Conqueror",
+    "steam_link": "https://store.steampowered.com/app/1058130",
+    "source_site_url": "https://hanpe.net/app/jnze0k/queens-wish-the-conqueror",
+    "patch_type": "user",
+    "patch_links": [
+      "24279ad9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -20206,6 +20907,19 @@
     ]
   },
   {
+    "app_id": "1140290",
+    "game_title": "Murder by Numbers",
+    "steam_link": "https://store.steampowered.com/app/1140290",
+    "source_site_url": "https://hanpe.net/app/jwynpk/murder-by-numbers",
+    "patch_type": "user",
+    "patch_links": [
+      "724d11df"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ]
+  },
+  {
     "app_id": "1142710",
     "game_title": "토탈워: 워해머 3",
     "steam_link": "https://store.steampowered.com/app/1142710",
@@ -20443,6 +21157,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "1159090",
+    "game_title": "Zoria: Age of Shattering",
+    "steam_link": "https://store.steampowered.com/app/1159090",
+    "source_site_url": "https://hanpe.net/app/j0q9v2/zoria-age-of-shattering",
+    "patch_type": "user",
+    "patch_links": [
+      "462bcb69"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -21013,6 +21740,19 @@
     ]
   },
   {
+    "app_id": "1200110",
+    "game_title": "メモリーズオフ-Innocent Fille- for Dearest",
+    "steam_link": "https://store.steampowered.com/app/1200110",
+    "source_site_url": "https://hanpe.net/app/j5ymye/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-innocent-fille-for-dearest",
+    "patch_type": "user",
+    "patch_links": [
+      "fea46d28"
+    ],
+    "patch_descriptions": [
+      "제작자 : proye796"
+    ]
+  },
+  {
     "app_id": "1201400",
     "game_title": "Not For Broadcast: Prologue",
     "steam_link": "https://store.steampowered.com/app/1201400",
@@ -21371,14 +22111,14 @@
     "source_site_url": "https://hanpe.net/app/l32850/spirit-island",
     "patch_type": "user",
     "patch_links": [
-      "8ee038bc",
       "a05ad98a",
-      "a99fd166"
+      "a99fd166",
+      "8ee038bc"
     ],
     "patch_descriptions": [
-      "제작자 : 우리집드래곤뽀삐",
       "제작자 : rkrkrr0101 DLC Spirit Island - Jagged Earth 한글화",
-      "제작자 : 루_퍼 DLC 한글화"
+      "제작자 : 루_퍼 DLC 한글화",
+      "제작자 : 우리집드래곤뽀삐"
     ]
   },
   {
@@ -21680,6 +22420,19 @@
     ]
   },
   {
+    "app_id": "1266030",
+    "game_title": "The Pale Beyond",
+    "steam_link": "https://store.steampowered.com/app/1266030",
+    "source_site_url": "https://hanpe.net/app/jv1g95/the-pale-beyond",
+    "patch_type": "user",
+    "patch_links": [
+      "ccab6fe4"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "1266430",
     "game_title": "迷失幻途 Lost In Fantaland",
     "steam_link": "https://store.steampowered.com/app/1266430",
@@ -21774,6 +22527,19 @@
       "제작자 : Shark",
       "제작자 : Sen",
       "제작자 : Nutellaman"
+    ]
+  },
+  {
+    "app_id": "1271400",
+    "game_title": "Adios",
+    "steam_link": "https://store.steampowered.com/app/1271400",
+    "source_site_url": "https://hanpe.net/app/jvmn15/adios",
+    "patch_type": "user",
+    "patch_links": [
+      "279e6366"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
     ]
   },
   {
@@ -23179,6 +23945,19 @@
     ]
   },
   {
+    "app_id": "1424710",
+    "game_title": "Geneforge 1 - Mutagen",
+    "steam_link": "https://store.steampowered.com/app/1424710",
+    "source_site_url": "https://hanpe.net/app/l2ez75/geneforge-1-mutagen",
+    "patch_type": "user",
+    "patch_links": [
+      "93b01e29"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "1424980",
     "game_title": "The Solitaire Conspiracy",
     "steam_link": "https://store.steampowered.com/app/1424980",
@@ -23709,6 +24488,19 @@
     ]
   },
   {
+    "app_id": "1492360",
+    "game_title": "Recipe for Disaster",
+    "steam_link": "https://store.steampowered.com/app/1492360",
+    "source_site_url": "https://hanpe.net/app/lk7xk8/recipe-for-disaster",
+    "patch_type": "user",
+    "patch_links": [
+      "519d3686"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ 에픽게임즈 PC판 기준입니다. 스팀판 호환은 보장하지 않습니다."
+    ]
+  },
+  {
     "app_id": "1494470",
     "game_title": "BUSTAFELLOWS",
     "steam_link": "https://store.steampowered.com/app/1494470",
@@ -23957,6 +24749,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 에스티"
+    ]
+  },
+  {
+    "app_id": "1520760",
+    "game_title": "Tyrant's Blessing",
+    "steam_link": "https://store.steampowered.com/app/1520760",
+    "source_site_url": "https://hanpe.net/app/4e37ry/tyrants-blessing",
+    "patch_type": "user",
+    "patch_links": [
+      "2d89ace6"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -25212,6 +26017,19 @@
     ],
     "patch_descriptions": [
       "[한글패치 제작] 유동적(기술), 버섯순이(번역)"
+    ]
+  },
+  {
+    "app_id": "1674920",
+    "game_title": "Sovereign Syndicate",
+    "steam_link": "https://store.steampowered.com/app/1674920",
+    "source_site_url": "https://hanpe.net/app/4ykp22/sovereign-syndicate",
+    "patch_type": "user",
+    "patch_links": [
+      "57ebde7e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -26498,12 +27316,12 @@
     "source_site_url": "https://hanpe.net/app/4er2qz/terminator-dark-fate-defiance",
     "patch_type": "user",
     "patch_links": [
-      "a105920d",
-      "dd668a26"
+      "dd668a26",
+      "a105920d"
     ],
     "patch_descriptions": [
-      "제작자 : Harbinger 또는 이 페이지에서 패치 다운로드",
-      "제작자 : Harbinger"
+      "제작자 : Harbinger",
+      "제작자 : Harbinger 또는 이 페이지에서 패치 다운로드"
     ]
   },
   {
@@ -27251,6 +28069,19 @@
     ]
   },
   {
+    "app_id": "1947750",
+    "game_title": "Queen's Wish 2: The Tormentor",
+    "steam_link": "https://store.steampowered.com/app/1947750",
+    "source_site_url": "https://hanpe.net/app/jpxxwk/queens-wish-2-the-tormentor",
+    "patch_type": "user",
+    "patch_links": [
+      "3b35342f"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
+    ]
+  },
+  {
     "app_id": "1948980",
     "game_title": "大侠立志传",
     "steam_link": "https://store.steampowered.com/app/1948980",
@@ -27287,6 +28118,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 이미누"
+    ]
+  },
+  {
+    "app_id": "1955730",
+    "game_title": "My Merry May with be",
+    "steam_link": "https://store.steampowered.com/app/1955730",
+    "source_site_url": "https://hanpe.net/app/lkw560/my-merry-may-with-be",
+    "patch_type": "user",
+    "patch_links": [
+      "788fced1"
+    ],
+    "patch_descriptions": [
+      "제작자 : 정보없음"
     ]
   },
   {
@@ -27897,9 +28741,9 @@
   },
   {
     "app_id": "2052410",
-    "game_title": "WITCH ON THE HOLY NIGHT",
+    "game_title": "마법사의 밤",
     "steam_link": "https://store.steampowered.com/app/2052410",
-    "source_site_url": "https://hanpe.net/app/j0mxw7/witch-on-the-holy-night",
+    "source_site_url": "https://hanpe.net/app/j0mxw7/%EB%A7%88%EB%B2%95%EC%82%AC%EC%9D%98-%EB%B0%A4",
     "patch_type": "user",
     "patch_links": [
       "eaaca724"
@@ -28229,6 +29073,19 @@
     ]
   },
   {
+    "app_id": "2096510",
+    "game_title": "The Ouroboros King",
+    "steam_link": "https://store.steampowered.com/app/2096510",
+    "source_site_url": "https://hanpe.net/app/j0gdr6/the-ouroboros-king",
+    "patch_type": "user",
+    "patch_links": [
+      "9f64fad2"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Steam 및 Epic Games판 지원."
+    ]
+  },
+  {
     "app_id": "2096600",
     "game_title": "Crysis 2 Remastered",
     "steam_link": "https://store.steampowered.com/app/2096600",
@@ -28474,6 +29331,19 @@
     ],
     "patch_descriptions": [
       "제작자 : AOS"
+    ]
+  },
+  {
+    "app_id": "2126190",
+    "game_title": "Rue Valley",
+    "steam_link": "https://store.steampowered.com/app/2126190",
+    "source_site_url": "https://hanpe.net/app/lke109/rue-valley",
+    "patch_type": "user",
+    "patch_links": [
+      "407f72d9"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -28903,6 +29773,45 @@
     ]
   },
   {
+    "app_id": "2184570",
+    "game_title": "メモリーズオフ #5 とぎれたフィルム",
+    "steam_link": "https://store.steampowered.com/app/2184570",
+    "source_site_url": "https://hanpe.net/app/l3z8z0/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-5-%E3%81%A8%E3%81%8E%E3%82%8C%E3%81%9F%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0",
+    "patch_type": "user",
+    "patch_links": [
+      "d7cc70e0"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ]
+  },
+  {
+    "app_id": "2184580",
+    "game_title": "メモリーズオフ6～T-wave～",
+    "steam_link": "https://store.steampowered.com/app/2184580",
+    "source_site_url": "https://hanpe.net/app/4goqz6/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%956t-wave",
+    "patch_type": "user",
+    "patch_links": [
+      "20c4cce3"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ]
+  },
+  {
+    "app_id": "2184590",
+    "game_title": "メモリーズオフ ゆびきりの記憶",
+    "steam_link": "https://store.steampowered.com/app/2184590",
+    "source_site_url": "https://hanpe.net/app/4o7ovk/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%AA%E3%83%95-%E3%82%86%E3%81%B3%E3%81%8D%E3%82%8A%E3%81%AE%E8%A8%98%E6%86%B6",
+    "patch_type": "user",
+    "patch_links": [
+      "53e23df8"
+    ],
+    "patch_descriptions": [
+      "제작자 : 메갤러"
+    ]
+  },
+  {
     "app_id": "2184620",
     "game_title": "Never 7 - The End of Infinity",
     "steam_link": "https://store.steampowered.com/app/2184620",
@@ -29304,6 +30213,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 흑끼"
+    ]
+  },
+  {
+    "app_id": "2268470",
+    "game_title": "HOPE LEFT ME",
+    "steam_link": "https://store.steampowered.com/app/2268470",
+    "source_site_url": "https://hanpe.net/app/jpxw0w/hope-left-me",
+    "patch_type": "user",
+    "patch_links": [
+      "4620e02e"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -30615,6 +31537,19 @@
     ]
   },
   {
+    "app_id": "2453660",
+    "game_title": "Hoop Land",
+    "steam_link": "https://store.steampowered.com/app/2453660",
+    "source_site_url": "https://hanpe.net/app/l7yp30/hoop-land",
+    "patch_type": "user",
+    "patch_links": [
+      "9c9e3749"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
     "app_id": "2455920",
     "game_title": "Mimic Logic",
     "steam_link": "https://store.steampowered.com/app/2455920",
@@ -30742,6 +31677,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 으잌"
+    ]
+  },
+  {
+    "app_id": "2480560",
+    "game_title": "Geneforge 2 - Infestation",
+    "steam_link": "https://store.steampowered.com/app/2480560",
+    "source_site_url": "https://hanpe.net/app/4yyp72/geneforge-2-infestation",
+    "patch_type": "user",
+    "patch_links": [
+      "9036706b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ"
     ]
   },
   {
@@ -31006,12 +31954,12 @@
     "source_site_url": "https://hanpe.net/app/jwm26k/pathogen-x",
     "patch_type": "user",
     "patch_links": [
-      "fc3dd9ef",
-      "0822295c"
+      "0822295c",
+      "fc3dd9ef"
     ],
     "patch_descriptions": [
-      "제작자 : 수나이스",
-      "백업용"
+      "백업용",
+      "제작자 : 수나이스"
     ]
   },
   {
@@ -34726,12 +35674,12 @@
     "source_site_url": "https://hanpe.net/app/l3m7wm/threefold-recital-%E4%B8%89%E7%9B%B8%E5%A5%87%E8%B0%88",
     "patch_type": "user",
     "patch_links": [
-      "53b1e401",
-      "3344f214"
+      "3344f214",
+      "53b1e401"
     ],
     "patch_descriptions": [
-      "제작자 : 시한",
-      "제작자 : 멍냥핫도그 데모 한패"
+      "제작자 : 멍냥핫도그 데모 한패",
+      "제작자 : 시한"
     ]
   },
   {
@@ -35184,6 +36132,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 정보없음"
+    ]
+  },
+  {
+    "app_id": "3165590",
+    "game_title": "Gemblades",
+    "steam_link": "https://store.steampowered.com/app/3165590",
+    "source_site_url": "https://hanpe.net/app/jvm2x9/gemblades",
+    "patch_type": "user",
+    "patch_links": [
+      "06e79f9b"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
     ]
   },
   {
@@ -37047,12 +38008,12 @@
     "source_site_url": "https://hanpe.net/app/4e7dxv/the-maid",
     "patch_type": "user",
     "patch_links": [
-      "b568cb88",
-      "db3c664a"
+      "db3c664a",
+      "b568cb88"
     ],
     "patch_descriptions": [
-      "제작자 : 수나이스",
-      "백업용"
+      "백업용",
+      "제작자 : 수나이스"
     ]
   },
   {
@@ -38720,6 +39681,19 @@
     ]
   },
   {
+    "app_id": "3882020",
+    "game_title": "Avernum 4: Greed and Glory",
+    "steam_link": "https://store.steampowered.com/app/3882020",
+    "source_site_url": "https://hanpe.net/app/jnzvn8/avernum-4-greed-and-glory",
+    "patch_type": "user",
+    "patch_links": [
+      "70b07103"
+    ],
+    "patch_descriptions": [
+      "제작자 : 무ㅛ좨ㅡ Greed and Glory 리메이크용입니다."
+    ]
+  },
+  {
     "app_id": "3885570",
     "game_title": "Halloween Secrets: The Blood Vow Collector's Edition",
     "steam_link": "https://store.steampowered.com/app/3885570",
@@ -40140,6 +41114,19 @@
     ],
     "patch_descriptions": [
       "제작자 : 잭더윌로"
+    ]
+  },
+  {
+    "app_id": "4428890",
+    "game_title": "20 More, Somehow Even Smaller, Mazes",
+    "steam_link": "https://store.steampowered.com/app/4428890",
+    "source_site_url": "https://hanpe.net/app/4e293z/20-more-somehow-even-smaller-mazes",
+    "patch_type": "user",
+    "patch_links": [
+      "d6f4f1ba"
+    ],
+    "patch_descriptions": [
+      "제작자 : 프리파머"
     ]
   },
   {
