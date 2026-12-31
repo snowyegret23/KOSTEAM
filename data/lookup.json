@@ -1514,24 +1514,6 @@
       "quasarplay": "https://store.steampowered.com/app/10180/?curator_clanid=42788178"
     }
   },
-  "10220": {
-    "type": "user",
-    "sources": [
-      "quasarplay"
-    ],
-    "links": [
-      "exist"
-    ],
-    "patch_descriptions": [
-      "유저 한글 패치 - 한무테"
-    ],
-    "patch_sources": [
-      "quasarplay"
-    ],
-    "source_site_urls": {
-      "quasarplay": "https://store.steampowered.com/app/10220/?curator_clanid=42788178"
-    }
-  },
   "10500": {
     "type": "user",
     "sources": [
@@ -11356,6 +11338,24 @@
       "steamapp": "https://hanpe.net/app/j5kkg3/cities-skylines"
     }
   },
+  "255870": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "6787dbac"
+    ],
+    "patch_descriptions": [
+      "제작자 : 잠룡"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j0k6p2/pixeljunktm-shooter"
+    }
+  },
   "256290": {
     "type": "user",
     "sources": [
@@ -15723,6 +15723,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jv5oo8/akibas-trip-undead-undressed"
+    }
+  },
+  "334420": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "3f109b9d"
+    ],
+    "patch_descriptions": [
+      "제작자 : Team 1d1"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j8opwk/out-there-%CF%89-edition"
     }
   },
   "335120": {
@@ -24315,18 +24333,23 @@
   "544730": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "769e521d",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 잠룡",
       "유저 한국어 패치 - 우드킹 님"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j5y9dm/catan-universe",
       "quasarplay": "https://store.steampowered.com/app/544730/?curator_clanid=42788178"
     }
   },
@@ -30456,6 +30479,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/jm6z1o/ostalgie-the-berlin-wall",
       "quasarplay": "https://store.steampowered.com/app/774091/?curator_clanid=42788178"
+    }
+  },
+  "774201": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "adf96193"
+    ],
+    "patch_descriptions": [
+      "제작자 : RQ"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jd907z/heavens-vault"
     }
   },
   "774361": {
@@ -40047,6 +40088,24 @@
     ],
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4onde0/roto-force"
+    }
+  },
+  "1181830": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "4ba9ecfe"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lk7xr8/urtuk-the-desolation"
     }
   },
   "1182310": {
@@ -51561,6 +51620,24 @@
       "steamapp": "https://hanpe.net/app/jdonnm/%E4%B8%9C%E6%96%B9%E5%86%B0%E4%B9%8B%E5%8B%87%E8%80%85%E8%AE%B0%E5%BA%8F%E7%AB%A0"
     }
   },
+  "1715590": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "0c08ac17"
+    ],
+    "patch_descriptions": [
+      "제작자 : 릴제리"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4yd282/wizordum"
+    }
+  },
   "1716390": {
     "type": "official",
     "sources": [
@@ -52821,18 +52898,23 @@
   "1790930": {
     "type": "user",
     "sources": [
+      "steamapp",
       "quasarplay"
     ],
     "links": [
+      "4c9c465c",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : ehd123775",
       "유저 한글 패치 - 한무테"
     ],
     "patch_sources": [
+      "steamapp",
       "quasarplay"
     ],
     "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4e3081/crisol-theater-of-idols",
       "quasarplay": "https://store.steampowered.com/app/1790930/?curator_clanid=30894603"
     }
   },
@@ -60472,6 +60554,24 @@
       "quasarplay": "https://store.steampowered.com/app/2197890/?curator_clanid=30894603"
     }
   },
+  "2201320": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "0251dd20"
+    ],
+    "patch_descriptions": [
+      "제작자 : 릴제리"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/lk986r/date-everything"
+    }
+  },
   "2201710": {
     "type": "user",
     "sources": [
@@ -63148,6 +63248,24 @@
     "source_site_urls": {
       "steamapp": "https://hanpe.net/app/4r1q2o/eriksholm-the-stolen-dream",
       "quasarplay": "https://store.steampowered.com/app/2377280/?curator_clanid=30894603"
+    }
+  },
+  "2378230": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "12113eca"
+    ],
+    "patch_descriptions": [
+      "제작자 : 김도"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/j023y2/neo-junk-city"
     }
   },
   "2378460": {
@@ -74356,6 +74474,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/3040170/?curator_clanid=30894603"
+    }
+  },
+  "3043470": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "0251dd20"
+    ],
+    "patch_descriptions": [
+      "제작자 : 릴제리"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/4gpem0/date-everything-lavish-dlc"
     }
   },
   "3043740": {
@@ -89506,7 +89642,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-28T00:32:01.101Z",
-    "total": 4205
+    "generated_at": "2026-12-31T01:29:33.033Z",
+    "total": 4212
   }
 }

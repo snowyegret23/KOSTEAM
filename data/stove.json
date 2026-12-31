@@ -1950,21 +1950,6 @@
     "stove_url": "https://store.onstove.com/ko/games/2677"
   },
   {
-    "app_id": "1314770",
-    "stove_game_no": "4155",
-    "stove_product_no": "2198",
-    "game_title": "삼국지: 여정 (Three Kingdom: The Journey)",
-    "steam_link": "https://store.steampowered.com/app/1314770",
-    "patch_type": "official",
-    "patch_links": [
-      "exist"
-    ],
-    "patch_descriptions": [
-      ""
-    ],
-    "stove_url": "https://store.onstove.com/ko/games/2198"
-  },
-  {
     "app_id": "792040",
     "stove_game_no": "3886",
     "stove_product_no": "2036",
@@ -1978,6 +1963,21 @@
       ""
     ],
     "stove_url": "https://store.onstove.com/ko/games/2036"
+  },
+  {
+    "app_id": "1314770",
+    "stove_game_no": "4155",
+    "stove_product_no": "2198",
+    "game_title": "삼국지: 여정 (Three Kingdom: The Journey)",
+    "steam_link": "https://store.steampowered.com/app/1314770",
+    "patch_type": "official",
+    "patch_links": [
+      "exist"
+    ],
+    "patch_descriptions": [
+      ""
+    ],
+    "stove_url": "https://store.onstove.com/ko/games/2198"
   },
   {
     "app_id": "2288210",
@@ -2115,6 +2115,21 @@
     "stove_url": "https://store.onstove.com/ko/games/2275"
   },
   {
+    "app_id": "2210630",
+    "stove_game_no": "4355",
+    "stove_product_no": "2274",
+    "game_title": "프리티 걸스 2048 스트라이크 (Pretty Girls 2048 Strike)",
+    "steam_link": "https://store.steampowered.com/app/2210630",
+    "patch_type": "official",
+    "patch_links": [
+      "exist"
+    ],
+    "patch_descriptions": [
+      ""
+    ],
+    "stove_url": "https://store.onstove.com/ko/games/2274"
+  },
+  {
     "app_id": "1997300",
     "stove_game_no": "4357",
     "stove_product_no": "2276",
@@ -2143,21 +2158,6 @@
       ""
     ],
     "stove_url": "https://store.onstove.com/ko/games/2277"
-  },
-  {
-    "app_id": "2210630",
-    "stove_game_no": "4355",
-    "stove_product_no": "2274",
-    "game_title": "프리티 걸스 2048 스트라이크 (Pretty Girls 2048 Strike)",
-    "steam_link": "https://store.steampowered.com/app/2210630",
-    "patch_type": "official",
-    "patch_links": [
-      "exist"
-    ],
-    "patch_descriptions": [
-      ""
-    ],
-    "stove_url": "https://store.onstove.com/ko/games/2274"
   },
   {
     "app_id": "2144360",

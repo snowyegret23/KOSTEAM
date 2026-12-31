@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T00:32:01.101Z",
-    "total_with_steam_link": 4205,
+    "generated_at": "2026-12-31T01:29:33.033Z",
+    "total_with_steam_link": 4212,
     "total_without_steam_link": 18,
     "sources": [
       "steamapp",
@@ -7126,27 +7126,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/3932140/?curator_clanid=30894603"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "1790930",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/1790930/Crisol_Theater_of_Idols/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "유저 한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/1790930/?curator_clanid=30894603"
       },
       "sources": [
         "quasarplay"
@@ -15078,27 +15057,6 @@
       ]
     },
     {
-      "app_id": "10220",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/10220/Postal_III/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "유저 한글 패치 - 한무테"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/10220/?curator_clanid=42788178"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
       "app_id": "731040",
       "game_title": "",
       "steam_link": "https://store.steampowered.com/app/731040/The_Invincible/",
@@ -19163,27 +19121,6 @@
       ],
       "source_site_urls": {
         "quasarplay": "https://store.steampowered.com/app/794800/?curator_clanid=42788178"
-      },
-      "sources": [
-        "quasarplay"
-      ]
-    },
-    {
-      "app_id": "544730",
-      "game_title": "",
-      "steam_link": "https://store.steampowered.com/app/544730/Catan_Universe/",
-      "patch_type": "user",
-      "patch_links": [
-        "exist"
-      ],
-      "patch_descriptions": [
-        "유저 한국어 패치 - 우드킹 님"
-      ],
-      "patch_sources": [
-        "quasarplay"
-      ],
-      "source_site_urls": {
-        "quasarplay": "https://store.steampowered.com/app/544730/?curator_clanid=42788178"
       },
       "sources": [
         "quasarplay"
@@ -30435,6 +30372,32 @@
       ]
     },
     {
+      "app_id": "544730",
+      "game_title": "Catan Universe",
+      "steam_link": "https://store.steampowered.com/app/544730",
+      "patch_type": "user",
+      "patch_links": [
+        "769e521d",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : 잠룡",
+        "유저 한국어 패치 - 우드킹 님"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j5y9dm/catan-universe",
+        "quasarplay": "https://store.steampowered.com/app/544730/?curator_clanid=42788178"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "2526500",
       "game_title": "Caught On Camera",
       "steam_link": "https://store.steampowered.com/app/2526500",
@@ -32833,6 +32796,32 @@
       ]
     },
     {
+      "app_id": "1790930",
+      "game_title": "Crisol: Theater of Idols",
+      "steam_link": "https://store.steampowered.com/app/1790930",
+      "patch_type": "user",
+      "patch_links": [
+        "4c9c465c",
+        "exist"
+      ],
+      "patch_descriptions": [
+        "제작자 : ehd123775",
+        "유저 한글 패치 - 한무테"
+      ],
+      "patch_sources": [
+        "steamapp",
+        "quasarplay"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4e3081/crisol-theater-of-idols",
+        "quasarplay": "https://store.steampowered.com/app/1790930/?curator_clanid=30894603"
+      },
+      "sources": [
+        "steamapp",
+        "quasarplay"
+      ]
+    },
+    {
       "app_id": "4699110",
       "game_title": "Crococo",
       "steam_link": "https://store.steampowered.com/app/4699110",
@@ -33868,6 +33857,48 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "2201320",
+      "game_title": "Date Everything!",
+      "steam_link": "https://store.steampowered.com/app/2201320",
+      "patch_type": "user",
+      "patch_links": [
+        "0251dd20"
+      ],
+      "patch_descriptions": [
+        "제작자 : 릴제리"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lk986r/date-everything"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "3043470",
+      "game_title": "Date Everything! - Lavish DLC",
+      "steam_link": "https://store.steampowered.com/app/3043470",
+      "patch_type": "user",
+      "patch_links": [
+        "0251dd20"
+      ],
+      "patch_descriptions": [
+        "제작자 : 릴제리"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4gpem0/date-everything-lavish-dlc"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -45951,6 +45982,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "774201",
+      "game_title": "Heaven's Vault",
+      "steam_link": "https://store.steampowered.com/app/774201",
+      "patch_type": "user",
+      "patch_links": [
+        "adf96193"
+      ],
+      "patch_descriptions": [
+        "제작자 : RQ"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jd907z/heavens-vault"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
@@ -59203,6 +59255,27 @@
       ]
     },
     {
+      "app_id": "2378230",
+      "game_title": "Neo Junk City",
+      "steam_link": "https://store.steampowered.com/app/2378230",
+      "patch_type": "user",
+      "patch_links": [
+        "12113eca"
+      ],
+      "patch_descriptions": [
+        "제작자 : 김도"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j023y2/neo-junk-city"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "248860",
       "game_title": "NEO Scavenger",
       "steam_link": "https://store.steampowered.com/app/248860",
@@ -61322,6 +61395,27 @@
       ]
     },
     {
+      "app_id": "334420",
+      "game_title": "Out There: Ω Edition",
+      "steam_link": "https://store.steampowered.com/app/334420",
+      "patch_type": "user",
+      "patch_links": [
+        "3f109b9d"
+      ],
+      "patch_descriptions": [
+        "제작자 : Team 1d1"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j8opwk/out-there-%CF%89-edition"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "753640",
       "game_title": "Outer Wilds",
       "steam_link": "https://store.steampowered.com/app/753640",
@@ -63140,6 +63234,27 @@
       ],
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/lx79mp/pixel-washer"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "255870",
+      "game_title": "PixelJunk™ Shooter",
+      "steam_link": "https://store.steampowered.com/app/255870",
+      "patch_type": "user",
+      "patch_links": [
+        "6787dbac"
+      ],
+      "patch_descriptions": [
+        "제작자 : 잠룡"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/j0k6p2/pixeljunktm-shooter"
       },
       "sources": [
         "steamapp"
@@ -85837,6 +85952,27 @@
       ]
     },
     {
+      "app_id": "1181830",
+      "game_title": "Urtuk: The Desolation",
+      "steam_link": "https://store.steampowered.com/app/1181830",
+      "patch_type": "user",
+      "patch_links": [
+        "4ba9ecfe"
+      ],
+      "patch_descriptions": [
+        "제작자 : 한국어 패치 저장소"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/lk7xr8/urtuk-the-desolation"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
       "app_id": "1886070",
       "game_title": "USAC: Code Breach",
       "steam_link": "https://store.steampowered.com/app/1886070",
@@ -88757,6 +88893,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "1715590",
+      "game_title": "Wizordum",
+      "steam_link": "https://store.steampowered.com/app/1715590",
+      "patch_type": "user",
+      "patch_links": [
+        "0c08ac17"
+      ],
+      "patch_descriptions": [
+        "제작자 : 릴제리"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/4yd282/wizordum"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
