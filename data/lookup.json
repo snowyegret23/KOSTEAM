@@ -48116,6 +48116,24 @@
       "quasarplay": "https://store.steampowered.com/app/1554220/?curator_clanid=42788178"
     }
   },
+  "1554650": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "c1313041"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jv89k7/dros"
+    }
+  },
   "1555140": {
     "type": "official",
     "sources": [
@@ -79794,14 +79812,17 @@
       "quasarplay"
     ],
     "links": [
+      "a5232662",
       "7e407e18",
       "exist"
     ],
     "patch_descriptions": [
+      "제작자 : 쿨탐중",
       "제작자 : 복소기하학",
       "유저 한글 패치 - 복소기하학"
     ],
     "patch_sources": [
+      "steamapp",
       "steamapp",
       "quasarplay"
     ],
@@ -80902,6 +80923,24 @@
     ],
     "source_site_urls": {
       "quasarplay": "https://store.steampowered.com/app/3451680/?curator_clanid=30894603"
+    }
+  },
+  "3452830": {
+    "type": "user",
+    "sources": [
+      "steamapp"
+    ],
+    "links": [
+      "a5232662"
+    ],
+    "patch_descriptions": [
+      "제작자 : 쿨탐중"
+    ],
+    "patch_sources": [
+      "steamapp"
+    ],
+    "source_site_urls": {
+      "steamapp": "https://hanpe.net/app/jp8o7o/toheart-extra-stories-serio-masashi"
     }
   },
   "3454610": {
@@ -89642,7 +89681,7 @@
     }
   },
   "_meta": {
-    "generated_at": "2026-12-31T01:29:33.033Z",
-    "total": 4212
+    "generated_at": "2027-01-02T01:48:35.178Z",
+    "total": 4214
   }
 }

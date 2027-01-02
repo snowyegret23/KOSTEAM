@@ -25066,6 +25066,19 @@
     ]
   },
   {
+    "app_id": "1554650",
+    "game_title": "DROS",
+    "steam_link": "https://store.steampowered.com/app/1554650",
+    "source_site_url": "https://hanpe.net/app/jv89k7/dros",
+    "patch_type": "user",
+    "patch_links": [
+      "c1313041"
+    ],
+    "patch_descriptions": [
+      "제작자 : 한국어 패치 저장소"
+    ]
+  },
+  {
     "app_id": "1555140",
     "game_title": "Born of Bread",
     "steam_link": "https://store.steampowered.com/app/1555140",
@@ -37636,9 +37649,11 @@
     "source_site_url": "https://hanpe.net/app/j8nmq8/toheart",
     "patch_type": "user",
     "patch_links": [
+      "a5232662",
       "7e407e18"
     ],
     "patch_descriptions": [
+      "제작자 : 쿨탐중",
       "제작자 : 복소기하학"
     ]
   },
@@ -38116,6 +38131,19 @@
     ],
     "patch_descriptions": [
       "제작자 : Pixel4a"
+    ]
+  },
+  {
+    "app_id": "3452830",
+    "game_title": "ToHeart - Extra Stories: Serio & Masashi",
+    "steam_link": "https://store.steampowered.com/app/3452830",
+    "source_site_url": "https://hanpe.net/app/jp8o7o/toheart-extra-stories-serio-masashi",
+    "patch_type": "user",
+    "patch_links": [
+      "a5232662"
+    ],
+    "patch_descriptions": [
+      "제작자 : 쿨탐중"
     ]
   },
   {

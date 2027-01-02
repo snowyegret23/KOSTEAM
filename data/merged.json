@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T01:29:33.033Z",
-    "total_with_steam_link": 4212,
+    "generated_at": "2027-01-02T01:48:35.178Z",
+    "total_with_steam_link": 4214,
     "total_without_steam_link": 18,
     "sources": [
       "steamapp",
@@ -37938,6 +37938,27 @@
       ],
       "source_site_urls": {
         "steamapp": "https://hanpe.net/app/lz38k2/droom"
+      },
+      "sources": [
+        "steamapp"
+      ]
+    },
+    {
+      "app_id": "1554650",
+      "game_title": "DROS",
+      "steam_link": "https://store.steampowered.com/app/1554650",
+      "patch_type": "user",
+      "patch_links": [
+        "c1313041"
+      ],
+      "patch_descriptions": [
+        "제작자 : 한국어 패치 저장소"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jv89k7/dros"
       },
       "sources": [
         "steamapp"
@@ -83744,14 +83765,17 @@
       "steam_link": "https://store.steampowered.com/app/3380520",
       "patch_type": "user",
       "patch_links": [
+        "a5232662",
         "7e407e18",
         "exist"
       ],
       "patch_descriptions": [
+        "제작자 : 쿨탐중",
         "제작자 : 복소기하학",
         "유저 한글 패치 - 복소기하학"
       ],
       "patch_sources": [
+        "steamapp",
         "steamapp",
         "quasarplay"
       ],
@@ -83762,6 +83786,27 @@
       "sources": [
         "steamapp",
         "quasarplay"
+      ]
+    },
+    {
+      "app_id": "3452830",
+      "game_title": "ToHeart - Extra Stories: Serio & Masashi",
+      "steam_link": "https://store.steampowered.com/app/3452830",
+      "patch_type": "user",
+      "patch_links": [
+        "a5232662"
+      ],
+      "patch_descriptions": [
+        "제작자 : 쿨탐중"
+      ],
+      "patch_sources": [
+        "steamapp"
+      ],
+      "source_site_urls": {
+        "steamapp": "https://hanpe.net/app/jp8o7o/toheart-extra-stories-serio-masashi"
+      },
+      "sources": [
+        "steamapp"
       ]
     },
     {
