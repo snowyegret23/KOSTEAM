@@ -3,12 +3,16 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { main } from '../scrapers/stove.js';
 
+const size = 100;
+
 function product(id, overrides = {}) {
-    return { product_name: `Game ${id}`, game_no: id, product_no: 10000 + id, ...overrides };
+    return {
+        product_name: `Game ${id}`, game_no: id, product_no: 10000 + id,
+        product_type: 'GAME', tags: [{ tag_no: 99 }], ...overrides
+    };
 }
 
 function page(total, number = 1, overrides = {}) {
-    const size = 36;
     const totalPages = Math.ceil(total / size);
     const offset = (number - 1) * size;
     return {
@@ -36,7 +40,7 @@ function setup(t, pages, existing = []) {
         assert.equal(parsed.pathname, '/store/v1.0/products/search');
         assert.equal(parsed.searchParams.get('tags'), '99');
         assert.equal(parsed.searchParams.get('types'), 'GAME');
-        assert.equal(parsed.searchParams.get('size'), '36');
+        assert.equal(parsed.searchParams.get('size'), String(size));
         const number = Number(parsed.searchParams.get('page'));
         requested.push(number);
         const response = pages[number - 1];
@@ -48,12 +52,13 @@ function setup(t, pages, existing = []) {
 }
 
 test('STOVE reads all advertised pages beyond the old ten-page limit', async t => {
-    const { requested, writes } = setup(t, Array.from({ length: 11 }, (_, i) => page(361, i + 1)));
+    const total = 10 * size + 1;
+    const { requested, writes } = setup(t, Array.from({ length: 11 }, (_, i) => page(total, i + 1)));
     await main();
     assert.deepEqual(requested, Array.from({ length: 11 }, (_, i) => i + 1));
     assert.equal(writes.length, 1);
-    assert.equal(writes[0].length, 361);
-    assert.equal(new Set(writes[0].map(g => g.stove_product_no)).size, 361);
+    assert.equal(writes[0].length, total);
+    assert.equal(new Set(writes[0].map(g => g.stove_product_no)).size, total);
     assert.deepEqual(writes[0][0], {
         app_id: null, stove_game_no: '1', stove_product_no: '10001', game_title: 'Game 1',
         steam_link: '', patch_type: 'official', patch_links: ['exist'], patch_descriptions: [''],
@@ -115,21 +120,24 @@ test('STOVE rejects incomplete API results before writing the data file', async 
         ['wrong first flag', [page(1, 1, { first: false })], /Invalid STOVE pagination/],
         ['wrong last flag', [page(1, 1, { last: false })], /Invalid STOVE pagination/],
         ['empty first page', [page(1, 1, { contents: [] })], /STOVE page count mismatch/],
-        ['empty middle page', [page(73), page(73, 2, { contents: [] })], /STOVE page count mismatch/],
-        ['truncated last page', [page(38), page(38, 2, { contents: [product(37)] })], /STOVE page count mismatch/],
+        ['empty middle page', [page(201), page(201, 2, { contents: [] })], /STOVE page count mismatch/],
+        ['truncated last page', [page(102), page(102, 2, { contents: [product(101)] })], /STOVE page count mismatch/],
         ['excess products', [page(1, 1, { contents: [product(1), product(2)] })], /STOVE page count mismatch/],
-        ['total changes between pages', [page(37), page(38, 2)], /STOVE totals changed/],
+        ['total changes between pages', [page(101), page(102, 2)], /STOVE totals changed/],
         ['duplicate products', [page(2, 1, { contents: [product(1), product(1)] })], /Duplicate STOVE product/],
-        ['repeated page', [page(72), page(72, 2, { contents: page(72).value.contents })], /Duplicate STOVE product/],
+        ['repeated page', [page(200), page(200, 2, { contents: page(200).value.contents })], /Duplicate STOVE product/],
+        ['unexpected product type', [page(1, 1, { contents: [product(1, { product_type: 'DLC' })] })], /Invalid STOVE product/],
+        ['missing tags', [page(1, 1, { contents: [product(1, { tags: null })] })], /Invalid STOVE product/],
+        ['unfiltered product', [page(1, 1, { contents: [product(1, { tags: [{ tag_no: 9 }] })] })], /Invalid STOVE product/],
         ['null item', [page(1, 1, { contents: [null] })], /Invalid STOVE product/],
         ['missing title', [page(1, 1, { contents: [product(1, { product_name: ' ' })] })], /Invalid STOVE product/],
         ['missing product number', [page(1, 1, { contents: [product(1, { product_no: undefined })] })], /Invalid STOVE product/],
         ['missing game number', [page(1, 1, { contents: [product(1, { game_no: undefined })] })], /Invalid STOVE product/],
         ['invalid product number', [page(1, 1, { contents: [product(1, { product_no: 0 })] })], /Invalid STOVE product/],
-        ['later malformed product', [page(37), page(37, 2, { contents: [product(37, { product_name: '' })] })], /Invalid STOVE product/],
+        ['later malformed product', [page(101), page(101, 2, { contents: [product(101, { product_name: '' })] })], /Invalid STOVE product/],
         ['HTTP error', [new Response('Unavailable', { status: 503 })], /503/],
         ['invalid JSON', [new Response('<html>Error</html>')], /JSON/],
-        ['later network error', [page(37), new Error('Simulated timeout')], /Simulated timeout/]
+        ['later network error', [page(101), new Error('Simulated timeout')], /Simulated timeout/]
     ];
     for (const [name, pages, error] of cases) {
         await t.test(name, async t => {

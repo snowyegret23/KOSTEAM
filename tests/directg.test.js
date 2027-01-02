@@ -10,7 +10,9 @@ function productUrl(sku, platform = '1') {
 function card(sku, title = `Game ${sku}`, platform = '1') {
     return `<div class="card rounded-0">
         <a href="/game/dlc_view.html?sku=${sku}&amp;platform=${platform}">
-            <div class="thumb-area"><img class="card-img-top" alt="${title}"></div>
+            <div class="thumb-area"><img class="card-img-top" alt="${title}">
+                <span class="badge exclusive_korean">독점 한국어</span>
+            </div>
         </a>
         <div class="content-area"><div class="title-area">
             <div class="product_name_area">${title}</div>
@@ -83,6 +85,13 @@ test('DirectG counts overlapping products only once while later pages make progr
     assert.deepEqual(writes[0].map(g => g.directg_url), ['a', 'b', 'c'].map(sku => productUrl(sku)));
 });
 
+test('DirectG skips unrelated links before the product link', async t => {
+    const html = card('a').replace('<a href=', '<a href="/news/">News</a><a href=');
+    const { writes } = setup(t, [page(1, [html])]);
+    await main();
+    assert.equal(writes[0][0].directg_url, productUrl('a'));
+});
+
 test('DirectG distinguishes products with the same title and SKUs on different platforms', async t => {
     const existing = [['a', '1', '42'], ['b', '1', '43'], ['a', '2', '44']].map(([sku, platform, appId]) => ({
         game_title: 'Same title', directg_url: productUrl(sku, platform),
@@ -119,7 +128,8 @@ test('DirectG never saves incomplete or invalid collection results', async t => 
         ['total changes during collection', [page(3, [card('a')]), page(2, [card('b')])], /DirectG total changed/],
         ['missing title on first page', [page(2, [card('a'), card('b', '')])], /Invalid DirectG product/],
         ['missing title on later page', [page(3, [card('a')]), page(3, [card('b'), card('c', '')])], /Invalid DirectG product/],
-        ['missing link', [page(2, [card('a'), '<div class="card"><div class="product_name_area">Game b</div></div>'])], /Invalid DirectG product/],
+        ['unfiltered product', [page(2, [card('a'), card('b').replace('exclusive_korean', 'other')])], /Invalid DirectG product/],
+        ['missing link', [page(2, [card('a'), card('b').replace('href=', 'data-href=')])], /Invalid DirectG product/],
         ['missing SKU', [page(1, [card('')])], /Invalid DirectG product/],
         ['missing platform', [page(1, [card('a', 'Game a', '')])], /Invalid DirectG product/],
         ['untrusted product link', [page(1, [card('a').replace('/game/dlc_view.html', 'https://example.com/game/dlc_view.html')])], /Invalid DirectG product/],

@@ -20,18 +20,6 @@ QUASARPLAY_CURATORS = {
     "quasarzone": {"id": 30894603, "name": "퀘이사존", "output": "quasarzone.json"},
 }
 
-def normalize_base_url(raw: str) -> str:
-    s = (raw or "").strip()
-    for _ in range(10):
-        if "\\/" not in s:
-            break
-        s = s.replace("\\/", "/")
-    s = s.replace("\\", "")
-    s = re.sub(r"^(https?:)/*", r"\1//", s).strip()
-    if not s.endswith("/"):
-        s += "/"
-    return s
-
 def remove_review_urls(text: str):
     url_pattern = re.compile(r"(?:https?://|www\.)[^\s\"'<>]+", re.IGNORECASE)
     def replace_url(match):
@@ -68,81 +56,41 @@ def to_abs_steam_url(href: str) -> str:
         return ("https://store.steampowered.com" + h).split("?")[0]
     return h.split("?")[0]
 
-def is_date_like(text: str) -> bool:
-    t = (text or "").strip()
-    if not t:
-        return False
-    if len(t) > 32:
-        return False
-    months = r"(January|February|March|April|May|June|July|August|September|October|November|December)"
-    if re.match(rf"^\d{{1,2}}\s+{months}(,?\s*\d{{4}})?$", t):
-        return True
-    if re.match(rf"^{months}\s+\d{{1,2}},?\s*\d{{4}}$", t):
-        return True
-    if re.match(r"^\d{4}-\d{2}-\d{2}$", t):
-        return True
-    if re.match(r"^\d{4}\.\d{1,2}\.\d{1,2}\.?$", t):
-        return True
-    if re.match(r"^\d{4}년\s*\d{1,2}월\s*\d{1,2}일$", t):
-        return True
-    return False
+APP_LINK = re.compile(r"^(?:https://store\.steampowered\.com)?/app/([1-9][0-9]*)(?:[/?#]|$)")
 
 class SteamCuratorDumper:
     BASE_URL = "https://store.steampowered.com/curator"
 
-    def __init__(self, curator_id: int, verbose: bool = True, sort: str = "recent", batch_size: int = 50, delay: float = 0.3):
+    def __init__(self, curator_id: int, verbose: bool = True, sort: str = "recent", batch_size: int = 100, delay: float = 0.5):
         self.curator_id = curator_id
         self.verbose = verbose
         self.sort = sort
         self.batch_size = int(batch_size)
         self.delay = float(delay)
+        if self.batch_size < 1:
+            raise ValueError("batch_size must be positive")
         self.session = requests.Session()
         self.session.headers.update({
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "User-Agent": "KOSTEAM/1.0 (+https://github.com/snowyegret23/KOSTEAM)",
             "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
             "Accept": "*/*",
         })
         self.curator_name = None
         self.total_count = 0
         self._curator_page_url = f"{self.BASE_URL}/{self.curator_id}/"
-        self._curator_base_url = None
-        self._filtered_url = None
+        self._filtered_url = self._curator_page_url + "ajaxgetfilteredrecommendations/"
 
     def log(self, message: str):
         if self.verbose:
             print(message)
 
-    def _prime_and_get_base(self) -> str:
-        if self._curator_base_url and self._filtered_url:
-            return self._curator_base_url
-        r = self.session.get(self._curator_page_url, timeout=25)
-        r.raise_for_status()
-        html = r.text or ""
-        m = re.search(r'g_strCuratorBaseURL\s*=\s*"([^"]+)"', html)
-        base = None
-        if m:
-            base = normalize_base_url(m.group(1))
-        if not base:
-            soup = BeautifulSoup(html, "html.parser")
-            canon = soup.find("link", rel="canonical")
-            if canon and canon.get("href"):
-                base = normalize_base_url(canon.get("href"))
-            if not base:
-                og = soup.find("meta", property="og:url")
-                if og and og.get("content"):
-                    base = normalize_base_url(og.get("content"))
-        if not base:
-            base = normalize_base_url(self._curator_page_url)
-        self._curator_base_url = base
-        self._filtered_url = base + "ajaxgetfilteredrecommendations/"
-        return self._curator_base_url
-
     def get_curator_info(self) -> dict:
         url = self._curator_page_url
         try:
             r = self.session.get(url, timeout=25)
+            r.raise_for_status()
             soup = BeautifulSoup(r.text, "html.parser")
-            name_elem = soup.find("h1", class_="curator_name") or soup.find("h1")
+            name_elem = soup.find(class_="curator_name") or soup.find("h1")
             if name_elem:
                 self.curator_name = name_elem.get_text(strip=True)
             follower_elem = soup.find(class_=re.compile(r"follower|follow_count|num_followers|followers"))
@@ -176,7 +124,6 @@ class SteamCuratorDumper:
         }
 
     def _fetch_filtered(self, start: int, count: int) -> dict:
-        self._prime_and_get_base()
         headers = {
             "Referer": self._curator_page_url,
             "X-Requested-With": "XMLHttpRequest",
@@ -199,145 +146,87 @@ class SteamCuratorDumper:
             return 0
 
     def fetch_reviews(self, progress_callback=None) -> list:
-        all_reviews = []
-        start = 0
-        total = self.get_total_count()
-        if total == 0:
-            raise RuntimeError("Curator review count is unavailable; keeping existing data")
-        self.log(f"총 {total}개의 리뷰를 가져옵니다...")
-        while start < total:
+        by_app = {}
+        self.total_count = 0
+        while True:
+            start = len(by_app)
+            if start:
+                time.sleep(self.delay)
             try:
                 data = self._fetch_filtered(start, self.batch_size)
-                if not data.get("success"):
-                    raise RuntimeError(f"API request failed: start={start}")
-                html = data.get("results_html", "")
-                if not html:
-                    raise RuntimeError(f"Empty curator page: start={start}")
-                reviews = self._parse_reviews_html(html)
-                all_reviews.extend(reviews)
-                fetched = len(reviews)
-                start += self.batch_size
-                progress = min(start, total)
-                self.log(f"진행: {progress}/{total} ({len(all_reviews)} 게임 수집됨)")
-                if progress_callback:
-                    progress_callback(progress, total)
-                if fetched <= 0:
-                    raise RuntimeError("No reviews parsed from curator page")
-                time.sleep(self.delay)
-            except Exception as e:
+            except (requests.RequestException, ValueError) as e:
                 raise RuntimeError(f"Incomplete curator collection at {start}") from e
-        unique = self._remove_duplicates(all_reviews)
-        if len(unique) != total:
-            raise RuntimeError(f"Incomplete curator collection: {len(unique)}/{total}")
-        self.log(f"\n완료! {len(unique)}개의 고유 게임 수집됨")
-        return unique
 
-    def _pick_best_review_text(self, container) -> str:
-        candidates = []
-        selectors = [
-            r"recommendation_desc",
-            r"recommendation_desc_text",
-            r"curator_review",
-            r"curator_review_desc",
-            r"blurb",
-            r"desc",
-        ]
-        for pat in selectors:
-            elem = container.find(class_=re.compile(pat)) if getattr(container, "find", None) else None
-            if elem:
-                txt = elem.get_text("\n", strip=True)
-                if txt:
-                    candidates.append(txt)
-        if not candidates:
-            for elem in container.find_all(["div", "span", "p"], limit=60):
-                cls = elem.get("class", [])
-                cls_str = " ".join(cls) if isinstance(cls, list) else str(cls)
-                if any(k in cls_str for k in ["date", "posted", "time", "timestamp"]):
-                    continue
-                txt = elem.get_text("\n", strip=True)
-                if txt and len(txt) >= 8:
-                    candidates.append(txt)
-        best = ""
-        for txt in candidates:
-            if is_date_like(txt):
-                continue
-            if len(txt) > len(best):
-                best = txt
-        return best
+            if not isinstance(data, dict) or data.get("success") != 1:
+                raise RuntimeError(f"Curator request failed at {start}")
+            if str(data.get("start")) != str(start) or str(data.get("pagesize")) != str(self.batch_size):
+                raise RuntimeError(f"Invalid curator pagination at {start}")
+            total = data.get("total_count")
+            if not re.fullmatch(r"[1-9][0-9]*", str(total)):
+                raise RuntimeError(f"Invalid curator total at {start}")
+            if not start:
+                self.total_count = int(total)
+                self.log(f"총 {self.total_count}개의 리뷰를 가져옵니다...")
+            elif int(total) != self.total_count:
+                raise RuntimeError(f"Curator total changed at {start}: {self.total_count} -> {total}")
+
+            html = data.get("results_html")
+            if not isinstance(html, str) or not html.strip():
+                raise RuntimeError(f"Empty curator page at {start}")
+            reviews = self._parse_reviews_html(html)
+            expected = min(self.batch_size, self.total_count - start)
+            if len(reviews) != expected:
+                raise RuntimeError(f"Curator page count mismatch at {start}: {len(reviews)}/{expected}")
+            for review in reviews:
+                appid = review["appid"]
+                if appid in by_app:
+                    raise RuntimeError(f"Duplicate curator app {appid} at {start}")
+                by_app[appid] = review
+
+            progress = len(by_app)
+            self.log(f"진행: {progress}/{self.total_count}")
+            if progress_callback:
+                progress_callback(progress, self.total_count)
+            if progress == self.total_count:
+                self.log(f"\n완료! {progress}개의 고유 게임 수집됨")
+                return list(by_app.values())
 
     def _parse_reviews_html(self, html: str) -> list:
         soup = BeautifulSoup(html, "html.parser")
         results = []
-        seen = set()
+        for index, card in enumerate(soup.find_all("div", class_="recommendation"), 1):
+            link = card.find("a", href=APP_LINK)
+            if not link:
+                raise RuntimeError(f"Missing Steam app link on curator card {index}")
+            href = link["href"]
+            appid = APP_LINK.match(href).group(1)
+            if link.get("data-ds-appid", appid) != appid:
+                raise RuntimeError(f"Mismatched Steam app ID on curator card {index}")
 
-        app_links = soup.find_all("a", href=re.compile(r"/app/\d+"))
-        for link in app_links:
-            href = link.get("href", "")
-            m = re.search(r"/app/(\d+)", href)
-            if not m:
-                continue
-            appid = m.group(1)
-            if appid in seen:
-                continue
-
-            container = link
-            for _ in range(14):
-                parent = getattr(container, "parent", None)
-                if not parent:
-                    break
-                if getattr(parent, "name", None) == "div":
-                    cls = parent.get("class", [])
-                    cls_str = " ".join(cls) if isinstance(cls, list) else str(cls)
-                    if ("recommend" in cls_str) or ("curator" in cls_str):
-                        container = parent
-                        break
-                container = parent
-
-            raw_review = self._pick_best_review_text(container) if container else ""
+            description = card.find(class_="recommendation_desc")
+            raw_review = description.get_text("\n", strip=True) if description else ""
+            if not raw_review:
+                raise RuntimeError(f"Missing curator review for app {appid}")
             clean_review, has_url, url_count = sanitize_review_text(raw_review)
 
-            cls_acc = []
-            cur = container
-            for _ in range(10):
-                if not cur:
-                    break
-                c = cur.get("class", [])
-                if isinstance(c, list):
-                    cls_acc.extend(c)
-                cur = getattr(cur, "parent", None)
-            cls_str = " ".join(cls_acc)
-            if "not_recommended" in cls_str or "negative" in cls_str:
+            classes = card.get("class", [])
+            if "not_recommended" in classes or "negative" in classes or card.find(class_="color_not_recommended"):
                 rec_type = "not_recommended"
-            elif "informational" in cls_str:
+            elif "informational" in classes or card.find(class_="color_informational"):
                 rec_type = "informational"
             else:
                 rec_type = "recommended"
 
-            url = to_abs_steam_url(href) or f"https://store.steampowered.com/app/{appid}"
-            curator_url = f"https://store.steampowered.com/app/{appid}/?curator_clanid={self.curator_id}"
-
             results.append({
                 "appid": appid,
-                "url": url,
-                "curator_url": curator_url,
+                "url": to_abs_steam_url(href),
+                "curator_url": f"https://store.steampowered.com/app/{appid}/?curator_clanid={self.curator_id}",
                 "review": clean_review,
                 "review_has_url": has_url,
                 "review_url_count": url_count,
                 "type": rec_type,
             })
-            seen.add(appid)
-
         return results
-
-    def _remove_duplicates(self, reviews: list) -> list:
-        seen = set()
-        unique = []
-        for review in reviews:
-            appid = review.get("appid")
-            if appid and appid not in seen:
-                seen.add(appid)
-                unique.append(review)
-        return unique
 
     def export_json(self, reviews: list, output_file: str):
         data = {

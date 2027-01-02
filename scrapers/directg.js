@@ -61,14 +61,14 @@ async function scrapePage(pageNum) {
         const $card = $(el);
         const $title = $card.find('.product_name_area');
         const gameTitle = $title.text().trim();
-        const productLink = $card.find('a[href]').first().attr('href') || '';
+        const productLink = $card.find('a[href*="sku="][href*="platform="]').first().attr('href') || '';
         let directgUrl;
         try {
             directgUrl = new URL(productLink, BASE_URL).href;
         } catch {
             throw new Error(`Invalid DirectG product link on page ${pageNum}, card ${index + 1}`);
         }
-        if ($title.length !== 1 || !gameTitle || !getProductKey(directgUrl)) {
+        if (!$card.find('.exclusive_korean').length || $title.length !== 1 || !gameTitle || !getProductKey(directgUrl)) {
             throw new Error(`Invalid DirectG product on page ${pageNum}, card ${index + 1}`);
         }
         games.push({

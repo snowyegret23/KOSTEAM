@@ -7,7 +7,8 @@ const DATA_DIR = path.join(__dirname, '..', 'data');
 const OUTPUT_FILE = path.join(DATA_DIR, 'stove.json');
 
 const BASE_URL = 'https://api.onstove.com/store/v1.0/products/search';
-const PAGE_SIZE = 36;
+const PAGE_SIZE = 100;
+const KOREAN_TAG = 99;
 
 const delay = ms => new Promise(r => setTimeout(r, ms));
 
@@ -29,7 +30,7 @@ async function scrapePage(pageNum) {
         size: PAGE_SIZE.toString(),
         direction: 'LATEST',
         types: 'GAME',
-        tags: '99',
+        tags: String(KOREAN_TAG),
         'rating.board': 'GRAC',
         on_discount: 'false'
     });
@@ -77,7 +78,9 @@ async function scrapePage(pageNum) {
             const gameTitle = typeof item?.product_name === 'string' ? item.product_name.trim() : '';
             const gameNo = item?.game_no;
             const productNo = item?.product_no;
-            if (!gameTitle || !Number.isSafeInteger(gameNo) || gameNo <= 0 ||
+            if (!gameTitle || item.product_type !== 'GAME' ||
+                !Array.isArray(item.tags) || !item.tags.some(tag => tag?.tag_no === KOREAN_TAG) ||
+                !Number.isSafeInteger(gameNo) || gameNo <= 0 ||
                 !Number.isSafeInteger(productNo) || productNo <= 0) {
                 throw new Error(`Invalid STOVE product on page ${pageNum}, item ${index + 1}`);
             }

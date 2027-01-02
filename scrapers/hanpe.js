@@ -12,12 +12,12 @@ const OUTPUT_FILE = path.join(DATA_DIR, 'steamapp.json');
 const API_URL = 'https://hanpe.net/api/hanguls';
 const VERSION_FILE = path.join(DATA_DIR, 'version.json');
 
-async function getStoredLastModified() {
+async function readSnapshot(file) {
     try {
-        const version = JSON.parse(await fs.readFile(VERSION_FILE, 'utf-8'));
-        return version.hanpe_last_modified || null;
-    } catch {
-        return null;
+        return JSON.parse(await fs.readFile(file, 'utf-8'));
+    } catch (err) {
+        if (err.code === 'ENOENT' || err instanceof SyntaxError) return null;
+        throw err;
     }
 }
 
@@ -77,12 +77,13 @@ export function convertEntry(entry) {
     };
 }
 
-async function main() {
+export async function main() {
     console.log('Fetching hanpe.net API...');
 
     await fs.mkdir(DATA_DIR, { recursive: true });
 
-    const storedLastModified = await getStoredLastModified();
+    const version = await readSnapshot(VERSION_FILE) ?? {};
+    const storedLastModified = version.hanpe_last_modified;
 
     const response = await fetch(API_URL, {
         signal: AbortSignal.timeout(25000),
@@ -106,29 +107,35 @@ async function main() {
     console.log(`API last_modified: ${lastModified}`);
     console.log(`Stored last_modified: ${storedLastModified || '(none)'}`);
 
-    if (storedLastModified && storedLastModified === lastModified) {
-        console.log('No changes detected, skipping update.');
-        return;
+    const appIds = new Set();
+    for (const [index, entry] of results.entries()) {
+        const id = typeof entry?.appid === 'number' ? String(entry.appid) : entry?.appid;
+        if (typeof id !== 'string' || !/^[1-9]\d*$/.test(id) || !Number.isSafeInteger(Number(id)) || appIds.has(id) ||
+            !Array.isArray(entry.patches) || !entry.patches.length ||
+            entry.patches.some(p => p?.support !== 'official' && p?.support !== 'user')) {
+            throw new Error(`Invalid or duplicate hanpe entry at index ${index}`);
+        }
+        appIds.add(id);
+    }
+
+    if (storedLastModified === lastModified) {
+        const cached = await readSnapshot(OUTPUT_FILE);
+        const cachedIds = new Set(Array.isArray(cached) ? cached.map(row => row?.app_id) : []);
+        if (cached?.length === appIds.size && appIds.isSubsetOf(cachedIds)) {
+            console.log('No changes detected, skipping update.');
+            return;
+        }
     }
 
     console.log(`Received ${results.length} entries`);
 
-    const data = results
-        .filter(entry => entry.appid)
-        .map(convertEntry)
+    const data = results.map(convertEntry)
         .sort((a, b) => Number(a.app_id) - Number(b.app_id));
-    if (data.length === 0) throw new Error('No valid hanpe entries');
 
     await fs.writeFile(OUTPUT_FILE, JSON.stringify(data, null, 2), 'utf-8');
 
-    // Save last_modified to version.json (will be overwritten by merge, but keeps it for next scraper run)
-    try {
-        const version = JSON.parse(await fs.readFile(VERSION_FILE, 'utf-8'));
-        version.hanpe_last_modified = lastModified;
-        await fs.writeFile(VERSION_FILE, JSON.stringify(version, null, 2), 'utf-8');
-    } catch {
-        await fs.writeFile(VERSION_FILE, JSON.stringify({ hanpe_last_modified: lastModified }, null, 2), 'utf-8');
-    }
+    version.hanpe_last_modified = lastModified;
+    await fs.writeFile(VERSION_FILE, JSON.stringify(version, null, 2), 'utf-8');
 
     console.log(`Saved ${data.length} games to ${OUTPUT_FILE}`);
 }
